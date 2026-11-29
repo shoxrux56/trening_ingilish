@@ -143,7 +143,13 @@ if(RET){
     try{if(u0>=UN.length-1){var bt=document.querySelector("#app .btn"),nt=document.querySelector("#app .note");
       if(bt){if(!nt){nt=document.createElement("div");nt.className="note";bt.parentNode.insertBefore(nt,bt)}
         nt.textContent="🎉 Dars tugadi! Endi Rumiyo bilan shu gaplarni ayting: u talaffuzingizni tuzatadi va darsni baholaydi.";
-        bt.textContent="🗣 Rumiyo bilan gaplashish";bt.onclick=function(){bt.disabled=true;goRumiyo()}}}}catch(e){}};
+        bt.textContent="🗣 Rumiyo bilan gaplashish";bt.onclick=function(){goGo(bt,goRumiyo)}}}}catch(e){}};
+  /* Rumiyo sayti uyqudan uyg'onguncha 10-40 soniya ketishi mumkin: oldindan uyg'otamiz va bosilganda holatni ko'rsatamiz (ilgari odam 5 marta bosardi) */
+  try{var RO=RET.split("/").slice(0,3).join("/");setTimeout(function(){fetch(RO+"/",{mode:"no-cors",cache:"no-store"}).catch(function(){})},800)}catch(e){}
+  window.goGo=function(b,fn){if(b._go)return;b._go=1;var old=b.textContent;b.disabled=true;b.textContent="⏳ Rumiyo ochilmoqda… biroz kuting";
+    var nt=document.createElement("div");nt.className="note";nt.style.cssText="text-align:center;margin-top:8px";nt.textContent="Rumiyo uyg'onyapti, bu 10–30 soniya olishi mumkin. Qayta bosmang.";b.parentNode.appendChild(nt);
+    try{fn()}catch(e){}
+    setTimeout(function(){b._go=0;b.disabled=false;b.textContent="🔁 Qayta urinish";if(nt.parentNode)nt.textContent="Hali ochilmadi. Internetni tekshirib, yana bosing."},40000)};
   window.gtRum=function(){location.href=RET+xSep(RET)+"gt="+gramIdx(DAY)+(location.hash||"")};
   window.goRumiyo=function(){var N=its.length,ms=Object.keys(window.WK||{}).map(Number).filter(function(k){return k<N}),p=JSON.stringify({l:LID,s:N-ms.length,n:N,w:ms.slice(0,3).map(function(k){return String(its[k][1]).slice(0,80)})});
     try{ms.forEach(function(k){var cur=dayRec.v[k];dayRec.v[k]=pk(grade(nr(cur||newRec()),false,today()))});saveDay();saveG()}catch(e){}
@@ -153,7 +159,7 @@ if(RET){
       var ns=document.querySelectorAll("#app .note");for(var i=0;i<ns.length;i++)if(/botga qaytib/i.test(ns[i].textContent))ns[i].textContent=done?"🎉 Bugungi dars tayyor! Endi Rumiyo bilan gaplashing: u talaffuzingizni tuzatadi.":"";
       var w=document.createElement("div");w.className="bd";w.style.textAlign="center";
       var b=document.createElement("button");b.className="btn";b.style.marginTop="14px";b.textContent="🗣 Rumiyo bilan gaplashish";
-      if(done){b.onclick=function(){b.disabled=true;goRumiyo()}}
+      if(done){b.onclick=function(){goGo(b,goRumiyo)}}
       else{b.disabled=true;b.style.background="#3b3b3b";b.style.color="#9a9a9a";b.style.boxShadow="0 4px 0 #262626";b.style.cursor="not-allowed";
         var h=document.createElement("div");h.className="note";h.style.cssText="text-align:center;margin-top:8px";h.textContent="Avval darsni tugating: yuqoridagi hamma bosqichni o'ting. Tugagach bu tugma yashil bo'ladi.";w.appendChild(b);w.appendChild(h)}
       if(done)w.appendChild(b);
@@ -167,7 +173,7 @@ if(RET){
       var d=document.createElement("div");d.style.marginTop="14px";
       d.innerHTML=(pass?"":'<button class="op" style="text-align:center" id="retry">🔁 Testni qayta yechish</button><br><br>')+'<button class="btn" id="retb">🗣 Rumiyoga qaytish</button>';
       host.appendChild(d);
-      var rb=document.getElementById("retb");if(rb)rb.onclick=function(){rb.disabled=true;location.href=RET+xSep(RET)+"r="+encodeURIComponent(p)+(location.hash||"")};
+      var rb=document.getElementById("retb");if(rb)rb.onclick=function(){goGo(rb,function(){location.href=RET+xSep(RET)+"r="+encodeURIComponent(p)+(location.hash||"")})};
       var rt=document.getElementById("retry");if(rt)rt.onclick=function(){startTest()}}}catch(e){}return r};
 }
 if((XM==="exam"||XM==="week")&&!xStarted&&!/Yuklanmoqda/.test($("#app").innerText))home();
