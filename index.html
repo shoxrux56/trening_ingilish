@@ -75,7 +75,7 @@ body{margin:0;height:100%;background:var(--bg);color:var(--tx);font-family:Nunit
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style></head><body><div id="app"></div>
 <script src="data.js"></script>
-<script src="gramatika.js?v=21"></script>
+<script src="gramatika.js?v=22"></script>
 <script>
 "use strict";
 /* ============ sozlamalar ============ */
@@ -232,12 +232,16 @@ function gFin(){if(GR.test)return gFinTest();var xp=15;if(!G.gr[GR.i]){G.gr[GR.i
 function spk(){try{var q=L&&L.q[L.i];if(q&&q.item)getPk(Math.floor((q.item[0]-13)/100)).catch(function(){})}catch(e){}return '<button class="spk" onclick="sayCur()" aria-label="Eshitish">🔊</button>'}
 var AU=null,PK={};
 function getPk(b){if(!PK[b])PK[b]=fetch("p"+b+".bin").then(function(r){if(!r.ok)return fetch("ovoz/p"+b+".bin").then(function(r2){if(!r2.ok)throw 0;return r2.arrayBuffer()});return r.arrayBuffer()}).then(function(buf){var dv=new DataView(buf),c=dv.getUint32(0,true),m={},base=4+c*12;for(var i=0;i<c;i++){var o=4+i*12;m[dv.getUint32(o,true)]=[base+dv.getUint32(o+4,true),dv.getUint32(o+8,true)]}return{buf:buf,m:m,u:{}}}).catch(function(e){delete PK[b];throw e});return PK[b]}
-function sayCur(){var it=L&&L.q[L.i];if(!it||!it.item)return;try{speechSynthesis.cancel()}catch(e){}
+var AUX=null;
+function auxA(){if(!AUX){AUX=new Audio();AUX.preload="auto"}return AUX}
+function sndMsg(t){try{var d=document.getElementById("sndm");if(!d){d=document.createElement("div");d.id="sndm";d.style.cssText="position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:#333;color:#fff;padding:10px 16px;border-radius:12px;font-size:14px;z-index:99;max-width:86%;text-align:center";document.body.appendChild(d)}d.textContent=t;d.style.display="block";clearTimeout(d._t);d._t=setTimeout(function(){d.style.display="none"},3500)}catch(e){}}
+function sayCur(){var A=auxA();try{A.src="data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=";var pp0=A.play();if(pp0&&pp0.catch)pp0.catch(function(){})}catch(e){}
+var it=L&&L.q[L.i];if(!it||!it.item)return;try{speechSynthesis.cancel()}catch(e){}
 try{if(AU)AU.pause()}catch(e){}
 var n=it.item[0],blk=Math.floor((n-13)/100),urls=["audio/"+blk+"/"+n+".mp3","audio/"+n+".mp3"],k=0,done=false;
-var fb=function(){if(done)return;if(k<urls.length)return go();done=true;sayT(it.item[1])};
-var go=function(){var a=new Audio(urls[k++]);AU=a;a.onerror=function(){if(AU===a)fb()};try{var p=a.play();if(p&&p.catch)p.catch(function(){if(AU===a)fb()})}catch(e){fb()}};
-getPk(blk).then(function(p){var e=p.m[n];if(!e)throw 0;if(!p.u[n])p.u[n]=URL.createObjectURL(new Blob([p.buf.slice(e[0],e[0]+e[1])],{type:"audio/mpeg"}));var a=new Audio(p.u[n]);AU=a;a.onerror=function(){if(AU===a)fb()};var pr=a.play();if(pr&&pr.catch)pr.catch(function(){if(AU===a)fb()})}).catch(function(){fb()})}
+var fb=function(){if(done)return;if(k<urls.length)return go();done=true;if(!VOICE)sndMsg("🔊 Ovoz yuklanmadi. Internetni tekshirib, yana bosing");sayT(it.item[1])};
+var go=function(){var a=A;a.src=urls[k++];AU=a;a.onerror=function(){if(AU===a)fb()};try{var p=a.play();if(p&&p.catch)p.catch(function(){if(AU===a)fb()})}catch(e){fb()}};
+getPk(blk).then(function(p){var e=p.m[n];if(!e)throw 0;if(!p.u[n])p.u[n]=URL.createObjectURL(new Blob([p.buf.slice(e[0],e[0]+e[1])],{type:"audio/mpeg"}));var a=A;a.src=p.u[n];AU=a;a.onerror=function(){if(AU===a)fb()};var pr=a.play();if(pr&&pr.catch)pr.catch(function(){if(AU===a)fb()})}).catch(function(){fb()})}
 function distract(item,field,n){var Ln=item[field].length;
   var c=POOL.filter(function(x){return x[0]!==item[0]&&x[field]!==item[field]&&Math.abs(x[field].length-Ln)<=Math.max(8,Ln*.5)});
   if(c.length<n)c=POOL.filter(function(x){return x[0]!==item[0]});return sh(c).slice(0,n).map(function(x){return x[field]})}
@@ -521,4 +525,4 @@ function init(){
 init();
 </script>
 <script src="gram2.js"></script>
-<div style="position:fixed;right:8px;bottom:4px;font-size:11px;opacity:.45;pointer-events:none">v21</div><script src="extra.js?v=21"></script></body></html>
+<div style="position:fixed;right:8px;bottom:4px;font-size:11px;opacity:.45;pointer-events:none">v22</div><script src="extra.js?v=22"></script></body></html>
