@@ -151,7 +151,11 @@ if(RET){
     try{fn()}catch(e){}
     setTimeout(function(){b._go=0;b.disabled=false;b.textContent="🔁 Qayta urinish";if(nt.parentNode)nt.textContent="Hali ochilmadi. Internetni tekshirib, yana bosing."},40000)};
   window.gtRum=function(){location.href=RET+xSep(RET)+"gt="+gramIdx(DAY)+(location.hash||"")};
-  window.goRumiyo=function(){var N=its.length,ms=Object.keys(window.WK||{}).map(Number).filter(function(k){return k<N}),p=JSON.stringify({l:LID,s:N-ms.length,n:N,w:ms.slice(0,3).map(function(k){return String(its[k][1]).slice(0,80)})});
+  function resP(){var N=its.length,ms=Object.keys(window.WK||{}).map(Number).filter(function(k){return k<N});return {ms:ms,p:JSON.stringify({l:LID,s:N-ms.length,n:N,w:ms.slice(0,3).map(function(k){return String(its[k][1]).slice(0,80)})})}}
+  /* Dars tugashi bilan natija Rumiyo serveriga o'zi yuboriladi: odam Rumiyo tugmasini bosmasa ham bot darsni tugatadi va keyingisini ochadi */
+  window.autoRes=function(){try{if(dayRec.sent)return;var tk=(RET.match(/[?&]t=([^&#]+)/)||[])[1];if(!tk)return;var RO=RET.split("/").slice(0,3).join("/"),q=resP();
+    fetch(RO+"/lesson/result",{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain"},body:JSON.stringify({token:decodeURIComponent(tk),r:q.p}),keepalive:true}).then(function(){dayRec.sent=1;try{saveDay()}catch(e){}}).catch(function(){})}catch(e){}};
+  window.goRumiyo=function(){var q=resP(),ms=q.ms,p=q.p;
     try{ms.forEach(function(k){var cur=dayRec.v[k];dayRec.v[k]=pk(grade(nr(cur||newRec()),false,today()))});saveDay();saveG()}catch(e){}
     location.href=RET+xSep(RET)+"r="+encodeURIComponent(p)+(location.hash||"")};
   var oHomeR=window.home;window.home=function(){oHomeR.apply(this,arguments);
@@ -159,7 +163,7 @@ if(RET){
       var ns=document.querySelectorAll("#app .note");for(var i=0;i<ns.length;i++)if(/botga qaytib/i.test(ns[i].textContent))ns[i].textContent=done?"🎉 Bugungi dars tayyor! Endi Rumiyo bilan gaplashing: u talaffuzingizni tuzatadi.":"";
       var w=document.createElement("div");w.className="bd";w.style.textAlign="center";
       var b=document.createElement("button");b.className="btn";b.style.marginTop="14px";b.textContent="🗣 Rumiyo bilan gaplashish";
-      if(done){b.onclick=function(){goGo(b,goRumiyo)}}
+      if(done){b.onclick=function(){goGo(b,goRumiyo)};autoRes()}
       else{b.disabled=true;b.style.background="#3b3b3b";b.style.color="#9a9a9a";b.style.boxShadow="0 4px 0 #262626";b.style.cursor="not-allowed";
         var h=document.createElement("div");h.className="note";h.style.cssText="text-align:center;margin-top:8px";h.textContent="Avval darsni tugating: yuqoridagi hamma bosqichni o'ting. Tugagach bu tugma yashil bo'ladi.";w.appendChild(b);w.appendChild(h)}
       if(done)w.appendChild(b);
