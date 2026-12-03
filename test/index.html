@@ -402,6 +402,9 @@ function confetti() {
 
 const RET = (() => { try { const r = new URLSearchParams(location.search).get("ret"); return r && /^https:\/\//.test(r) ? r : null; } catch (e) { return null; } })();
 function sendResult() {
+  if (window.parent !== window) {   // Rumiyo sahifasi ichida ochilgan: natijani Rumiyoga beramiz, u darrov chiqadi (3D allaqachon yuklangan)
+    try { window.parent.postMessage({ rumiyoPr: JSON.stringify(result) }, "*"); return; } catch (e) {}
+  }
   if (RET) {   // Rumiyo saytidan kelgan: natija sayt orqali botga o'tadi
     try { tg.disableClosingConfirmation(); } catch (e) {}
     location.href = RET + (RET.indexOf("?") < 0 ? "?" : "&") + "pr=" + encodeURIComponent(JSON.stringify(result)) + (location.hash || "");
