@@ -339,7 +339,12 @@ function mk(u){var q=[];
     var idx=its.map(function(_,i){return i}),h=Math.ceil(idx.length/2);
     q=arr2;if(idx.length>=4){q.splice(Math.ceil(q.length/2),0,mkMatch(sh(idx).slice(0,Math.min(5,h))));q.push(mkMatch(sh(idx).slice(0,Math.min(5,h))))}}
   return q}
-function start(u){var q=mk(u);L={u:u,q:q,i:0,d:0,tot:q.length,hp:5,st:"ask",sel:null,pick:[],xp:0,err:0,wrongK:{},res:[]};draw()}
+function start(u){var q=mk(u);
+  /* ANKI: muddati kelgan eski gaplar (oldingi kunlardan) shu qismga aralashtiriladi — esdan chiqmasin */
+  if(u<UN.length&&UN[u].m!=="see"&&OLD.length){var add=OLD.splice(0,OLDPER).map(exOld),t0=0;
+    while(t0<q.length&&q[t0].t==="teach")t0++;
+    add.forEach(function(e){var pos=t0+1+Math.floor(Math.random()*Math.max(1,q.length-t0-1));q.splice(Math.min(pos,q.length),0,e)})}
+  L={u:u,q:q,i:0,d:0,tot:q.length,hp:5,st:"ask",sel:null,pick:[],xp:0,err:0,wrongK:{},res:[]};draw()}
 
 function draw(){var it=L.q[L.i];if(!it)return L.test?finTest():L.rev?finRev():fin();var s=it.item,b="",ft="";
   if(it.t==="teach"){var nT=L.q.filter(function(x){return x.t==="teach"&&!x.re}).length,nth=L.q.slice(0,L.i+1).filter(function(x){return x.t==="teach"&&!x.re}).length;
@@ -520,7 +525,7 @@ function init(){
       var r=S["s"+DAY];if(r&&r.ver!==COURSE)r=null;dayRec={v:(r&&r.v)||[],p:(r&&r.p)||0}}
     if(TESTMODE&&day)return startTest();
     if(REVMODE){var dl=dueAll();return dl.length?startReview(dl):memo()}
-    OLD=dueAll().filter(function(w){return w.day!==DAY}).slice(0,Math.min(28,UN.length*7));OLDPER=Math.min(7,Math.ceil(OLD.length/UN.length))||1;
+    OLD=dueAll().filter(function(w){return w.day!==DAY}).slice(0,Math.min(28,UN.length*7));var nPlay=UN.filter(function(u){return u.m!=="see"}).length||1;OLDPER=Math.min(7,Math.ceil(OLD.length/nPlay))||1;
     home()})}
 init();
 </script>
