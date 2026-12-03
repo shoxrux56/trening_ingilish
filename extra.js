@@ -154,8 +154,9 @@ if(RET){
       [].forEach.call(document.querySelectorAll("#app .note"),function(x){if(/botga qaytib/i.test(x.textContent))nt=x});   /* «🔁 eski gaplar» xulosasi o'chib ketmasin */
       try{autoRes()}catch(e){}   /* dars tugadi: natija darrov yuboriladi (odam ilovani shu yerda yopsa ham bot darsni tugatadi) */
       if(bt){if(!nt){nt=document.createElement("div");nt.className="note";bt.parentNode.insertBefore(nt,bt)}
-        nt.textContent="🎉 Dars tugadi! Endi Rumiyo bilan shu gaplarni ayting: u talaffuzingizni tuzatadi va darsni baholaydi.";
-        bt.textContent="🗣 Rumiyo bilan gaplashish";bt.onclick=function(){goGo(bt,goRumiyo)}}}}catch(e){}};
+        if(EMB){nt.textContent="🎉 Dars tugadi!";bt.textContent="▶️ Davom etish";bt.onclick=function(){goRumiyo()};setTimeout(function(){try{goRumiyo()}catch(e){}},1500);}   /* sayt ichida: o'zi Rumiyoga qaytadi, tugma kerak emas */
+        else{nt.textContent="🎉 Dars tugadi! Endi Rumiyo bilan shu gaplarni ayting: u talaffuzingizni tuzatadi va darsni baholaydi.";
+        bt.textContent="🗣 Rumiyo bilan gaplashish";bt.onclick=function(){goGo(bt,goRumiyo)}}}}}catch(e){}};
   /* Rumiyo sayti uyqudan uyg'onguncha 10-40 soniya ketishi mumkin: oldindan uyg'otamiz va bosilganda holatni ko'rsatamiz (ilgari odam 5 marta bosardi) */
   try{var RO=RET.split("/").slice(0,3).join("/");setTimeout(function(){fetch(RO+"/",{mode:"no-cors",cache:"no-store"}).catch(function(){})},800)}catch(e){}
   window.goGo=function(b,fn){if(b._go)return;b._go=1;var old=b.textContent;b.disabled=true;b.textContent="⏳ Rumiyo ochilmoqda… biroz kuting";
@@ -171,6 +172,11 @@ if(RET){
     try{ms.forEach(function(k){var cur=dayRec.v[k];dayRec.v[k]=pk(grade(nr(cur||newRec()),false,today()))});saveDay();saveG()}catch(e){}
     goTop(RET+xSep(RET)+"r="+encodeURIComponent(p)+(location.hash||""))};
   var oHomeR=window.home;window.home=function(){oHomeR.apply(this,arguments);
+    try{if(EMB){var dn=dayRec.p>=UN.length;[].forEach.call(document.querySelectorAll("#app .note"),function(x){if(/botga qaytib/i.test(x.textContent))x.textContent=""});
+      if(dn){autoRes();var pt=document.querySelector("#app .path"),wb=document.createElement("div");wb.className="bd";wb.style.textAlign="center";
+        var bb=document.createElement("button");bb.className="btn";bb.style.marginTop="14px";bb.textContent="▶️ Davom etish";bb.onclick=function(){goRumiyo()};wb.appendChild(bb);
+        if(pt)pt.insertAdjacentElement("afterend",wb);else document.getElementById("app").appendChild(wb)}
+      return}}catch(e){}       /* sayt ichida: «Rumiyo bilan gaplashish» tugmasi kerak emas (Rumiyo shu saytning o'zida) */
     try{if(!GDAY){var done=dayRec.p>=UN.length,pth=document.querySelector("#app .path");
       var ns=document.querySelectorAll("#app .note");for(var i=0;i<ns.length;i++)if(/botga qaytib/i.test(ns[i].textContent))ns[i].textContent=done?"🎉 Bugungi dars tayyor! Endi Rumiyo bilan gaplashing: u talaffuzingizni tuzatadi.":"";
       var w=document.createElement("div");w.className="bd";w.style.textAlign="center";
