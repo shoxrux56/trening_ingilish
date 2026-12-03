@@ -138,6 +138,8 @@ window.xbc=function(){var S=window.xb;if(S.done){S.i++;return bDraw()}
 /* ============ Rumiyo sayti ichida: dars -> test -> qaytish (ret rejimi) ============ */
 var RET=Q.get("ret");if(RET&&!/^https:\/\//.test(RET))RET=null;
 function xSep(u){return u.indexOf("?")<0?"?":"&"}
+var EMB=Q.get("emb")==="1"&&window.parent!==window;      /* Rumiyo sayti ichida ochilgan: o'tish ota sahifada bo'ladi (Rumiyo allaqachon yuklangan) */
+function goTop(u){if(EMB){try{parent.postMessage({rumiyoGo:u},"*");return}catch(e){}}location.href=u}
 if(RET){
   /* suhbatda Rumiyo tuzatgan xatolar oddiy «🔁 Takrorlash» bo'lib darsga aralashadi */
   (function(){try{var tk=(RET.match(/[?&]t=([^&#]+)/)||[])[1];if(!tk)return;var RO=RET.split("/").slice(0,3).join("/");tk=decodeURIComponent(tk);
@@ -160,14 +162,14 @@ if(RET){
     var nt=document.createElement("div");nt.className="note";nt.style.cssText="text-align:center;margin-top:8px";nt.textContent="Rumiyo uyg'onyapti, bu 10–30 soniya olishi mumkin. Qayta bosmang.";b.parentNode.appendChild(nt);
     try{fn()}catch(e){}
     setTimeout(function(){b._go=0;b.disabled=false;b.textContent="🔁 Qayta urinish";if(nt.parentNode)nt.textContent="Hali ochilmadi. Internetni tekshirib, yana bosing."},40000)};
-  window.gtRum=function(){location.href=RET+xSep(RET)+"gt="+gramIdx(DAY)+(location.hash||"")};
+  window.gtRum=function(){goTop(RET+xSep(RET)+"gt="+gramIdx(DAY)+(location.hash||""))};
   function resP(){var N=its.length,ms=Object.keys(window.WK||{}).map(Number).filter(function(k){return k>=0&&k<N});return {ms:ms,p:JSON.stringify({l:LID,s:N-ms.length,n:N,w:ms.slice(0,3).map(function(k){return String(its[k][1]).slice(0,80)})})}}
   /* Dars tugashi bilan natija Rumiyo serveriga o'zi yuboriladi: odam Rumiyo tugmasini bosmasa ham bot darsni tugatadi va keyingisini ochadi */
   window.autoRes=function(){try{if(dayRec.sent)return;var tk=(RET.match(/[?&]t=([^&#]+)/)||[])[1];if(!tk)return;var RO=RET.split("/").slice(0,3).join("/"),q=resP();
     fetch(RO+"/lesson/result",{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain"},body:JSON.stringify({token:decodeURIComponent(tk),r:q.p}),keepalive:true}).then(function(){dayRec.sent=1;try{saveDay()}catch(e){}}).catch(function(){})}catch(e){}};
   window.goRumiyo=function(){var q=resP(),ms=q.ms,p=q.p;
     try{ms.forEach(function(k){var cur=dayRec.v[k];dayRec.v[k]=pk(grade(nr(cur||newRec()),false,today()))});saveDay();saveG()}catch(e){}
-    location.href=RET+xSep(RET)+"r="+encodeURIComponent(p)+(location.hash||"")};
+    goTop(RET+xSep(RET)+"r="+encodeURIComponent(p)+(location.hash||""))};
   var oHomeR=window.home;window.home=function(){oHomeR.apply(this,arguments);
     try{if(!GDAY){var done=dayRec.p>=UN.length,pth=document.querySelector("#app .path");
       var ns=document.querySelectorAll("#app .note");for(var i=0;i<ns.length;i++)if(/botga qaytib/i.test(ns[i].textContent))ns[i].textContent=done?"🎉 Bugungi dars tayyor! Endi Rumiyo bilan gaplashing: u talaffuzingizni tuzatadi.":"";
@@ -187,7 +189,7 @@ if(RET){
       var d=document.createElement("div");d.style.marginTop="14px";
       d.innerHTML=(pass?"":'<button class="op" style="text-align:center" id="retry">🔁 Testni qayta yechish</button><br><br>')+'<button class="btn" id="retb">🗣 Rumiyoga qaytish</button>';
       host.appendChild(d);
-      var rb=document.getElementById("retb");if(rb)rb.onclick=function(){goGo(rb,function(){location.href=RET+xSep(RET)+"r="+encodeURIComponent(p)+(location.hash||"")})};
+      var rb=document.getElementById("retb");if(rb)rb.onclick=function(){goGo(rb,function(){goTop(RET+xSep(RET)+"r="+encodeURIComponent(p)+(location.hash||""))})};
       var rt=document.getElementById("retry");if(rt)rt.onclick=function(){startTest()}}}catch(e){}return r};
 }
 if((XM==="exam"||XM==="week")&&!xStarted&&!/Yuklanmoqda/.test($("#app").innerText))home();
