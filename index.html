@@ -410,7 +410,7 @@ function chk(){var it=L.q[L.i],s=it.item,ok;
   else if(!ok&&it.k>=0&&!it.re&&L.wrongK)L.wrongK[it.k]=1;
   if(ok){snd(660);snd(880,.2);hap(true);L.xp+=10}
   else{snd(200,.3);hap(false);L.err++;
-    if(L.test){L.miss.push(it.k)}else{L.hp--;(window.WK=window.WK||{})[it.k]=1;L.q.push(mkEx(it.t,s,it.k));L.tot++;if(L.rev||wasOld)L.q.splice(L.i+1,0,{t:"teach",item:s,k:-1,re:1})}}
+    if(L.test){L.miss.push(it.k)}else{if(!wasOld)L.hp--;/* eski (takrorlash) gapni unutish jonni olmaydi: Anki uchun bu normal */if(it.k>=0)(window.WK=window.WK||{})[it.k]=1;L.q.push(mkEx(it.t,s,it.k));L.tot++;if(L.rev||wasOld)L.q.splice(L.i+1,0,{t:"teach",item:s,k:-1,re:1})}}
   draw();
   if(ok){var cit=it;setTimeout(function(){if(L&&L.q[L.i]===cit&&L.st==="ok")nxt(1)},750)}}
 function skipQ(){var it=L.q[L.i];if(!it||L.st!=="ask")return;if(it.t!=="build"&&it.t!=="dict")L.sel=-1;else L.pick=[];chk()}
@@ -548,4 +548,4 @@ function init(){
 init();
 </script>
 <script src="gram2.js"></script>
-<div style="position:fixed;right:8px;bottom:4px;font-size:11px;opacity:.45;pointer-events:none">v24</div><script src="extra.js?v=24"></script></body></html>
+<div style="position:fixed;right:8px;bottom:4px;font-size:11px;opacity:.45;pointer-events:none">v24</div><script src="extra.js?v=25"></script></body></html>

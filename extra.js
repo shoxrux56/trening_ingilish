@@ -140,7 +140,9 @@ var RET=Q.get("ret");if(RET&&!/^https:\/\//.test(RET))RET=null;
 function xSep(u){return u.indexOf("?")<0?"?":"&"}
 if(RET){
   var oFinR=window.fin;window.fin=function(){var u0=(L&&typeof L.u==="number")?L.u:-1;oFinR.apply(this,arguments);
-    try{if(u0>=UN.length-1){var bt=document.querySelector("#app .btn"),nt=document.querySelector("#app .note");
+    try{if(u0>=UN.length-1){var bt=document.querySelector("#app .btn"),nt=null;
+      [].forEach.call(document.querySelectorAll("#app .note"),function(x){if(/botga qaytib/i.test(x.textContent))nt=x});   /* «🔁 eski gaplar» xulosasi o'chib ketmasin */
+      try{autoRes()}catch(e){}   /* dars tugadi: natija darrov yuboriladi (odam ilovani shu yerda yopsa ham bot darsni tugatadi) */
       if(bt){if(!nt){nt=document.createElement("div");nt.className="note";bt.parentNode.insertBefore(nt,bt)}
         nt.textContent="🎉 Dars tugadi! Endi Rumiyo bilan shu gaplarni ayting: u talaffuzingizni tuzatadi va darsni baholaydi.";
         bt.textContent="🗣 Rumiyo bilan gaplashish";bt.onclick=function(){goGo(bt,goRumiyo)}}}}catch(e){}};
@@ -151,7 +153,7 @@ if(RET){
     try{fn()}catch(e){}
     setTimeout(function(){b._go=0;b.disabled=false;b.textContent="🔁 Qayta urinish";if(nt.parentNode)nt.textContent="Hali ochilmadi. Internetni tekshirib, yana bosing."},40000)};
   window.gtRum=function(){location.href=RET+xSep(RET)+"gt="+gramIdx(DAY)+(location.hash||"")};
-  function resP(){var N=its.length,ms=Object.keys(window.WK||{}).map(Number).filter(function(k){return k<N});return {ms:ms,p:JSON.stringify({l:LID,s:N-ms.length,n:N,w:ms.slice(0,3).map(function(k){return String(its[k][1]).slice(0,80)})})}}
+  function resP(){var N=its.length,ms=Object.keys(window.WK||{}).map(Number).filter(function(k){return k>=0&&k<N});return {ms:ms,p:JSON.stringify({l:LID,s:N-ms.length,n:N,w:ms.slice(0,3).map(function(k){return String(its[k][1]).slice(0,80)})})}}
   /* Dars tugashi bilan natija Rumiyo serveriga o'zi yuboriladi: odam Rumiyo tugmasini bosmasa ham bot darsni tugatadi va keyingisini ochadi */
   window.autoRes=function(){try{if(dayRec.sent)return;var tk=(RET.match(/[?&]t=([^&#]+)/)||[])[1];if(!tk)return;var RO=RET.split("/").slice(0,3).join("/"),q=resP();
     fetch(RO+"/lesson/result",{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain"},body:JSON.stringify({token:decodeURIComponent(tk),r:q.p}),keepalive:true}).then(function(){dayRec.sent=1;try{saveDay()}catch(e){}}).catch(function(){})}catch(e){}};
