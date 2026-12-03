@@ -308,7 +308,7 @@ function rEnd(){var it=L.q[L.i];if(!it||it.done)return;it.done=1;rStop();var xp=
   var tot=it.ri+1>it.qs.length?it.qs.length:it.ri+1;
   $("#app").innerHTML='<div class="top"><button class="x" onclick="home()">✕</button><div class="pg"><i style="width:'+(L.d/L.tot*100)+'%"></i></div><span></span></div><div class="bd"><div class="end" style="min-height:0"><div class="e">'+(it.lives<=0?"💥":it.sc>=it.qs.length*.8?"🏆":"⚡")+'</div><h1>'+it.sc+' / '+it.qs.length+'</h1><p>'+(it.lives<=0?"Jonlar tugadi · ":"")+'🔥 eng uzun seriya: '+it.best+' · +'+xp+' XP</p></div></div><div class="ft ok"><button class="btn" onclick="L.i++;L.st=\'ask\';draw()">Davom etish</button></div>'}
 function fixAdj(a){for(var i=1;i<a.length;i++){if(a[i].t===a[i-1].t){for(var j=i+1;j<a.length;j++){if(a[j].t!==a[i-1].t&&(!a[i+1]||a[j].t!==a[i+1].t||j===i+1)){var x=a[i];a[i]=a[j];a[j]=x;break}}}}return a}
-function exOld(w){var e=mkEx(pickType(w.r),w.it,-1);e.old=w;return e}
+function exOld(w){var e=mkEx(pickType(w.r),w.it,-1);e.old=w;e.isOld=w.day;return e}
 /* ===== kun qoliblari: har kun boshqa shakldagi o'yin qismi (DAY bo'yicha aylanadi). Yangisini shu ro'yxatga qo'shing ===== */
 function gk(ks,n){var o=[];while(o.length<n)o=o.concat(sh(ks));return o.slice(0,n)}
 function exs(ts,ks,n){var o=gk(ks,n);return o.map(function(k,i){var t=Array.isArray(ts)?ts[i%ts.length]:ts;return mkEx(t,its[k],k)})}
@@ -527,6 +527,24 @@ function init(){
     if(REVMODE){var dl=dueAll();return dl.length?startReview(dl):memo()}
     OLD=dueAll().filter(function(w){return w.day!==DAY}).slice(0,Math.min(28,UN.length*7));var nPlay=UN.filter(function(u){return u.m!=="see"}).length||1;OLDPER=Math.min(7,Math.ceil(OLD.length/nPlay))||1;
     home()})}
+
+/* ===== ANKI ko'rinishi: eski gap ustida «🔁 Takrorlash» belgisi, javobdan keyin qiziqarli natija ===== */
+(function(){
+  var st=document.createElement("style");
+  st.textContent='.oldtag{display:inline-flex;align-items:center;gap:6px;margin:0 0 10px;padding:6px 12px;border-radius:99px;background:linear-gradient(90deg,#ede9fe,#e0f2fe);color:#5b21b6;font-weight:900;font-size:13px;border:2px solid #ddd6fe;animation:otIn .35s cubic-bezier(.2,1.6,.4,1)}'+
+    '@keyframes otIn{from{transform:scale(.6);opacity:0}}'+
+    '.memtoast{position:fixed;left:50%;top:70px;width:max-content;transform:translate(-50%,-10px);z-index:99;max-width:90vw;padding:12px 18px;border-radius:18px;font-weight:900;font-size:15px;text-align:center;box-shadow:0 8px 24px rgba(0,0,0,.18);opacity:0;transition:.3s;pointer-events:none}'+
+    '.memtoast.on{opacity:1;transform:translate(-50%,0)}.memtoast.ok{background:#d7ffb8;color:#2b6a00;border:2px solid #a5ed6e}.memtoast.no{background:#fff1d6;color:#8a5300;border:2px solid #ffd27a}';
+  document.head.appendChild(st);
+  function toast(t,cls){var e=document.createElement("div");e.className="memtoast "+cls;e.textContent=t;document.body.appendChild(e);
+    requestAnimationFrame(function(){e.classList.add("on")});setTimeout(function(){e.classList.remove("on");setTimeout(function(){e.remove()},400)},1800)}
+  var OKS=["🧠 Esingizda ekan! Barakalla!","🔥 Xotirangiz zo'r!","💪 Unutmabsiz-ku!","🎯 Aniq nishonga!","⭐ Miya — temir!"];
+  var _draw=draw;draw=function(){_draw.apply(this,arguments);try{var it=L&&L.q[L.i];if(it&&it.isOld&&L.st==="ask"){var bd=document.querySelector("#app .bd");
+    if(bd&&!bd.querySelector(".oldtag")){var g=document.createElement("div");g.className="oldtag";g.textContent="🔁 Takrorlash · "+it.isOld+"-kundan";bd.insertBefore(g,bd.firstChild)}}}catch(e){}};
+  var _chk=chk;chk=function(){var it=L&&L.q[L.i],was=it&&it.old;_chk.apply(this,arguments);
+    try{if(was){var r=L.res&&L.res[L.res.length-1];if(r&&r.ok)toast(OKS[Math.floor(Math.random()*OKS.length)]+" Keyingi safar "+r.iv+" kundan keyin so'rayman.","ok");
+      else toast("😅 Hechqisi yo'q! Yana bir ko'ring, ertaga yana so'rayman.","no")}}catch(e){}};
+})();
 init();
 </script>
 <script src="gram2.js"></script>
