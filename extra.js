@@ -140,6 +140,10 @@ var RET=Q.get("ret");if(RET&&!/^https:\/\//.test(RET))RET=null;
 function xSep(u){return u.indexOf("?")<0?"?":"&"}
 var EMB=Q.get("emb")==="1"&&window.parent!==window;      /* Rumiyo sayti ichida ochilgan: o'tish ota sahifada bo'ladi (Rumiyo allaqachon yuklangan) */
 function goTop(u){if(EMB){try{parent.postMessage({rumiyoGo:u},"*");return}catch(e){}}location.href=u}
+if(RET&&!EMB){try{var _m=RET.match(/[?&]t=([^&#]+)/),_o=null;
+  if(_m){var _b=decodeURIComponent(_m[1]).split(".")[0].replace(/-/g,"+").replace(/_/g,"/");_o=JSON.parse(decodeURIComponent(escape(atob(_b+"===".slice((_b.length+3)%4)))))}
+  /* eski «Darsni ochish» tugmasi trenerni to'g'ridan-to'g'ri ochdi: dars endi faqat Rumiyo sayti ichida (u dars tugaganini ham biladi) */
+  if(_o&&+_o.h===2&&(+_o.e||0)>Date.now()/1000+60){document.getElementById("app").innerHTML='<div class="bd" style="text-align:center;padding-top:40vh;font-weight:800">Ochilmoqda…</div>';location.replace(RET);RET=null}}catch(e){}}
 if(RET){
   /* suhbatda Rumiyo tuzatgan xatolar oddiy «🔁 Takrorlash» bo'lib darsga aralashadi */
   (function(){try{var tk=(RET.match(/[?&]t=([^&#]+)/)||[])[1];if(!tk)return;var RO=RET.split("/").slice(0,3).join("/");tk=decodeURIComponent(tk);

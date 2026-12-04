@@ -7,7 +7,11 @@
 (function(){try{var q=new URLSearchParams(location.search);if(q.get("emb")!=="1"||window.parent===window)return;var n=0,W={};
 addEventListener("message",function(e){var d=e.data;if(e.source===parent&&d&&d.csRes&&W[d.csRes]){W[d.csRes](d.err,d.val);delete W[d.csRes]}});
 function rpc(op,args,cb){var id="c"+(++n);W[id]=cb||function(){};parent.postMessage({csReq:id,op:op,args:args},"*");setTimeout(function(){if(W[id]){W[id]("timeout");delete W[id]}},3000)}
-window.CSPROXY={getKeys:function(cb){rpc("getKeys",[],cb)},getItems:function(k,cb){rpc("getItems",[k],cb)},setItem:function(k,v,cb){rpc("setItem",[k,v],cb)}}}catch(e){}})();</script>
+window.CSPROXY={getKeys:function(cb){rpc("getKeys",[],cb)},getItems:function(k,cb){rpc("getItems",[k],cb)},setItem:function(k,v,cb){rpc("setItem",[k,v],cb)},removeItems:function(k,cb){rpc("removeItems",[k],cb)}}}catch(e){}})();
+/* admin «hammasini nolla» qilgan bo'lsa (tokenda rz belgisi): trenerdagi yutuqlar ham bir marta tozalanadi */
+(function(){try{var q=new URLSearchParams(location.search),rz=q.get("rz")||"";if(!rz){var m=(q.get("ret")||"").match(/[?&]t=([^&#]+)/);
+if(m){var b=decodeURIComponent(m[1]).split(".")[0].replace(/-/g,"+").replace(/_/g,"/");rz=(JSON.parse(decodeURIComponent(escape(atob(b+"===".slice((b.length+3)%4)))))||{}).rz||""}}
+window.RZ=String(rz||"")}catch(e){window.RZ=""}})();</script>
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
 <style>
 :root{box-sizing:border-box;--bg:#fff;--tx:#3c3c3c;--mut:#777;--bd:#e5e5e5;--g:#58cc02;--gd:#46a302;--b:#1cb0f6;--bd2:#1899d6;--r:#ff4b4b;--rl:#ffdfe0;--gl:#d7ffb8;--sel:#ddf4ff;color-scheme:light}
@@ -119,14 +123,22 @@ var Store={
   loadLocal:function(){try{return JSON.parse(localStorage.getItem("rm_en_srs2")||"{}")}catch(e){return {}}},
   saveLocal:function(m){try{localStorage.setItem("rm_en_srs2",JSON.stringify(m))}catch(e){}},
   all:function(){var self=this;return new Promise(function(res){
-    var loc=self.loadLocal(),c=self.cloud();if(!c)return res(loc);
+    var RZ=window.RZ||"",lrz="";try{lrz=localStorage.getItem("en_rz")||""}catch(e){}
+    var loc=self.loadLocal(),c=self.cloud();
+    if(RZ&&lrz!==RZ){loc={};self.saveLocal(loc);try{localStorage.setItem("en_rz",RZ)}catch(e){}}      /* noldan: shu qurilmadagi yutuqlar o'chdi */
+    if(!c)return res(loc);
     var done=false,t=setTimeout(function(){if(!done){done=true;res(loc)}},3500);
     function fin(v){if(!done){done=true;clearTimeout(t);res(v)}}
-    try{c.getKeys(function(e,keys){if(e||!keys||!keys.length)return fin(loc);
+    try{c.getKeys(function(e,keys){if(e||!keys||!keys.length){if(RZ&&!e)try{c.setItem("en_rz",RZ,function(){})}catch(x){}return fin(loc)}
+      if(RZ){var st=keys.filter(function(k){return /^en_(s\d+|g)$/.test(k)});
+        return c.getItems(["en_rz"],function(e3,o3){if(!e3&&o3&&o3.en_rz===RZ)return go();
+          try{if(st.length&&c.removeItems)c.removeItems(st,function(){});else st.forEach(function(k){c.setItem(k,"",function(){})})}catch(x){}
+          try{c.setItem("en_rz",RZ,function(){})}catch(x){}fin({})})}
+      go();function go(){
       keys=keys.filter(function(k){return /^en_(s\d+|g)$/.test(k)});
       c.getItems(keys,function(e2,o){var m=Object.assign({},loc);
         if(!e2&&o)for(var k0 in o){var k=k0.slice(3);try{var r=JSON.parse(o[k0]);if(!m[k]||(r.t||0)>(m[k].t||0))m[k]=r}catch(x){}}
-        self.saveLocal(m);fin(m)})})}catch(x){fin(loc)}})},
+        self.saveLocal(m);fin(m)})}})}catch(x){fin(loc)}})},
   put:function(key,rec){rec.t=Date.now();var m=this.loadLocal();m[key]=rec;this.saveLocal(m);
     var c=this.cloud();if(c){try{c.setItem("en_"+key,JSON.stringify(rec),function(){})}catch(e){}}return m}
 };
@@ -553,4 +565,4 @@ function init(){
 init();
 </script>
 <script src="gram2.js"></script>
-<div style="position:fixed;right:8px;bottom:4px;font-size:11px;opacity:.45;pointer-events:none">v24</div><script src="extra.js?v=28"></script></body></html>
+<div style="position:fixed;right:8px;bottom:4px;font-size:11px;opacity:.45;pointer-events:none">v24</div><script src="extra.js?v=29"></script></body></html>
