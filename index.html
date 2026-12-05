@@ -184,7 +184,7 @@ function home(){try{rStop()}catch(e){}if(!DAYS[DAY-1])return memo();if(L&&L.dirt
   var day=DAYS[DAY-1];its=day.i;
   var nodes=UN.map(function(u,i){var st=i<dayRec.p?"done":i===dayRec.p?"cur":"lock";return node(i,st,u.e,u.n)});
   var gf=gramFor(DAY);if(gf&&GDAY)nodes=[gNode(0,gf),gTest(1,gf)];else {
-  var mst=dayRec.p>UN.length?"done":dayRec.p===UN.length?"cur":"lock";if(!/^https:\/\//.test(new URLSearchParams(location.search).get("ret")||""))nodes.push(node(UN.length,mst,"🏆","Yakuniy test"));
+  var mst=dayRec.p>UN.length?"done":dayRec.p===UN.length?"cur":"lock";/* yakuniy test olib tashlandi: darsni Rumiyo baholaydi, natija oxirgi qismdan keyin o'zi yuboriladi */
     if(gf&&dayRec.p>UN.length)nodes.push('<div class="note" style="text-align:center;margin:18px 0 0">😌 Dam olish: grammatika (gap yodlash yo\'q)</div>',gNode(UN.length+1,gf),gTest(UN.length+2,gf))}
   $("#app").innerHTML='<div class="hd"><span class="y">🔥 '+G.sk+'</span><span class="p">⭐ '+G.xp+' XP</span><span class="h">❤️ 5</span></div>'+
     '<div class="unit"><small>'+day.lv+'</small><h2>'+day.e+' '+esc(day.t)+(day.k>1?' ('+day.p+'/'+day.k+')':'')+'</h2><div class="sit">📍 '+esc(day.s)+'</div></div>'+
