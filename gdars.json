@@ -1146,6 +1146,539 @@
 "I → my"
 ]
 ]
+},
+{
+"id": "en-a1-3",
+"lv": "A1",
+"o": 3,
+"t": "Grammatika: a, an va ko'plik -s",
+"s": "«Bitta olma», «ikkita kitob»: a / an va so'z oxiridagi -s, -es",
+"rule": [
+[
+"b",
+"bitta, undosh tovush oldidan",
+"a",
+"a book, a car"
+],
+[
+"r",
+"bitta, unli tovush oldidan (a, e, i, o, u)",
+"an",
+"an apple, an egg"
+],
+[
+"y",
+"ko'plik",
+"-s",
+"two books"
+],
+[
+"g",
+"s, x, sh, ch bilan tugasa",
+"-es",
+"two boxes"
+]
+],
+"rnote": "a / an = «bitta». Ko'plik: o'zbekcha -lar = inglizcha -s",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "🛒",
+"t": "Bozorda"
+},
+"say": "Salom! Lola do'konda: «Bitta olma va ikkita banan bering». Inglizchada «bitta» va «ko'p» ni ko'rsatadigan kichkina so'zlar bor. Bugun ularni o'rganamiz — bu juda oson!"
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"[bitta] kitob",
+"o'zbekcha",
+"b"
+],
+"b": [
+"[a] book",
+"inglizcha",
+"r"
+]
+},
+"say": "O'zbekchada ko'pincha «bitta» demaymiz, shunchaki «kitob» deymiz. Inglizchada esa bitta narsa oldida deyarli doim kichkina **a** turadi: **a book** — bir kitob, **a car** — bir mashina. Bu «bitta» degani.",
+"ask": {
+"q": "«Bu mashina» — This is ___ car.",
+"o": [
+"a",
+"an",
+"—"
+],
+"ok": "Barakalla! a car.",
+"no": "Bitta narsa oldida a kerak: a car."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"[a] book · [a] pen",
+"undosh tovush — a",
+"b"
+],
+[
+"[an] apple · [an] egg",
+"unli tovush — an",
+"r"
+]
+]
+},
+"say": "Agar keyingi so'z unli tovush — a, e, i, o, u — bilan boshlansa, **a** emas, **an** deymiz. Sababi oddiy: «a apple» deyish qiyin, «an apple» esa yumshoq chiqadi. **An apple, an egg, an orange**.",
+"ask": {
+"q": "___ orange",
+"o": [
+"an",
+"a",
+"—"
+],
+"ok": "Zo'r! orange unli bilan boshlanadi — an.",
+"no": "o — unli tovush, demak an orange."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"kitob[lar]",
+"o'zbekcha: -lar",
+"b"
+],
+"b": [
+"book[s]",
+"inglizcha: -s",
+"r"
+]
+},
+"say": "Endi ko'plik. O'zbekchada **-lar** qo'shamiz: kitoblar. Inglizchada **-s** qo'shamiz: **books**. Bir farqi bor: sondan keyin ham -s kerak! O'zbekcha «ikkita kitob», inglizcha esa **two books**.",
+"ask": {
+"q": "«Uchta mushuk»?",
+"o": [
+"three cats",
+"three cat",
+"a three cats"
+],
+"ok": "Qoyil! Sondan keyin ham -s: three cats.",
+"no": "Inglizchada sondan keyin ham -s: three cats."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"box → box[es]",
+"x bilan tugasa",
+"g"
+],
+[
+"bus → bus[es]",
+"s bilan tugasa",
+"g"
+],
+[
+"[a] → yo'q",
+"ko'plikda a qo'yilmaydi",
+"r"
+]
+]
+},
+"say": "So'z **s, x, sh, ch** bilan tugasa, -s emas, **-es** qo'shamiz, chunki shunday aytish oson: **box — boxes**, **bus — buses**, **watch — watches**. Va eslang: ko'plikda **a** bo'lmaydi. «a books» — xato, **books** — to'g'ri.",
+"ask": {
+"q": "«Ikkita quti»?",
+"o": [
+"two boxes",
+"two boxs",
+"two box"
+],
+"ok": "Ajoyib! x bilan tugaydi — boxes.",
+"no": "box x bilan tugaydi, demak -es: two boxes."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: bitta narsa — **a**, unli tovushdan oldin — **an**. Ko'p narsa — **-s**, s, x, sh, ch dan keyin — **-es**. Sondan keyin ham -s! Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+920301,
+"I have a car.",
+"Mening mashinam bor.",
+"🚗",
+"bitta, undosh → a",
+[
+"I have an car.",
+"I have car."
+]
+],
+[
+920302,
+"She eats an apple.",
+"U olma yeydi.",
+"🍎",
+"apple unli bilan → an",
+[
+"She eats a apple.",
+"She eats apple."
+]
+],
+[
+920303,
+"I have two brothers.",
+"Mening ikkita akam bor.",
+"👬",
+"ko'plik → -s",
+[
+"I have two brother.",
+"I have a two brothers."
+]
+],
+[
+920304,
+"There are three boxes.",
+"Uchta quti bor.",
+"📦",
+"x bilan tugaydi → -es",
+[
+"There are three boxs.",
+"There are three box."
+]
+],
+[
+920305,
+"This is an egg.",
+"Bu tuxum.",
+"🥚",
+"egg unli bilan → an",
+[
+"This is a egg.",
+"This is egg."
+]
+],
+[
+920306,
+"He is a teacher.",
+"U o'qituvchi.",
+"👨‍🏫",
+"kasb oldidan ham → a",
+[
+"He is teacher.",
+"He is an teacher."
+]
+],
+[
+920307,
+"I need five books.",
+"Menga beshta kitob kerak.",
+"📚",
+"sondan keyin ham -s",
+[
+"I need five book.",
+"I need a five books."
+]
+],
+[
+920308,
+"We have two buses.",
+"Bizda ikkita avtobus bor.",
+"🚌",
+"s bilan tugaydi → -es",
+[
+"We have two buss.",
+"We have two bus."
+]
+],
+[
+920309,
+"She has an orange.",
+"Unda apelsin bor.",
+"🍊",
+"orange unli bilan → an",
+[
+"She has a orange.",
+"She has orange."
+]
+],
+[
+920310,
+"My friends are here.",
+"Do'stlarim shu yerda.",
+"👫",
+"ko'plik → friends",
+[
+"My friend are here.",
+"My a friends are here."
+]
+],
+[
+920311,
+"It is an old house.",
+"Bu eski uy.",
+"🏚️",
+"old unli bilan → an",
+[
+"It is a old house.",
+"It is old a house."
+]
+],
+[
+920312,
+"I want two watches.",
+"Menga ikkita soat kerak.",
+"⌚",
+"ch bilan tugaydi → -es",
+[
+"I want two watchs.",
+"I want two watch."
+]
+]
+],
+"q": [
+[
+"I have ___ car.",
+"a",
+"an",
+"two",
+"bitta, undosh → a",
+"I have a car.",
+"Mening mashinam bor."
+],
+[
+"She eats ___ apple.",
+"an",
+"a",
+"two",
+"unli tovush → an",
+"She eats an apple.",
+"U olma yeydi."
+],
+[
+"I have two ___.",
+"brothers",
+"brother",
+"a brother",
+"sondan keyin → -s",
+"I have two brothers.",
+"Mening ikkita akam bor."
+],
+[
+"There are three ___.",
+"boxes",
+"boxs",
+"box",
+"x → -es",
+"There are three boxes.",
+"Uchta quti bor."
+],
+[
+"This is ___ egg.",
+"an",
+"a",
+"two",
+"unli tovush → an",
+"This is an egg.",
+"Bu tuxum."
+],
+[
+"He is ___ teacher.",
+"a",
+"an",
+"two",
+"kasb, undosh → a",
+"He is a teacher.",
+"U o'qituvchi."
+],
+[
+"I need five ___.",
+"books",
+"book",
+"bookes",
+"ko'plik → -s",
+"I need five books.",
+"Menga beshta kitob kerak."
+],
+[
+"We have two ___.",
+"buses",
+"buss",
+"bus",
+"s → -es",
+"We have two buses.",
+"Bizda ikkita avtobus bor."
+],
+[
+"It is ___ old house.",
+"an",
+"a",
+"two",
+"old unli bilan → an",
+"It is an old house.",
+"Bu eski uy."
+],
+[
+"I want two ___.",
+"watches",
+"watchs",
+"watch",
+"ch → -es",
+"I want two watches.",
+"Menga ikkita soat kerak."
+]
+],
+"bins": [
+[
+"b",
+"1️⃣",
+"a"
+],
+[
+"r",
+"🅰️",
+"an"
+],
+[
+"y",
+"➕",
+"-s"
+],
+[
+"g",
+"📦",
+"-es"
+]
+],
+"box": [
+[
+"___ book",
+0,
+"bitta kitob",
+"undosh → a"
+],
+[
+"___ apple",
+1,
+"bitta olma",
+"unli → an"
+],
+[
+"two cat___",
+2,
+"ikkita mushuk",
+"ko'plik → -s"
+],
+[
+"three box___",
+3,
+"uchta quti",
+"x → -es"
+],
+[
+"___ egg",
+1,
+"bitta tuxum",
+"unli → an"
+],
+[
+"___ car",
+0,
+"bitta mashina",
+"undosh → a"
+],
+[
+"two bus___",
+3,
+"ikkita avtobus",
+"s → -es"
+],
+[
+"five pen___",
+2,
+"beshta ruchka",
+"ko'plik → -s"
+],
+[
+"___ orange",
+1,
+"bitta apelsin",
+"unli → an"
+],
+[
+"___ dog",
+0,
+"bitta it",
+"undosh → a"
+],
+[
+"two watch___",
+3,
+"ikkita soat",
+"ch → -es"
+],
+[
+"four friend___",
+2,
+"to'rtta do'st",
+"ko'plik → -s"
+],
+[
+"___ umbrella",
+1,
+"bitta soyabon",
+"unli → an"
+],
+[
+"___ house",
+0,
+"bitta uy",
+"undosh → a"
+],
+[
+"two dish___",
+3,
+"ikkita likop",
+"sh → -es"
+],
+[
+"six girl___",
+2,
+"oltita qiz",
+"ko'plik → -s"
+],
+[
+"___ ice cream",
+1,
+"bitta muzqaymoq",
+"unli → an"
+],
+[
+"___ teacher",
+0,
+"bitta o'qituvchi",
+"undosh → a"
+],
+[
+"three class___",
+3,
+"uchta sinf",
+"s → -es"
+],
+[
+"ten apple___",
+2,
+"o'nta olma",
+"ko'plik → -s"
+]
+]
 }
 ]
 }
