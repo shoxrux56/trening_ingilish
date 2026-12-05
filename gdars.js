@@ -77,7 +77,7 @@ var _home=home;home=function(){
 function setup(){window.GDLON=1;var items=GDL.i.map(function(x){var a=x.slice(0,5);a.wrong=x[5]||[];return a});
   var day={lv:GDL.lv,t:GDL.t,e:"📘",s:GDL.s||"",k:1,p:1,i:items,gl:1};DAYS.push(day);DAY=DAYS.length;its=items;POOL=items.slice();OLD=[];
   var all=items.map(function(_,k){return k});
-  UN=[{k:[],e:"🎬",n:"Tushuntirish",m:"gex"}].concat(GDL.box&&GDL.bins?[{k:[],e:"⚡",n:"Quti o'yini",m:"gbox"}]:[{k:all,e:"🎮",n:"Mashq",m:"gplay"},{k:[],e:"🏃",n:"Poyga",m:"grace"}]);
+  UN=[{k:[],e:"🎬",n:"Tushuntirish",m:"gex"},{k:all,e:"🧩",n:"Mashq",m:"mash"}].concat(GDL.box&&GDL.bins?[{k:[],e:"⚡",n:"Quti o'yini",m:"gbox"}]:[]);   /* oddiy dars kabi: tushuntirish → mashq → yomg'ir */
   var r=S["gl_"+GLID];dayRec={v:[],p:(r&&r.p)||0};
   window.saveDay=function(){Store.put("gl_"+GLID,{p:dayRec.p});S["gl_"+GLID]={p:dayRec.p}}}
 
@@ -93,6 +93,11 @@ var _mkEx=mkEx;mkEx=function(t,it,k){if(t==="gq"&&it&&it.gq)return mkGq(it);if(t
 function raceQs(){var qs=[],pool=[];while(qs.length<15){if(!pool.length)pool=sh(GDL.q);var q=pool.pop();
     qs.push({k:-1,p:q[0].replace("___","＿＿")+"  ("+(q[6]||"")+")",o:sh([q[1],q[2],q[3]].filter(Boolean)),a:q[1]})}return qs}
 var _mk=mk;mk=function(u){var U=UN[u];if(!GDL||!U)return _mk.apply(this,arguments);
+  if(U.m==="mash"){   /* 5 ta topshiriq, oddiy darsdagidek: 2 × gap tuzish, eshitib tuzish, 2 × to'g'ri shaklni tanlash */
+    var g=sh(U.k),used=[],take=function(f){var k=g.filter(function(x){return used.indexOf(x)<0&&(!f||f(x))})[0];if(k==null)k=g.filter(function(x){return used.indexOf(x)<0})[0];if(k==null)k=g[0];used.push(k);return k},
+      long=function(k){return words(its[k][1]).length>=3},a2=[];
+    [["build",long],["build",long],["dict",long],["gu",null],["gu",null]].forEach(function(t){var k=take(t[1]);a2.push(t[0]==="gu"?mkGu(its[k],k):_mkEx(t[0],its[k],k))});
+    return fixAdj(a2)}
   if(U.m==="grace")return [{t:"race",item:null,k:-1,qs:raceQs(),ri:0,sc:0,lives:3,combo:0,best:0,tl:8,tm:8,run:0,lock:0,done:0}];
   var arr=sh(GDL.q).slice(0,6).map(function(q){return mkGq(gqItem(q))}),ks=sh(U.k);
   ks.slice(0,3).forEach(function(k){arr.push(mkGu(its[k],k))});
@@ -103,7 +108,8 @@ var _sayCur=sayCur;sayCur=function(){var it=L&&L.q[L.i],n=it&&it.item&&it.item[0
   if(GDL&&n>=900000){var k=-1;GDL.i.forEach(function(x,j){if(x[0]===n)k=j});if(k>=0){var A=auxA(),c=[lurl("i",GDL.i[k][1])],ci=0;
     if(SRV)c.push(SRV+"/gram/voice?g="+LANG+"&id="+encodeURIComponent(GLID)+"&i="+k+"&v="+hs(GDL.i[k][1]));
     var go=function(){if(ci>=c.length){A.onerror=null;return _sayCur()}A.src=c[ci++];try{var p=A.play();if(p&&p.catch)p.catch(function(){})}catch(e){}};A.onerror=go;go();return}}return _sayCur.apply(this,arguments)};
-var _start=start;start=function(u){if(GDL&&UN[u]&&UN[u].m==="gex")return exStart(u);if(GDL&&UN[u]&&UN[u].m==="gbox")return gbIntro(u);return _start.apply(this,arguments)};
+var _start=start;start=function(u){if(GDL&&UN[u]&&UN[u].m==="gex")return exStart(u);
+  if(GDL&&UN[u]&&UN[u].m==="mash"){var r0=_start.apply(this,arguments);try{L.hp=1;draw()}catch(e){}return r0}   /* 1 ta jon */if(GDL&&UN[u]&&UN[u].m==="gbox")return gbIntro(u);return _start.apply(this,arguments)};
 
 /* ⚡ Quti o'yini: umumiy yomg'ir dvigatelida (yomgir.js), doimiy tugmalar bilan */
 function gbIntro(u){try{rStop()}catch(e){}L={u:u,q:[{t:"rain",kind:"box",cfg:{box:GDL.box,bins:GDL.bins}}],i:0,d:0,tot:1,hp:5,st:"ask",sel:null,pick:[],xp:0,err:0,wrongK:{},res:[]};draw()}

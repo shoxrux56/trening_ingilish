@@ -137,7 +137,7 @@ function reshape(){if(window.GDLON||UN.rs||!UN.length)return;UN.rs=1;var K=kindO
   UN.push({k:all,e:K[1],n:K[2],m:"rain"});
   if(dayRec&&dayRec.p>=n0)dayRec.p+=1}   /* eski tuzilishda tugatilgan dars tugagan bo'lib qoladi */
 var _home=home;home=function(){try{reshape()}catch(e){}return _home.apply(this,arguments)};
-var _dead=dead;dead=function(){var U=L&&UN[L.u];if(window.GDLON||!U||U.m!=="mash")return _dead.apply(this,arguments);try{saveG()}catch(e){}
+var _dead=dead;dead=function(){var U=L&&UN[L.u];if(!U||U.m!=="mash")return _dead.apply(this,arguments);try{saveG()}catch(e){}
   $("#app").innerHTML='<div class="end"><div class="e">💔</div><h1 style="color:var(--r)">Xato! Boshidan</h1><p>Mashqda bitta xato — boshidan boshlanadi. Gaplarni yana bir ko\'rib oling, bu safar albatta chiqadi! 💪</p><div class="bd"><button class="btn" onclick="start('+L.u+')">🔁 Boshidan boshlash</button><br><br><button class="op" style="text-align:center" onclick="home()">Bosh sahifa</button></div></div>'};
 try{if(document.querySelector("#app .path"))home()}catch(e){}
 })();
