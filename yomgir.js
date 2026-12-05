@@ -15,6 +15,7 @@ if(EN){KINDS[0][3]="Inglizcha gap tushadi — o'zbekchasini toping!";KINDS[5][3]
 function kindOf(d){return KINDS[(Math.max(1,d||1)-1)%KINDS.length]}
 function kindBy(id){for(var i=0;i<KINDS.length;i++)if(KINDS[i][0]===id)return KINDS[i];return ["box","📦","Quti o'yini","So'z tushadi — to'g'ri qutini bosing!"]}
 window.rainKindOf=kindOf;
+window.gramFor=function(){return null};   /* eski grammatika qatlami o'chiq: grammatika endi alohida dars (gdars.js) */
 
 var css=document.createElement("style");css.textContent=
 '.rn-hud{display:flex;justify-content:space-between;align-items:center;font-weight:900;font-size:18px;padding:4px 2px}'+
