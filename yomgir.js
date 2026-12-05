@@ -88,7 +88,10 @@ function next(){var a=document.getElementById("rna"),bx=document.getElementById(
 function loop(now){if(!R)return;var a=document.getElementById("rna");if(!a)return;var c=R.cur;
   if(c&&!R.lock){var h=a.clientHeight-c.el.offsetHeight-6,r=(now-c.t)/1000/R.dur;c.el.style.top=Math.min(1,r)*h+"px";if(r>=1)miss(-1)}
   RAF=requestAnimationFrame(loop)}
-function grade1(c,ok){try{if(c.old&&!c.old.graded){c.old.graded=1;markOld(c.old,ok)}}catch(e){}}
+function grade1(c,ok){if(!c.old||c.old.graded)return;c.old.graded=1;var g0=grade;
+  /* yomg'irda javob TANLANADI (tanib olish) — o'zi eslashdan osonroq: to'g'ri bo'lsa muddat kamroq uzayadi (~60%), qiyinlik o'zgarmaydi */
+  if(ok)grade=function(o,k,t){var n=g0(o,k,t);if(k&&n!==o&&n.iv>1){var iv=Math.max(Math.min(n.iv,(o.iv||1)+1),Math.round(n.iv*.6));n.iv=iv;n.due=t+iv;n.ez=o.ez}return n};
+  try{markOld(c.old,ok)}catch(e){}grade=g0}
 window.rainHit=function(i){if(!R||R.lock||!R.cur)return;var c=R.cur;if(i!==c.a)return miss(i);grade1(c,true);
   R.lock=1;R.sc++;R.combo++;if(R.combo>R.best)R.best=R.combo;R.dur=Math.max(R.min,R.dur*.93);
   snd(560+Math.min(R.combo,10)*45,.12);try{hap(true)}catch(e){}
