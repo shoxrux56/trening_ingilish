@@ -115,11 +115,11 @@ function exStart(u){try{rStop()}catch(e){}L={u:u,q:[],i:0,d:0,tot:1,hp:5,st:"ask
 function talk(on,wait){var av=document.querySelector(".gx-av");if(!av)return;av.classList.toggle("talk",!!on);av.classList.toggle("wait",!!wait)}
 function play(text,x,done){var a=aud(),n=EX.n,u=vurl(n,x,text),fin=false,t0;
   var end=function(){if(fin)return;fin=true;clearTimeout(t0);talk(0);if(EX&&EX.n===n)done&&done()};
-  if(EX.noaud||!u){setTimeout(end,Math.min(9000,1200+text.length*45));return}
+  if(EX.noaud||!u)return;   /* ovozsiz: o'quvchi o'zi «Keyingisi» ni bosadi */
   talk(0,1);a.onplaying=function(){clearTimeout(t0);talk(1)};a.onended=end;
-  a.onerror=function(){EX.fails=(EX.fails||0)+1;if(EX.fails>=2)EX.noaud=1;talk(0);fin=true;if(EX&&EX.n===n)showNext()};
-  t0=setTimeout(function(){if(a.paused||a.readyState<2){EX.fails=(EX.fails||0)+1;if(EX.fails>=2)EX.noaud=1;try{a.pause()}catch(e){}talk(0);fin=true;showNext()}},20000);
-  a.src=u;try{var p=a.play();if(p&&p.catch)p.catch(function(){talk(0);fin=true;showNext()})}catch(e){end()}}
+  a.onerror=function(){EX.fails=(EX.fails||0)+1;if(EX.fails>=2)EX.noaud=1;talk(0);fin=true;if(EX&&EX.n===n&&!x)textMode()};
+  t0=setTimeout(function(){if(a.paused||a.readyState<2){EX.fails=(EX.fails||0)+1;if(EX.fails>=2)EX.noaud=1;try{a.pause()}catch(e){}talk(0);fin=true;if(EX&&EX.n===n&&!x)textMode()}},20000);
+  a.src=u;try{var p=a.play();if(p&&p.catch)p.catch(function(){talk(0);fin=true;if(EX&&EX.n===n&&!x)textMode()})}catch(e){end()}}
 function stage(v){if(!v)return "";
   if(v.k==="hero")return '<div class="gx-hero">'+esc(v.e)+'</div><div class="gx-ht">'+esc(v.t)+'</div>';
   if(v.k==="cards")return '<div class="gx-cards">'+v.c.map(function(c,i){return '<div class="gx-card" style="animation-delay:'+(i*.35)+'s" onclick="sayT(this.dataset.t)" data-t="'+esc(c[0].replace(/[\[\]]/g,""))+'"><b>'+hl(c[0],c[2])+'</b><span>'+esc(c[1])+' 🔊</span></div>'}).join("")+'</div>';
@@ -137,12 +137,18 @@ function exDraw(){var sc=GDL.ex[EX.n],N=GDL.ex.length;EX.st="say";
    '<div class="ft" id="gxft"><div class="gx-ctl"><button class="op" onclick="exReplay()" aria-label="Qayta eshitish">🔁</button><button class="btn" style="flex:1" onclick="exSkip()">Davom ➜</button></div></div>';
   prefetch(EX.n);prefetch(EX.n+1);
   if(sc.v&&sc.v.fly){var a=aud(),flown=0,cnt=0,tick=setInterval(function(){if(!EX||GDL.ex[EX.n]!==sc){clearInterval(tick);return}cnt++;
-      var r=a.duration&&!a.paused?a.currentTime/a.duration:0;if(!flown&&(r>.4||(EX.noaud||a.paused)&&cnt>16)){flown=1;fly();clearInterval(tick)}},150)}
-  subStart(sc.say);play(sc.say,"",after)}
+      var r=a.duration&&!a.paused?a.currentTime/a.duration:0;if(!flown&&!EX.noaud&&(r>.4||a.paused&&cnt>40)){flown=1;fly();clearInterval(tick)}},150)}
+  if(EX.noaud)return textMode();subStart(sc.say);play(sc.say,"",after)}
+function textMode(){clearInterval(SUBT);var sc=GDL.ex[EX.n];EX.ss=sents(sc.say);EX.si=0;EX.st="say";textShow()}
+function textShow(){var el=document.getElementById("gxs"),f=document.getElementById("gxft");if(!el||!f)return;
+  el.style.opacity=0;setTimeout(function(){el.innerHTML=cyr(EX.ss[EX.si]);el.style.opacity=1},100);
+  if(EX.si===Math.floor(EX.ss.length*.5))try{fly()}catch(e){}
+  f.innerHTML='<div class="gx-ctl"><button class="op" onclick="exReplay()" aria-label="Boshidan">🔁</button><button class="btn" style="flex:1" onclick="exStep()">Keyingisi ➜ <span style="opacity:.7;font-size:14px">'+(EX.si+1)+'/'+EX.ss.length+'</span></button></div>'}
+window.exStep=function(){if(!EX)return;if(EX.si<EX.ss.length-1){EX.si++;return textShow()}after()};
 function after(){var sc=GDL.ex[EX.n];if(sc.ask&&EX.st==="say")return ask();showNext(1)}
 function showNext(auto){var f=document.getElementById("gxft");if(!f)return;var last=EX.n>=GDL.ex.length-1;
   f.innerHTML='<div class="gx-ctl"><button class="op" onclick="exReplay()" aria-label="Qayta eshitish">🔁</button><button class="btn" style="flex:1" onclick="exNext()">'+(last?"🎮 O'yinlarga o'tish":"Davom ➜")+'</button></div>';
-  if(auto&&!last&&!GDL.ex[EX.n].ask){var n=EX.n;setTimeout(function(){if(EX&&EX.n===n&&EX.st==="say")exNext()},900)}}
+  if(auto&&!EX.noaud&&!last&&!GDL.ex[EX.n].ask){var n=EX.n;setTimeout(function(){if(EX&&EX.n===n&&EX.st==="say")exNext()},900)}}
 function ask(){var sc=GDL.ex[EX.n],k=sc.ask;EX.st="ask";EX.ops=sh(k.o);
   document.getElementById("gxa").innerHTML='<div class="gx-q">❓ '+esc(k.q)+'</div>'+EX.ops.map(function(o,j){return '<button class="op" id="gxo'+j+'" onclick="exAns('+j+')">'+esc(o)+'</button>'}).join("");
   document.getElementById("gxft").innerHTML='<div class="note" style="text-align:center;margin:0">Javobni tanlang 👆</div>';
@@ -153,7 +159,7 @@ window.exAns=function(j){if(!EX||EX.st!=="ask")return;var k=GDL.ex[EX.n].ask,ok=
   var t=ok?k.ok:k.no,tx=document.querySelector(".gx-txt");clearInterval(SUBT);if(tx)tx.innerHTML='<small>RUMIYO</small><span style="font-size:18px">'+(ok?"✅ ":"💡 ")+cyr(t)+'</span>';
   document.getElementById("gxft").innerHTML='<div class="gx-ctl"><button class="btn" style="flex:1" onclick="exNext()">Davom ➜</button></div>';
   play(t,ok?"ok":"no",function(){})};
-window.exReplay=function(){if(!EX)return;var sc=GDL.ex[EX.n];if(EX.st==="ask")return;EX.st="say";subStart(sc.say);play(sc.say,"",after)};
+window.exReplay=function(){if(!EX)return;var sc=GDL.ex[EX.n];if(EX.st==="ask")return;if(EX.noaud)return textMode();EX.st="say";subStart(sc.say);play(sc.say,"",after)};
 window.exSkip=function(){if(!EX)return;var sc=GDL.ex[EX.n];if(sc.ask&&EX.st==="say"){try{aud().pause()}catch(e){}talk(0);return ask()}exNext()};
 window.exNext=function(){if(!EX)return;try{aud().pause()}catch(e){}if(EX.n>=GDL.ex.length-1)return exDone();EX.n++;exDraw()};
 window.exQuit=function(){try{aud().pause()}catch(e){}EX=null;home()};
