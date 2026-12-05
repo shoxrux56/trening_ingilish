@@ -27,9 +27,9 @@ document.head.appendChild(st);
 window.saveG=function(){xd();Store.put("g",{gr:G.gr,gt:G.gt,xp:G.xp,sk:G.sk,last:G.last,ty:G.ty,lg:G.lg,wk:G.wk,x:X})};
 var oLoad=window.loadG;
 var xLoaded=false;
-window.loadG=function(m){xLoaded=true;oLoad(m);if(m&&m.g&&m.g.x){var x=m.g.x;X.d=x.d||0;X.ls=x.ls||0;X.rv=x.rv||0;X.li=x.li||0;X.gp=x.gp||0;X.cl=x.cl||0;X.g=x.g||0;X.bd=x.bd||{};X.rb=x.rb||0}xd()};
+window.loadG=function(m){xLoaded=true;oLoad(m);if(m&&m.g&&m.g.x){var x=m.g.x;X.d=x.d||0;X.ls=x.ls||0;X.rv=x.rv||0;X.li=x.li||0;X.gp=x.gp||0;X.cl=x.cl||0;X.g=x.g||0;X.bd=x.bd||{};X.rb=x.rb||0;X.rt=x.rt||0}xd()};
 try{if(!xLoaded){var m0=Store.loadLocal();if(m0&&m0.g)window.loadG(m0)}}catch(e){}   /* saqlash bu fayldan oldin yuklangan bo'lsa: qo'shimcha maydonlar (rekord, vazifalar) qayta o'qiladi */
-window.XREC=function(){return X.rb||0};window.XRECSET=function(v){X.rb=v};   /* 🏆 Poyga rekordi (eng uzun seriya), G bilan birga bulutda saqlanadi */
+window.XREC=function(){return X.rb||0};window.XRECSET=function(v){X.rb=v};window.XRECT=function(){return X.rt||0};window.XRECTSET=function(v){X.rt=v};   /* yomg'ir: eng tez vaqt (ms) */   /* 🏆 Poyga rekordi (eng uzun seriya), G bilan birga bulutda saqlanadi */
 
 /* ---- yutuqlar ---- */
 var BD=[

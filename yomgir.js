@@ -34,8 +34,10 @@ var css=document.createElement("style");css.textContent=
 '@keyframes rnnr{0%{opacity:0;transform:translate(-50%,-50%) scale(.4)}15%{opacity:1;transform:translate(-50%,-50%) scale(1.15)}30%{transform:translate(-50%,-50%) scale(1)}80%{opacity:1}100%{opacity:0;transform:translate(-50%,-80%)}}';
 document.head.appendChild(css);
 
-function recGet(){try{return (window.XREC&&XREC())||0}catch(e){return 0}}
-function recSet(v){try{window.XRECSET&&XRECSET(v)}catch(e){}}
+/* 🏆 rekord = 10 ta to'g'ri javobni bajarish VAQTI (soniya, kam = yaxshi). Seriya rekordi emas: o'yin 10 da tugagani uchun u 10 dan oshmasdi */
+function recGet(){try{return (window.XRECT&&XRECT())||0}catch(e){return 0}}
+function recSet(v){try{window.XRECTSET&&XRECTSET(v)}catch(e){}}
+function sec(ms){return (ms/1000).toFixed(1).replace('.',',')+' s'}
 function sayIt(it){var sv=L;try{L={q:[{item:it}],i:0};sayCur()}catch(e){try{sayT(it[1])}catch(x){}}L=sv}
 
 /* ---- bitta karta: {w, sub, o:[...], a, why, say(item), big, fixed} ---- */
@@ -58,17 +60,17 @@ function card(kind,it,cfg,bi){
 function intro(it){var K=kindBy(it.kind),rb=recGet();
   $("#app").innerHTML='<div class="top"><button class="x" onclick="home()" aria-label="Yopish">✕</button><div class="pg"><i style="width:'+(L&&L.tot?L.d/L.tot*100:0)+'%"></i></div><span style="font-size:18px">'+K[1]+'</span></div>'+
    '<div class="bd"><div class="q">'+K[1]+' '+esc(K[2])+'</div><div class="owl"><div class="o">🦊</div><div class="bub">'+esc(K[3])+'<br>Pastga yetguncha to‘g‘ri javobni bosing. <b>'+GOAL+' ta to‘g‘ri</b> — o‘yin tugaydi. Tobora tezlashadi, 3 ta jon bor 🔥'+
-   (rb?'<br><span class="rn-rec">🏆 Rekordingiz: '+rb+' 🔥</span>':'')+'</div></div></div><div class="ft"><button class="btn" onclick="rainGo()">Boshlash '+K[1]+'</button></div>'}
+   (rb?'<br><span class="rn-rec">🏆 Rekordingiz: '+sec(rb)+' — tezroq bajara olasizmi?</span>':'')+'</div></div></div><div class="ft"><button class="btn" onclick="rainGo()">Boshlash '+K[1]+'</button></div>'}
 window.rainGo=function(){var it=L.q[L.i];if(!it||it.t!=="rain")return;cancelAnimationFrame(RAF);var K=kindBy(it.kind);
   var deck=(it.ks&&it.ks.length?it.ks:its.map(function(_,k){return k}));
   if(!it.old)it.old=(!window.GDLON&&it.kind!=="box"&&window.OLD&&OLD.length)?OLD.splice(0,5):[];   /* 🔁 Anki: vaqti kelgan eski gaplar yomg'irga aralashadi */
   R={it:it,K:K,deck:deck,pool:[],sc:0,lives:3,combo:0,best:0,lock:1,nr:0,rb:recGet(),n:0,oldq:it.old.filter(function(w){return !w.graded}),
      dur:it.kind==="box"?4.6:it.kind==="tf"?5.2:it.kind==="ear"?7:6.2,min:it.kind==="box"?1.6:it.kind==="tf"?2.4:3};
   $("#app").innerHTML='<div class="top"><button class="x" onclick="rainQuit()" aria-label="Yopish">✕</button><div class="pg"><i id="rnp" style="width:0%"></i></div><span style="font-size:18px">'+K[1]+'</span></div><div class="bd">'+
-   '<div class="rn-hud"><span id="rnl"></span><span id="rnc" style="color:#ff9600"></span><span id="rns" style="color:#ce82ff"></span></div>'+
+   '<div class="rn-hud"><span id="rnl"></span><span id="rnc" style="color:#ff9600"></span><span id="rns" style="color:#ce82ff"></span><span id="rnt0" style="color:var(--b)">⏱ 0,0 s</span></div>'+
    '<div class="rn-area" id="rna"><div class="rn-cd" id="rncd">3</div><div class="rn-tip" id="rnt"></div></div><div class="rn-btns" id="rnb"></div></div>';
   hud();var n=3;snd(520,.1);var cd=setInterval(function(){n--;var c=document.getElementById("rncd");if(!c||!R){clearInterval(cd);return}snd(n?520:880,.1);
-    if(n>0)c.textContent=n;else{clearInterval(cd);c.remove();next();RAF=requestAnimationFrame(loop)}},650)};
+    if(n>0)c.textContent=n;else{clearInterval(cd);c.remove();R.t0=performance.now();next();RAF=requestAnimationFrame(loop)}},650)};
 window.rainQuit=function(){cancelAnimationFrame(RAF);R=null;home()};
 function hud(){var l=document.getElementById("rnl");if(!l||!R)return;l.textContent="❤️".repeat(R.lives)+"🖤".repeat(3-R.lives);
   document.getElementById("rnc").textContent=R.combo>=2?"🔥 x"+R.combo:"";document.getElementById("rns").textContent="🎯 "+R.sc+" / "+GOAL;
@@ -85,7 +87,7 @@ function next(){var a=document.getElementById("rna"),bx=document.getElementById(
   el.style.fontSize=(c.big?44:len>28?20:len>16?24:32)+"px";el.innerHTML=c.w+(c.sub?"<small>"+esc(c.sub)+"</small>":"");a.appendChild(el);
   if(c.say){el.onclick=function(){sayIt(c.it)};setTimeout(function(){if(R&&R.cur===c)sayIt(c.it)},150)}
   c.el=el;c.t=performance.now();R.cur=c;R.lock=0}
-function loop(now){if(!R)return;var a=document.getElementById("rna");if(!a)return;var c=R.cur;
+function loop(now){if(!R)return;var a=document.getElementById("rna");if(!a)return;var c=R.cur,tt=document.getElementById("rnt0");if(tt&&R.t0)tt.textContent="⏱ "+sec(now-R.t0);
   if(c&&!R.lock){var h=a.clientHeight-c.el.offsetHeight-6,r=(now-c.t)/1000/R.dur;c.el.style.top=Math.min(1,r)*h+"px";if(r>=1)miss(-1)}
   RAF=requestAnimationFrame(loop)}
 function grade1(c,ok){if(!c.old||c.old.graded)return;c.old.graded=1;var g0=grade;
@@ -98,17 +100,18 @@ window.rainHit=function(i){if(!R||R.lock||!R.cur)return;var c=R.cur;if(i!==c.a)r
   var b=document.getElementById("rnb"+i);if(b){b.classList.add("hit");setTimeout(function(){b.classList.remove("hit")},200)
     var br=b.getBoundingClientRect(),er=c.el.getBoundingClientRect();c.el.style.transform="translate(calc(-50% + "+Math.round(br.left+br.width/2-er.left-er.width/2)+"px),"+Math.round(br.top-er.top)+"px) scale(.4)"}
   c.el.classList.add("ok");
-  if(R.rb>0&&R.combo>R.rb&&!R.nr){R.nr=1;var d=document.createElement("div");d.className="rn-nr";d.textContent="🏆 YANGI REKORD!";document.body.appendChild(d);setTimeout(function(){d.remove()},1700)}
   hud();setTimeout(function(){c.el.remove();if(!R)return;if(R.sc>=GOAL)return end();next()},230)};
 function miss(i){var c=R.cur;grade1(c,false);R.lock=1;R.lives--;R.combo=0;try{L.err++}catch(e){}snd(180,.25);try{hap(false)}catch(e){}c.el.classList.add("no");
   if(c.key!=null&&c.it)try{(window.WK=window.WK||{})[its.indexOf(c.it)]=1}catch(e){}
   var t=document.getElementById("rnt");if(t){t.innerHTML="💡 "+esc(c.why||"");t.classList.add("on")}
   var rb=document.getElementById("rnb"+c.a);if(rb)rb.classList.add("hit");var wb=i>=0&&document.getElementById("rnb"+i);if(wb)wb.style.borderColor="#ff4b4b";hud();
   setTimeout(function(){if(!R)return;if(t)t.classList.remove("on");if(rb)rb.classList.remove("hit");if(wb)wb.style.borderColor="";c.el.remove();if(R.lives<=0)return end();next()},1700)}
-function end(){if(!R||R.done)return;R.done=1;cancelAnimationFrame(RAF);var g=R,win=g.sc>=GOAL,rb=recGet(),line,xp=0;
-  if(g.best>rb&&g.best>=3){recSet(g.best);xp+=10;line='🏆 <b>Yangi rekord: '+g.best+' 🔥</b>'+(rb?' (oldingi: '+rb+')':'')+' · +10 XP'}else line='🏆 Rekordingiz: '+Math.max(rb,g.best)+' 🔥';
+function end(){if(!R||R.done)return;R.done=1;cancelAnimationFrame(RAF);var g=R,win=g.sc>=GOAL,rb=recGet(),line,xp=0,tm=g.t0?performance.now()-g.t0:0;
+  if(win&&(!rb||tm<rb)){recSet(Math.round(tm));xp+=10;line='🏆 <b>Yangi rekord: '+sec(tm)+'</b>'+(rb?' (oldingi: '+sec(rb)+')':'')+' · +10 XP';
+    var d=document.createElement("div");d.className="rn-nr";d.textContent="🏆 YANGI REKORD!";document.body.appendChild(d);setTimeout(function(){d.remove()},1700)}
+  else line=win?'⏱ Siz: '+sec(tm)+' · 🏆 Rekord: '+sec(rb):(rb?'🏆 Rekordingiz: '+sec(rb):'🏆 Rekord yo‘q hali');
   if(win){xp+=g.sc*2+g.best*2;L.xp+=xp}try{saveG()}catch(e){}snd(win?523:200,.2);if(win)setTimeout(function(){snd(784,.3)},150);
-  $("#app").innerHTML=(win?confetti():'')+'<div class="top"><button class="x" onclick="rainQuit()">✕</button><div class="pg"><i style="width:'+Math.min(100,g.sc/GOAL*100)+'%"></i></div><span></span></div><div class="bd"><div class="end" style="min-height:0"><div class="e">'+(win?"🏆":"💔")+'</div><h1>'+(win?"Barakalla!":"Jonlar tugadi")+'</h1><p>🎯 '+g.sc+' / '+GOAL+' · 🔥 eng uzun seriya: '+g.best+(win?' · +'+xp+' XP':'')+'</p><div class="rn-rec">'+line+'</div>'+
+  $("#app").innerHTML=(win?confetti():'')+'<div class="top"><button class="x" onclick="rainQuit()">✕</button><div class="pg"><i style="width:'+Math.min(100,g.sc/GOAL*100)+'%"></i></div><span></span></div><div class="bd"><div class="end" style="min-height:0"><div class="e">'+(win?"🏆":"💔")+'</div><h1>'+(win?"Barakalla!":"Jonlar tugadi")+'</h1><p>🎯 '+g.sc+' / '+GOAL+(win?' · ⏱ '+sec(tm):'')+' · 🔥 seriya: '+g.best+(win?' · +'+xp+' XP':'')+'</p><div class="rn-rec">'+line+'</div>'+
    (win?'':'<p class="note">Maqsad: '+GOAL+' ta to‘g‘ri javob. Yana bir urinib ko‘ring, bu safar albatta chiqadi! 💪</p>')+'</div></div>'+
    '<div class="ft '+(win?"ok":"")+'">'+(win?'<button class="btn" onclick="rainDone()">Davom etish</button><br><br><button class="op" style="text-align:center" onclick="rainGo()">🔁 Yana o‘ynash (rekord uchun)</button>':'<button class="btn" onclick="rainGo()">🔁 Qayta urinish</button><br><br><button class="op" style="text-align:center" onclick="rainQuit()">Bosh sahifa</button>')+'</div>'}
 window.rainDone=function(){var it=L.q[L.i];R=null;if(it)it.done=1;L.d++;L.i++;L.st="ask";L.sel=null;L.pick=[];draw()};
