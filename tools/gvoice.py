@@ -70,10 +70,20 @@ def edge_all(data, force):
     asyncio.run(run())
 
 
+def prune(data):
+    """Matni o'zgargan/o'chirilgan sahnalarning eski ovozlari o'chiriladi."""
+    keep = {hs(k) + ".mp3" for _, _, k in jobs(data)}
+    for f in os.listdir(os.path.join(ROOT, "gv")):
+        if f.endswith(".mp3") and f not in keep:
+            os.remove(os.path.join(ROOT, "gv", f))
+            print("o'chirildi:", f)
+
+
 def main():
     data = json.load(open(os.path.join(ROOT, "gdars.json"), encoding="utf-8"))
-    mode, force = os.getenv("GV_MODE", "rumiyo"), os.getenv("GV_FORCE") == "1"
     os.makedirs(os.path.join(ROOT, "gv"), exist_ok=True)
+    prune(data)
+    mode, force = os.getenv("GV_MODE", "rumiyo"), os.getenv("GV_FORCE") == "1"
     if mode == "edge":
         return edge_all(data, force)
     srv = (os.getenv("RUMIYO_SRV") or data.get("srv") or "").rstrip("/")
