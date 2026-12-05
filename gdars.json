@@ -3912,6 +3912,616 @@
 "= it → Does"
 ]
 ]
+},
+{
+"id": "en-a1-8",
+"lv": "A1",
+"o": 8,
+"t": "Grammatika: can, can't",
+"s": "Qila olish: «Men suzishni bilaman», «U haydashni bilmaydi», «Yordam bera olasizmi?»",
+"rule": [
+[
+"g",
+"qila olaman (hamma uchun bir xil)",
+"can",
+"I can swim."
+],
+[
+"r",
+"qila olmayman",
+"can't",
+"She can't drive."
+],
+[
+"y",
+"qila olasanmi?",
+"Can …?",
+"Can you help me?"
+]
+],
+"rnote": "can dan keyin toza fe'l: He can swim (cans ✗, can swims ✗, can to swim ✗)",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "🏊",
+"t": "I can swim!"
+},
+"say": "Salom! Lola ish suhbatida: «Men ingliz tilida gapira olaman, kompyuterda ishlay olaman, lekin mashina hayday olmayman». Bugun inglizchaning eng oson va eng foydali so'zlaridan birini o'rganamiz: **can**."
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"suz[a olaman]",
+"o'zbekcha: -a olaman",
+"b"
+],
+"b": [
+"I [can] swim",
+"inglizcha: can + fe'l",
+"g"
+]
+},
+"say": "O'zbekchada «suza olaman» yoki «suzishni bilaman» deymiz. Inglizchada fe'ldan oldin **can** qo'yamiz: **I can swim**. **She can cook** — u ovqat pishira oladi.",
+"ask": {
+"q": "«Men gitara chala olaman»?",
+"o": [
+"I can play the guitar.",
+"I can to play the guitar.",
+"I play can the guitar."
+],
+"ok": "Barakalla! can + fe'l.",
+"no": "can + toza fe'l: I can play the guitar."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"I [can] · he [can]",
+"hamma uchun bir xil",
+"g"
+],
+[
+"he can[s] ✗",
+"-s qo'shilmaydi",
+"r"
+],
+[
+"can [swim] ✓",
+"fe'l ham toza",
+"g"
+]
+]
+},
+"say": "Eng yoqimli joyi: **can** hech qachon o'zgarmaydi! **I can, you can, he can, she can**. He bilan ham -s yo'q: **He can swim**. Fe'l ham toza qoladi: «can swims» emas, «can to swim» emas — faqat **can swim**.",
+"ask": {
+"q": "My brother ___ fast.",
+"o": [
+"can run",
+"cans run",
+"can runs"
+],
+"ok": "Zo'r! can + run, hech narsa qo'shilmaydi.",
+"no": "can va fe'l o'zgarmaydi: can run."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"She [can] drive.",
+"hayday oladi",
+"g"
+],
+"b": [
+"She [can't] drive.",
+"hayday olmaydi",
+"r"
+]
+},
+"say": "Qila olmaslik uchun — **can't**, bu cannot ning qisqasi: **I can't swim** — suza olmayman. **She can't drive** — u hayday olmaydi. Hammasi juda oddiy!",
+"ask": {
+"q": "«U (erkak) rus tilida gapira olmaydi»?",
+"o": [
+"He can't speak Russian.",
+"He doesn't can speak Russian.",
+"He can't speaks Russian."
+],
+"ok": "Ajoyib! can't + toza fe'l.",
+"no": "can't + fe'l: He can't speak Russian."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"[Can] you help me?",
+"yordam bera olasizmi?",
+"y"
+],
+[
+"[Can] I come in?",
+"kirsam bo'ladimi?",
+"y"
+],
+[
+"Yes, I [can]. · No, I [can't].",
+"qisqa javob",
+"b"
+]
+]
+},
+"say": "Savolda **can** boshiga chiqadi: **Can you help me?** — menga yordam bera olasizmi? **Can I come in?** — kirsam bo'ladimi? Ruxsat so'rashda ham ishlatiladi! Javob: **Yes, I can** yoki **No, I can't**.",
+"ask": {
+"q": "«Oynani ochsam bo'ladimi?»",
+"o": [
+"Can I open the window?",
+"I can open the window?",
+"Do I can open the window?"
+],
+"ok": "Qoyil! Savolda can oldinga.",
+"no": "Savol: Can I open the window?"
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: **can** + toza fe'l — qila olaman, hamma uchun bir xil. **can't** — qila olmayman. Savol — **Can you …?** Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+920801,
+"I can swim.",
+"Men suza olaman.",
+"🏊",
+"can + fe'l",
+[
+"I can to swim.",
+"I cans swim."
+]
+],
+[
+920802,
+"She can't drive.",
+"U hayday olmaydi.",
+"🚗",
+"can't + fe'l",
+[
+"She can't drives.",
+"She doesn't can drive."
+]
+],
+[
+920803,
+"Can you help me?",
+"Menga yordam bera olasizmi?",
+"🙏",
+"savol: Can oldinga",
+[
+"You can help me?",
+"Do you can help me?"
+]
+],
+[
+920804,
+"He can speak three languages.",
+"U uchta tilda gapira oladi.",
+"🗣️",
+"he + can (-s yo'q)",
+[
+"He cans speak three languages.",
+"He can speaks three languages."
+]
+],
+[
+920805,
+"Can I come in?",
+"Kirsam bo'ladimi?",
+"🚪",
+"ruxsat: Can I",
+[
+"I can come in?",
+"Can I to come in?"
+]
+],
+[
+920806,
+"We can't find the key.",
+"Biz kalitni topa olmayapmiz.",
+"🔑",
+"can't + find",
+[
+"We can't to find the key.",
+"We don't can find the key."
+]
+],
+[
+920807,
+"My sister can cook very well.",
+"Opam juda yaxshi ovqat pishira oladi.",
+"🍳",
+"can + cook",
+[
+"My sister cans cook very well.",
+"My sister can cooks very well."
+]
+],
+[
+920808,
+"Yes, I can.",
+"Ha, qila olaman.",
+"✅",
+"qisqa javob",
+[
+"Yes, I can do.",
+"Yes, I do can."
+]
+],
+[
+920809,
+"No, she can't.",
+"Yo'q, u qila olmaydi.",
+"❌",
+"qisqa javob",
+[
+"No, she doesn't can.",
+"No, she can't do it not."
+]
+],
+[
+920810,
+"Can you play the piano?",
+"Pianino chala olasizmi?",
+"🎹",
+"savol: Can you",
+[
+"Do you can play the piano?",
+"Can you plays the piano?"
+]
+],
+[
+920811,
+"I can't hear you.",
+"Sizni eshita olmayapman.",
+"👂",
+"can't + hear",
+[
+"I can't to hear you.",
+"I not can hear you."
+]
+],
+[
+920812,
+"Children can play here.",
+"Bolalar bu yerda o'ynashi mumkin.",
+"🧒",
+"can + play",
+[
+"Children can plays here.",
+"Children cans play here."
+]
+]
+],
+"q": [
+[
+"I ___ swim.",
+"can",
+"cans",
+"can to",
+"can o'zgarmaydi",
+"I can swim.",
+"Men suza olaman."
+],
+[
+"She can't ___.",
+"drive",
+"drives",
+"to drive",
+"can't + toza fe'l",
+"She can't drive.",
+"U hayday olmaydi."
+],
+[
+"___ you help me?",
+"Can",
+"Do",
+"Are",
+"savol → Can",
+"Can you help me?",
+"Menga yordam bera olasizmi?"
+],
+[
+"He ___ speak three languages.",
+"can",
+"cans",
+"can to",
+"he bilan ham can",
+"He can speak three languages.",
+"U uchta tilda gapira oladi."
+],
+[
+"We ___ find the key. (olmayapmiz)",
+"can't",
+"don't can",
+"not can",
+"qila olmaslik → can't",
+"We can't find the key.",
+"Kalitni topa olmayapmiz."
+],
+[
+"My sister can ___ very well.",
+"cook",
+"cooks",
+"to cook",
+"can + toza fe'l",
+"My sister can cook very well.",
+"Opam yaxshi ovqat pishira oladi."
+],
+[
+"___ I come in?",
+"Can",
+"Do",
+"Am",
+"ruxsat → Can I",
+"Can I come in?",
+"Kirsam bo'ladimi?"
+],
+[
+"Yes, I ___.",
+"can",
+"do",
+"am",
+"Can savoliga → can",
+"Yes, I can.",
+"Ha, qila olaman."
+],
+[
+"I can't ___ you.",
+"hear",
+"hears",
+"to hear",
+"can't + toza fe'l",
+"I can't hear you.",
+"Sizni eshita olmayapman."
+],
+[
+"Can you ___ the piano?",
+"play",
+"plays",
+"to play",
+"Can + toza fe'l",
+"Can you play the piano?",
+"Pianino chala olasizmi?"
+]
+],
+"box": [
+[
+"He ___ swim.",
+0,
+"u suza oladi",
+"can o'zgarmaydi",
+[
+"can",
+"cans",
+"can to"
+]
+],
+[
+"She can ___. (drive)",
+0,
+"hayday oladi",
+"toza fe'l",
+[
+"drive",
+"drives",
+"to drive"
+]
+],
+[
+"___ you help me?",
+0,
+"yordam bera olasizmi?",
+"savol → Can",
+[
+"Can",
+"Do",
+"Are"
+]
+],
+[
+"I ___ hear you. (olmayman)",
+0,
+"eshita olmayman",
+"inkor → can't",
+[
+"can't",
+"don't can",
+"not can"
+]
+],
+[
+"We can ___ tomorrow. (come)",
+0,
+"kela olamiz",
+"toza fe'l",
+[
+"come",
+"comes",
+"to come"
+]
+],
+[
+"___ I sit here?",
+0,
+"o'tirsam bo'ladimi?",
+"ruxsat → Can I",
+[
+"Can",
+"Do",
+"Am"
+]
+],
+[
+"My dad ___ cook.",
+0,
+"otam pishira oladi",
+"can o'zgarmaydi",
+[
+"can",
+"cans",
+"can to"
+]
+],
+[
+"Yes, I ___.",
+0,
+"ha, olaman",
+"javob → can",
+[
+"can",
+"do",
+"am"
+]
+],
+[
+"They ___ come. (olmaydi)",
+0,
+"kela olmaydi",
+"inkor → can't",
+[
+"can't",
+"doesn't can",
+"not can"
+]
+],
+[
+"She can ___ English. (speak)",
+0,
+"gapira oladi",
+"toza fe'l",
+[
+"speak",
+"speaks",
+"to speak"
+]
+],
+[
+"___ she play chess?",
+0,
+"shaxmat o'ynay oladimi?",
+"savol → Can",
+[
+"Can",
+"Does",
+"Is"
+]
+],
+[
+"No, he ___.",
+0,
+"yo'q, olmaydi",
+"javob → can't",
+[
+"can't",
+"doesn't",
+"isn't"
+]
+],
+[
+"Lola ___ dance.",
+0,
+"Lola raqs tusha oladi",
+"can o'zgarmaydi",
+[
+"can",
+"cans",
+"can to"
+]
+],
+[
+"I can't ___ it. (find)",
+0,
+"topa olmayman",
+"toza fe'l",
+[
+"find",
+"finds",
+"to find"
+]
+],
+[
+"___ we go now?",
+0,
+"ketsak bo'ladimi?",
+"ruxsat → Can",
+[
+"Can",
+"Do",
+"Are"
+]
+],
+[
+"The baby ___ walk. (olmaydi)",
+0,
+"yura olmaydi",
+"inkor → can't",
+[
+"can't",
+"don't can",
+"not can"
+]
+],
+[
+"Birds can ___. (fly)",
+0,
+"qushlar ucha oladi",
+"toza fe'l",
+[
+"fly",
+"flies",
+"to fly"
+]
+],
+[
+"He ___ read. (oladi)",
+0,
+"o'qiy oladi",
+"can o'zgarmaydi",
+[
+"can",
+"cans",
+"can to"
+]
+],
+[
+"___ you see it?",
+0,
+"ko'ra olasizmi?",
+"savol → Can",
+[
+"Can",
+"Do",
+"Are"
+]
+],
+[
+"Cats ___ swim well. (olmaydi)",
+0,
+"yaxshi suza olmaydi",
+"inkor → can't",
+[
+"can't",
+"don't can",
+"not can"
+]
+]
+]
 }
 ]
 }
