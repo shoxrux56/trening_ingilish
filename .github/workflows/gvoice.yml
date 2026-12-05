@@ -27,7 +27,7 @@ jobs:
           GV_FORCE: ${{ github.event.inputs.force || '0' }}
         run: |
           if [ "$GV_MODE" = "edge" ]; then pip install -q edge-tts; fi
-          python3 tools/gvoice.py
+          python3 -u tools/gvoice.py
       - name: Saqlash
         run: |
           git add gv
