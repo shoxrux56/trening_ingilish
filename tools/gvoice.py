@@ -57,12 +57,15 @@ def edge_all(data, force):
             if os.path.exists(path) and not force:
                 continue
             text = re.sub(r"\*\*|[\[\]]", "", key.split("|", 1)[1])
-            try:
-                if await one(text, voice_t if "i" in q else voice_uz, path):
-                    made += 1
-                    print("ok", lid, q)
-            except Exception as e:
-                print("xato", lid, q, type(e).__name__)
+            for attempt in range(4):
+                try:
+                    if await one(text, voice_t if "i" in q else voice_uz, path):
+                        made += 1
+                        print("ok", lid, q)
+                        break
+                except Exception as e:
+                    print("xato", lid, q, type(e).__name__)
+                await asyncio.sleep(3 * (attempt + 1))
         print("yaratildi:", made)
     asyncio.run(run())
 
