@@ -203,4 +203,13 @@ if(RET){
       var rt=document.getElementById("retry");if(rt)rt.onclick=function(){startTest()}}}catch(e){}return r};
 }
 if((XM==="exam"||XM==="week")&&!xStarted&&!/Yuklanmoqda/.test($("#app").innerText))home();
+
+/* Anki holati serverga: bot «takrorlash vaqti keldi» deb eslatishi va saytda «🔁 Takrorlash (N)» chiqishi uchun */
+if(RET){(function(){try{var tk=(RET.match(/[?&]t=([^&#]+)/)||[])[1];if(!tk)return;tk=decodeURIComponent(tk);var RO=RET.split("/").slice(0,3).join("/"),last="";
+  function rep(){try{var a=allRecs(),t=today(),d=a.filter(function(w){return w.r.due<=t}).length,nx=0;a.forEach(function(w){if(w.r.due>t&&(!nx||w.r.due<nx))nx=w.r.due});
+    var k=d+"|"+a.length+"|"+nx;if(k===last)return;last=k;
+    fetch(RO+"/lesson/srs",{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain"},body:JSON.stringify({token:tk,due:d,tot:a.length,nx:nx?nx-t:0}),keepalive:true}).catch(function(){})}catch(e){}}
+  var _h=window.home;if(_h)window.home=function(){_h.apply(this,arguments);setTimeout(rep,400)};
+  var _m=window.memo;if(_m)window.memo=function(){_m.apply(this,arguments);setTimeout(rep,400)};
+  addEventListener("pagehide",rep);setTimeout(rep,3000)}catch(e){}})()}
 })();
