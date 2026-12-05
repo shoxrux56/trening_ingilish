@@ -105,8 +105,8 @@ var _sayCur=sayCur;sayCur=function(){var it=L&&L.q[L.i],n=it&&it.item&&it.item[0
     var go=function(){if(ci>=c.length){A.onerror=null;return _sayCur()}A.src=c[ci++];try{var p=A.play();if(p&&p.catch)p.catch(function(){})}catch(e){}};A.onerror=go;go();return}}return _sayCur.apply(this,arguments)};
 var _start=start;start=function(u){if(GDL&&UN[u]&&UN[u].m==="gex")return exStart(u);if(GDL&&UN[u]&&UN[u].m==="gbox")return gbIntro(u);return _start.apply(this,arguments)};
 
-/* =============== ⚡ QUTI O'YINI: so'z tushadi, to'g'ri qutiga yuboriladi (maqsad: 20 ta to'g'ri, tezlashadi, 3 jon, combo, rekord) =============== */
-var GB=null,GBR=null,GBGOAL=20;
+/* =============== ⚡ QUTI O'YINI: so'z tushadi, to'g'ri qutiga yuboriladi (maqsad: 10 ta to'g'ri, tezlashadi, 3 jon, combo, rekord) =============== */
+var GB=null,GBR=null,GBGOAL=10;
 css.textContent+='.gb-hud{display:flex;justify-content:space-between;align-items:center;font-weight:900;font-size:18px;padding:4px 2px}'+
  '.gb-area{position:relative;height:calc(100vh - 330px);min-height:240px;overflow:hidden;border-radius:20px;background:linear-gradient(180deg,var(--sel),transparent)}'+
  '.gb-word{position:absolute;left:50%;top:0;transform:translateX(-50%);background:var(--bg);border:3px solid var(--bd);border-bottom-width:6px;border-radius:18px;padding:8px 20px;text-align:center;font-size:34px;font-weight:900;white-space:nowrap;will-change:top}'+
@@ -149,7 +149,7 @@ function gbEnd(){if(!GB||GB.done)return;GB.done=1;cancelAnimationFrame(GBR);var 
   else line='🏆 Rekordingiz: '+Math.max(rb,g.best)+' 🔥';try{saveG()}catch(e){}snd(523);setTimeout(function(){snd(784,.3)},150);
   var win=g.sc>=GBGOAL;if(!win)L.xp=0;
   $("#app").innerHTML='<div class="top"><button class="x" onclick="gbQuit()">✕</button><div class="pg"><i style="width:'+Math.min(100,g.sc/GBGOAL*100)+'%"></i></div><span></span></div><div class="bd"><div class="end" style="min-height:0"><div class="e">'+(win?"🏆":"💔")+'</div><h1>'+(win?"Dars tugadi!":"Jonlar tugadi")+'</h1><p>🎯 '+g.sc+' / '+GBGOAL+' · 🔥 eng uzun seriya: '+g.best+'</p><div class="gx-rec" style="margin:4px auto 0">'+line+'</div>'+(win?'':'<p class="note">Maqsad: '+GBGOAL+' ta to\'g\'ri javob. Yana bir urinib ko\'ring, bu safar albatta chiqadi! 💪</p>')+'</div></div>'+
-   '<div class="ft '+(win?"ok":"")+'">'+(win?'<button class="btn" onclick="gbDone()">Davom etish</button>':'<button class="btn" onclick="gbStart()">🔁 Qayta urinish</button><br><br><button class="op" style="text-align:center" onclick="gbQuit()">Bosh sahifa</button>')+'</div>'}
+   '<div class="ft '+(win?"ok":"")+'">'+(win?'<button class="btn" onclick="gbDone()">Davom etish</button><br><br><button class="op" style="text-align:center" onclick="gbStart()">🔁 Yana o\'ynash (rekord uchun)</button>':'<button class="btn" onclick="gbStart()">🔁 Qayta urinish</button><br><br><button class="op" style="text-align:center" onclick="gbQuit()">Bosh sahifa</button>')+'</div>'}
 window.gbDone=function(){GB=null;fin()};
 window.GBdbg=function(){return GB};
 
