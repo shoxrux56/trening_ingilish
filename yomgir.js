@@ -24,7 +24,7 @@ var css=document.createElement("style");css.textContent=
 '.rn-card small{display:block;font-size:15px;color:var(--mut);margin-top:2px}.rn-card.ok{border-color:#58cc02;background:var(--gl);transition:transform .25s,opacity .25s;opacity:0}.rn-card.no{border-color:#ff4b4b;background:var(--rl);animation:rns .35s}'+
 '@keyframes rns{25%{margin-left:-10px}75%{margin-left:10px}}'+
 '.rn-tip{position:absolute;left:8px;right:8px;bottom:8px;text-align:center;font-weight:900;font-size:16px;background:rgba(255,200,0,.94);color:#4b3b00;border-radius:14px;padding:8px;opacity:0;transition:opacity .2s;z-index:2}.rn-tip.on{opacity:1}'+
-'.rn-btns{display:grid;gap:10px;margin-top:12px}.rn-btns.c1{grid-template-columns:1fr}.rn-btns.c2{grid-template-columns:1fr 1fr}.rn-btns.c3{grid-template-columns:repeat(3,1fr)}'+
+'.rn-btns{display:grid;gap:10px;margin-top:12px}.rn-btns.c1{grid-template-columns:1fr}.rn-btns.c2{grid-template-columns:1fr 1fr}.rn-btns.c3{grid-template-columns:repeat(3,1fr)}.rn-btns.c4{grid-template-columns:repeat(2,1fr)}'+
 '.rn-b{font:inherit;font-size:18px;font-weight:900;padding:14px 8px;border-radius:16px;border:3px solid var(--bd);border-bottom-width:6px;background:var(--bg);color:var(--tx);cursor:pointer;touch-action:manipulation;line-height:1.25}'+
 '.rn-btns.c3 .rn-b{font-size:22px;padding:16px 4px}.rn-b span{display:block;font-size:24px}.rn-b:active{transform:translateY(4px);border-bottom-width:3px}'+
 '.rn-b.b{border-color:#1cb0f6}.rn-b.r{border-color:#ff4b4b}.rn-b.y{border-color:#ffc800}.rn-b.g{border-color:#58cc02}.rn-b.hit{background:var(--gl);border-color:#58cc02}'+
@@ -42,7 +42,9 @@ function sayIt(it){var sv=L;try{L={q:[{item:it}],i:0};sayCur()}catch(e){try{sayT
 
 /* ---- bitta karta: {w, sub, o:[...], a, why, say(item), big, fixed} ---- */
 function card(kind,it,cfg,bi){
-  if(kind==="box"){var b=cfg.box[bi];return {w:esc(b[0]),sub:b[2],o:cfg.bins.map(function(x){return x[1]+" "+x[2]}),cls:cfg.bins.map(function(x){return x[0]}),a:b[1],why:b[0]+": "+b[3],fixed:1,key:b[0]}}
+  if(kind==="box"){var b=cfg.box[bi];
+    if(b[4]&&b[4].length){var oo=sh(b[4].map(function(x,i){return [x,i]}));return {w:esc(b[0]),sub:b[2],o:oo.map(function(x){return x[0]}),a:oo.map(function(x){return x[1]}).indexOf(b[1]),why:b[0]+": "+b[3],key:b[0]}}   /* 🎯 Tanlov: har so'zga o'z javoblari */
+    return {w:esc(b[0]),sub:b[2],o:cfg.bins.map(function(x){return (x[1]?x[1]+" ":"")+x[2]}),cls:cfg.bins.map(function(x){return x[0]}),a:b[1],why:b[0]+": "+b[3],fixed:1,key:b[0]}}
   if(kind==="pic"&&!it[3])kind="tr";
   if(kind==="fill"&&words(it[1]).length<3)kind="tr";
   var c={key:it[0],it:it};
@@ -80,7 +82,7 @@ function next(){var a=document.getElementById("rna"),bx=document.getElementById(
   if(R.oldq.length&&R.n%2===0){var w=R.oldq.shift();c=card(R.it.kind,w.it,R.it.cfg);c.old=w;c.sub="🔁 takrorlash"+(c.sub?" · "+c.sub:"")}
   else do{if(!R.pool.length)R.pool=sh(box?R.it.cfg.box.map(function(_,i){return i}):R.deck);var k=R.pool.pop();c=box?card("box",null,R.it.cfg,k):card(R.it.kind,its[k],R.it.cfg)}while(R.cur&&c.key===R.cur.key&&++tries<4);
   var n=c.o.length;
-  if(!c.fixed||!bx.children.length){bx.className="rn-btns c"+(c.fixed?n:n===2?2:1);
+  if(!c.fixed||!bx.children.length){bx.className="rn-btns c"+(c.fixed?n:n===2?2:1)+(c.fixed?"":" pick");
     bx.innerHTML=c.o.map(function(o,i){return '<button class="rn-b '+((c.cls||[])[i]||"")+'" id="rnb'+i+'" onpointerdown="rainHit('+i+');event.preventDefault()">'+esc(o)+'</button>'}).join("")}
   var h=window.innerHeight-a.getBoundingClientRect().top-bx.offsetHeight-30;a.style.height=Math.max(200,h)+"px";
   var el=document.createElement("div");el.className="rn-card";var len=(c.w||"").replace(/<[^>]+>/g,"").length;

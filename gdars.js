@@ -77,7 +77,7 @@ var _home=home;home=function(){
 function setup(){window.GDLON=1;var items=GDL.i.map(function(x){var a=x.slice(0,5);a.wrong=x[5]||[];return a});
   var day={lv:GDL.lv,t:GDL.t,e:"📘",s:GDL.s||"",k:1,p:1,i:items,gl:1};DAYS.push(day);DAY=DAYS.length;its=items;POOL=items.slice();OLD=[];
   var all=items.map(function(_,k){return k});
-  UN=[{k:[],e:"🎬",n:"Tushuntirish",m:"gex"},{k:all,e:"🧩",n:"Mashq",m:"mash"}].concat(GDL.box&&GDL.bins?[{k:[],e:"⚡",n:"Quti o'yini",m:"gbox"}]:[]);   /* oddiy dars kabi: tushuntirish → mashq → yomg'ir */
+  UN=[{k:[],e:"🎬",n:"Tushuntirish",m:"gex"},{k:all,e:"🧩",n:"Mashq",m:"mash"}].concat(GDL.box?[{k:[],e:GDL.bins?"⚡":"🎯",n:GDL.bins?"Quti o'yini":"Tanlov o'yini",m:"gbox"}]:[]);   /* oddiy dars kabi: tushuntirish → mashq → yomg'ir */
   var r=S["gl_"+GLID];dayRec={v:[],p:(r&&r.p)||0};
   window.saveDay=function(){Store.put("gl_"+GLID,{p:dayRec.p});S["gl_"+GLID]={p:dayRec.p}}}
 
@@ -112,7 +112,7 @@ var _start=start;start=function(u){if(GDL&&UN[u]&&UN[u].m==="gex")return exStart
   if(GDL&&UN[u]&&UN[u].m==="mash"){var r0=_start.apply(this,arguments);try{L.hp=1;draw()}catch(e){}return r0}   /* 1 ta jon */if(GDL&&UN[u]&&UN[u].m==="gbox")return gbIntro(u);return _start.apply(this,arguments)};
 
 /* ⚡ Quti o'yini: umumiy yomg'ir dvigatelida (yomgir.js), doimiy tugmalar bilan */
-function gbIntro(u){try{rStop()}catch(e){}L={u:u,q:[{t:"rain",kind:"box",cfg:{box:GDL.box,bins:GDL.bins}}],i:0,d:0,tot:1,hp:5,st:"ask",sel:null,pick:[],xp:0,err:0,wrongK:{},res:[]};draw()}
+function gbIntro(u){try{rStop()}catch(e){}L={u:u,q:[{t:"rain",kind:"box",cfg:{box:GDL.box,bins:GDL.bins||[]}}],i:0,d:0,tot:1,hp:5,st:"ask",sel:null,pick:[],xp:0,err:0,wrongK:{},res:[]};draw()}
 
 /* =============== 🎬 TUSHUNTIRISH: Rumiyo ovozi + animatsiya + savollar =============== */
 var EX=null,AUD=null,PRE={};

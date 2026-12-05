@@ -3,7 +3,7 @@ on:
   push:
     paths: ["gdars.json", "tools/gvoice.py", ".github/workflows/gvoice.yml"]
   schedule:
-    - cron: "17 */6 * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
     inputs:
       mode:
@@ -28,6 +28,7 @@ jobs:
         run: |
           if [ "$GV_MODE" = "edge" ]; then pip install -q edge-tts; fi
           python3 -u tools/gvoice.py
+          if [ "$GV_MODE" != "edge" ]; then pip install -q edge-tts && GV_MODE=edge GV_FORCE=0 python3 -u tools/gvoice.py; fi   # Rumiyo ulgurmagan yangi gaplarga vaqtincha Madina ovozi
       - name: Saqlash
         run: |
           git add gv
