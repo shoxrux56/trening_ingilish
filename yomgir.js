@@ -120,10 +120,11 @@ var _mk=mk;mk=function(u){var U=UN[u];if(window.GDLON||!U||u>=UN.length||U.m==="
   if(U.m==="rain")return [{t:"rain",kind:kindOf(DAY)[0],ks:U.k.slice()}];
   var ks=U.k.slice(),q=[],g=sh(ks),arr=[];
   if(U.m!=="mash")ks.forEach(function(k){q.push({t:"teach",k:k,item:its[k]})});
-  var bl=g.filter(function(k){return words(its[k][1]).length>=3}),k1=bl[0],k2=bl[1]!=null?bl[1]:g.filter(function(k){return k!==k1})[0],k3=g.filter(function(k){return k!==k1&&k!==k2})[0];
-  if(k1!=null)arr.push(mkEx("build",its[k1],k1));
-  if(k2!=null)arr.push(mkEx("dict",its[k2],k2));
-  if(k3==null)k3=g[0];arr.push(mkEx("pic",its[k3],k3));   /* ovoz chiqarib aytish olib tashlandi: gapirishni Rumiyo tekshiradi */
+  /* 5 ta topshiriq, har biri boshqa gapda: 2 × gap tuzish, 1 × eshitib tuzish, 2 × rasm */
+  var used=[],take=function(f){var k=g.filter(function(x){return used.indexOf(x)<0&&(!f||f(x))})[0];if(k==null)k=g.filter(function(x){return !f||f(x)})[used.length%Math.max(1,g.length)];if(k==null)k=g[used.length%g.length];used.push(k);return k};
+  var long=function(k){return words(its[k][1]).length>=3};
+  [["build",long],["build",long],["dict",long],["pic",null],["pic",null]].forEach(function(t){var k=take(t[1]);if(k!=null)arr.push(mkEx(t[0],its[k],k))});
+  arr=fixAdj(arr);
   return q.concat(arr)};   /* juftlik olib tashlandi: tanib olishni yomg'ir o'yini qiladi */
 var _start=start;start=function(u){var U=UN[u];if(!window.GDLON&&U&&U.m==="rain"){var o=OLD;OLD=[];try{return _start.apply(this,arguments)}finally{OLD=o}}
   if(!window.GDLON&&U&&U.m==="mash")OLDPER=Math.min(OLDPER,2);return _start.apply(this,arguments)};   /* takrorlash: mashqqa ko'pi bilan 2 ta, yomg'irga yo'q */
