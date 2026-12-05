@@ -39,7 +39,7 @@ def edge_all(data, force):
     """Vaqtinchalik: Microsoft bepul ovozlari (Rumiyo serveri manzili bo'lmaganda sinash uchun)."""
     import asyncio, re
     import edge_tts
-    voice_uz, voice_t = "uz-UZ-MadinaNeural", ("en-US-AriaNeural" if LANG == "en" else "ru-RU-DariyaNeural")
+    voice_uz, voice_t = "uz-UZ-MadinaNeural", ("en-US-AriaNeural" if LANG == "en" else "ru-RU-SvetlanaNeural")
 
     async def one(text, voice, path):
         out = b""
