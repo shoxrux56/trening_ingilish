@@ -2221,6 +2221,527 @@
 "uzoq · ko'p → those"
 ]
 ]
+},
+{
+"id": "en-a1-5",
+"lv": "A1",
+"o": 5,
+"t": "Grammatika: there is, there are",
+"s": "«Xonada stol bor», «Shaharda ko'p park bor»: biror joyda nima borligini aytish",
+"rule": [
+[
+"b",
+"… bor (bitta)",
+"there is",
+"There is a table."
+],
+[
+"y",
+"… bor (ko'p)",
+"there are",
+"There are two cats."
+],
+[
+"r",
+"… yo'q",
+"there isn't / aren't",
+"There isn't a bank."
+],
+[
+"g",
+"… bormi?",
+"Is there / Are there",
+"Is there a cafe?"
+]
+],
+"rnote": "Joy gapning oxirida: There is a cat IN THE ROOM",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "🏙️",
+"t": "Shaharda nima bor?"
+},
+"say": "Salom! Lola yangi shaharga keldi va so'rayapti: «Bu yerda kafe bormi? Yaqinda bank bormi?» Inglizchada «… bor» deyish uchun maxsus ibora bor: **there is** va **there are**. Bugun shuni o'rganamiz."
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"Xonada stol [bor].",
+"o'zbekcha: «bor» oxirida",
+"b"
+],
+"b": [
+"[There is] a table in the room.",
+"inglizcha: «bor» boshida",
+"r"
+]
+},
+"say": "O'zbekchada «Xonada stol bor» deymiz: joy boshida, «bor» oxirida. Inglizchada teskari! **There is** boshida, keyin narsa, joy esa oxirida: **There is a table in the room**.",
+"ask": {
+"q": "«Xonada mushuk bor»?",
+"o": [
+"There is a cat in the room.",
+"In the room a cat there is.",
+"A cat is there in room."
+],
+"ok": "Barakalla! There is + narsa + joy.",
+"no": "Tartib: There is + a cat + in the room."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"[There is] a cat.",
+"bitta → is",
+"b"
+],
+"b": [
+"[There are] two cats.",
+"ko'p → are",
+"y"
+]
+},
+"say": "Bitta narsa bo'lsa — **there is**: **There is a park**. Ko'p bo'lsa — **there are**: **There are three parks**. O'tgan darsdagi is va are qoidasi bilan bir xil.",
+"ask": {
+"q": "___ five chairs in the class.",
+"o": [
+"There are",
+"There is",
+"They are"
+],
+"ok": "Zo'r! Beshta — ko'p, there are.",
+"no": "Beshta stul — ko'p: There are."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"There [isn't] a bank.",
+"bank yo'q",
+"r"
+],
+[
+"There [aren't] any shops.",
+"do'konlar yo'q",
+"r"
+],
+[
+"[Is there] a cafe?",
+"kafe bormi?",
+"g"
+]
+]
+},
+"say": "«Yo'q» deyish uchun **not** qo'shamiz: **There isn't a bank here** — bu yerda bank yo'q. Savol berish uchun so'zlarni almashtiramiz: **Is there a cafe?** — kafe bormi? Javob: **Yes, there is** yoki **No, there isn't**.",
+"ask": {
+"q": "«Bu yerda kafe bormi?»",
+"o": [
+"Is there a cafe here?",
+"There is a cafe here?",
+"Are there a cafe here?"
+],
+"ok": "Ajoyib! Savolda is oldinga: Is there…?",
+"no": "Savolda is oldinga chiqadi: Is there a cafe here?"
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"[There is] a cafe.",
+"kafe BOR (borligi)",
+"b"
+],
+"b": [
+"[It is] a cafe.",
+"bu — kafe (nimaligi)",
+"r"
+]
+},
+"say": "Adashtirmang: **there is** — biror narsa BORLIGINI aytadi: **There is a cafe on this street** — bu ko'chada kafe bor. **It is** esa nima ekanini aytadi: **It is a cafe** — bu kafe. «Bor» desangiz — there is.",
+"ask": {
+"q": "«Ko'chamizda dorixona bor»?",
+"o": [
+"There is a pharmacy on our street.",
+"It is a pharmacy on our street.",
+"Is a pharmacy on our street."
+],
+"ok": "To'g'ri! «Bor» — there is.",
+"no": "Borligini aytsak — there is: There is a pharmacy on our street."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: bitta — **there is**, ko'p — **there are**, joy esa gap oxirida. Yo'q — **there isn't, there aren't**. Savol — **Is there? Are there?** Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+920501,
+"There is a table in the room.",
+"Xonada stol bor.",
+"🪑",
+"bitta → there is",
+[
+"There are a table in the room.",
+"In the room is there a table."
+]
+],
+[
+920502,
+"There are two cats.",
+"Ikkita mushuk bor.",
+"🐈",
+"ko'p → there are",
+[
+"There is two cats.",
+"They are two cats."
+]
+],
+[
+920503,
+"There is a park near my house.",
+"Uyim yonida park bor.",
+"🌳",
+"bitta → there is",
+[
+"There are a park near my house.",
+"Near my house there are a park."
+]
+],
+[
+920504,
+"There are many people here.",
+"Bu yerda odamlar ko'p.",
+"👥",
+"ko'p → there are",
+[
+"There is many people here.",
+"Here is many people."
+]
+],
+[
+920505,
+"There isn't a bank here.",
+"Bu yerda bank yo'q.",
+"🏦",
+"yo'q → isn't",
+[
+"There aren't a bank here.",
+"There not is a bank here."
+]
+],
+[
+920506,
+"Is there a cafe near here?",
+"Yaqin atrofda kafe bormi?",
+"☕",
+"savol → Is there",
+[
+"There is a cafe near here?",
+"Are there a cafe near here?"
+]
+],
+[
+920507,
+"Are there any shops?",
+"Do'konlar bormi?",
+"🏪",
+"ko'plik savol → Are there",
+[
+"Is there any shops?",
+"There are any shops?"
+]
+],
+[
+920508,
+"There are three rooms in our flat.",
+"Kvartiramizda uchta xona bor.",
+"🏠",
+"ko'p → there are",
+[
+"There is three rooms in our flat.",
+"In our flat is three rooms."
+]
+],
+[
+920509,
+"There is milk in the fridge.",
+"Muzlatgichda sut bor.",
+"🥛",
+"sut — sanalmaydi → there is",
+[
+"There are milk in the fridge.",
+"There is a milks in the fridge."
+]
+],
+[
+920510,
+"There aren't any chairs.",
+"Stullar yo'q.",
+"🚫",
+"ko'p, yo'q → aren't",
+[
+"There isn't any chairs.",
+"There not are chairs."
+]
+],
+[
+920511,
+"Yes, there is.",
+"Ha, bor.",
+"✅",
+"qisqa javob",
+[
+"Yes, there are is.",
+"Yes, is there."
+]
+],
+[
+920512,
+"There is a man at the door.",
+"Eshik oldida bir kishi bor.",
+"🚪",
+"bitta → there is",
+[
+"There are a man at the door.",
+"There is man at door."
+]
+]
+],
+"q": [
+[
+"___ a table in the room.",
+"There is",
+"There are",
+"It is",
+"bitta → there is",
+"There is a table in the room.",
+"Xonada stol bor."
+],
+[
+"___ two cats.",
+"There are",
+"There is",
+"They is",
+"ko'p → there are",
+"There are two cats.",
+"Ikkita mushuk bor."
+],
+[
+"There ___ many people here.",
+"are",
+"is",
+"am",
+"ko'p → are",
+"There are many people here.",
+"Bu yerda odamlar ko'p."
+],
+[
+"There ___ a bank here. (yo'q)",
+"isn't",
+"aren't",
+"not",
+"bitta, yo'q → isn't",
+"There isn't a bank here.",
+"Bu yerda bank yo'q."
+],
+[
+"___ there a cafe near here?",
+"Is",
+"Are",
+"Am",
+"bitta savol → Is",
+"Is there a cafe near here?",
+"Yaqinda kafe bormi?"
+],
+[
+"___ there any shops?",
+"Are",
+"Is",
+"Do",
+"ko'p savol → Are",
+"Are there any shops?",
+"Do'konlar bormi?"
+],
+[
+"There ___ milk in the fridge.",
+"is",
+"are",
+"am",
+"sut sanalmaydi → is",
+"There is milk in the fridge.",
+"Muzlatgichda sut bor."
+],
+[
+"There ___ three rooms in our flat.",
+"are",
+"is",
+"be",
+"ko'p → are",
+"There are three rooms in our flat.",
+"Kvartiramizda uchta xona bor."
+],
+[
+"There ___ any chairs. (yo'q)",
+"aren't",
+"isn't",
+"not",
+"ko'p, yo'q → aren't",
+"There aren't any chairs.",
+"Stullar yo'q."
+],
+[
+"There is a park ___ my house.",
+"near",
+"is",
+"are",
+"joy: near — yonida",
+"There is a park near my house.",
+"Uyim yonida park bor."
+]
+],
+"bins": [
+[
+"b",
+"1️⃣",
+"there is"
+],
+[
+"y",
+"🔢",
+"there are"
+]
+],
+"box": [
+[
+"___ a cat.",
+0,
+"bitta mushuk",
+"a cat → is"
+],
+[
+"___ two dogs.",
+1,
+"ikkita it",
+"ko'p → are"
+],
+[
+"___ a park here.",
+0,
+"park",
+"bitta → is"
+],
+[
+"___ many people.",
+1,
+"ko'p odam",
+"ko'p → are"
+],
+[
+"___ milk in the cup.",
+0,
+"sut",
+"sanalmaydi → is"
+],
+[
+"___ five books.",
+1,
+"beshta kitob",
+"ko'p → are"
+],
+[
+"___ a bank near here.",
+0,
+"bank",
+"bitta → is"
+],
+[
+"___ three rooms.",
+1,
+"uchta xona",
+"ko'p → are"
+],
+[
+"___ an apple.",
+0,
+"olma",
+"bitta → is"
+],
+[
+"___ ten students.",
+1,
+"o'nta talaba",
+"ko'p → are"
+],
+[
+"___ water in the bottle.",
+0,
+"suv",
+"sanalmaydi → is"
+],
+[
+"___ some chairs.",
+1,
+"stullar",
+"ko'p → are"
+],
+[
+"___ a man at the door.",
+0,
+"bir kishi",
+"bitta → is"
+],
+[
+"___ two shops.",
+1,
+"ikkita do'kon",
+"ko'p → are"
+],
+[
+"___ a bus stop.",
+0,
+"bekat",
+"bitta → is"
+],
+[
+"___ many cars.",
+1,
+"ko'p mashina",
+"ko'p → are"
+],
+[
+"___ an old house.",
+0,
+"eski uy",
+"bitta → is"
+],
+[
+"___ six eggs.",
+1,
+"oltita tuxum",
+"ko'p → are"
+],
+[
+"___ tea in the pot.",
+0,
+"choy",
+"sanalmaydi → is"
+],
+[
+"___ children in the yard.",
+1,
+"bolalar",
+"ko'p → are"
+]
+]
 }
 ]
 }
