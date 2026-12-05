@@ -4522,6 +4522,564 @@
 ]
 ]
 ]
+},
+{
+"id": "en-a1-9",
+"lv": "A1",
+"o": 9,
+"t": "Grammatika: in, on, at",
+"s": "Joy va vaqt: «stol ustida», «sumka ichida», «soat beshda», «dushanba kuni»",
+"rule": [
+[
+"b",
+"ichida · oy, yil, fasl",
+"in",
+"in the bag, in May, in 2025"
+],
+[
+"y",
+"ustida · hafta kuni, sana",
+"on",
+"on the table, on Monday"
+],
+[
+"r",
+"aniq nuqta · soat",
+"at",
+"at home, at 5 o'clock"
+]
+],
+"rnote": "Vaqt: katta → in (oy, yil), o'rta → on (kun), aniq → at (soat)",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "📍",
+"t": "in · on · at"
+},
+"say": "Salom! Lola do'stiga yozyapti: «Kalitlar sumkada, telefon stol ustida, men uydaman. Soat beshda, dushanba kuni, mayda uchrashamiz». O'zbekchada bu ishni qo'shimchalar qiladi: -da, -ga. Inglizchada uchta kichkina so'z: **in, on, at**."
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"sumka[da] 👜",
+"o'zbekcha: -da so'z oxirida",
+"b"
+],
+"b": [
+"[in] the bag",
+"inglizcha: so'zdan oldin",
+"r"
+]
+},
+"say": "O'zbekchada «sumkada» — qo'shimcha oxirida. Inglizchada bu so'z oldinda turadi: **in the bag**. Shuning uchun bu so'zlar «old ko'makchilar» deyiladi. Endi qaysi birini qachon ishlatishni ko'ramiz."
+},
+{
+"v": {
+"k": "boxes",
+"b": [
+[
+"b",
+"📦",
+"in",
+"ichida"
+],
+[
+"y",
+"🔝",
+"on",
+"ustida"
+],
+[
+"r",
+"📍",
+"at",
+"nuqtada"
+]
+],
+"fly": [
+"[the table]",
+"y",
+"stol"
+]
+},
+"say": "Joy uchun tasavvur qiling: **in** — biror narsaning ichida: **in the bag, in the room, in Tashkent**. **on** — sirtida, ustida: **on the table, on the wall**. **at** — aniq nuqtada, manzilda: **at home, at school, at the door**.",
+"ask": {
+"q": "Telefon stol ustida: The phone is ___ the table.",
+"o": [
+"on",
+"in",
+"at"
+],
+"ok": "Barakalla! Ustida — on.",
+"no": "Stol ustida — sirtda: on the table."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"[in] the room · [in] Tashkent",
+"ichida, shahar, mamlakat",
+"b"
+],
+[
+"[on] the wall · [on] the floor",
+"sirtda",
+"y"
+],
+[
+"[at] home · [at] work · [at] school",
+"joy-nuqta",
+"r"
+]
+]
+},
+"say": "Eng ko'p ishlatiladiganlar: **at home** — uyda, **at work** — ishda, **at school** — maktabda. Bular yod olinadigan iboralar. Shahar va mamlakat esa doim **in**: **I live in Bukhara**.",
+"ask": {
+"q": "«Men uydaman»?",
+"o": [
+"I am at home.",
+"I am in home.",
+"I am on home."
+],
+"ok": "Zo'r! at home — tayyor ibora.",
+"no": "Uyda — at home."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"[in] May · [in] 2025",
+"katta vaqt — oy, yil",
+"b"
+],
+"b": [
+"[on] Monday · [at] 5 o'clock",
+"kun — on, soat — at",
+"r"
+]
+},
+"say": "Vaqt uchun piramida: eng katta — **in**: **in May, in 2025, in summer**. O'rtacha — kun: **on Monday, on my birthday**. Eng kichik, aniq — soat: **at five o'clock, at night**. Katta — in, kun — on, soat — at.",
+"ask": {
+"q": "Dars ___ Monday.",
+"o": [
+"on",
+"in",
+"at"
+],
+"ok": "Ajoyib! Hafta kuni — on.",
+"no": "Hafta kuni — on: on Monday."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"[in] the morning",
+"ertalab",
+"b"
+],
+[
+"[in] the evening",
+"kechqurun",
+"b"
+],
+[
+"[at] night",
+"kechasi — istisno",
+"r"
+]
+]
+},
+"say": "Kun qismlari — **in**: **in the morning, in the afternoon, in the evening**. Faqat bitta istisno: **at night** — kechasi. Buni shunchaki yodlab olamiz.",
+"ask": {
+"q": "«Soat yettida turaman» — I get up ___ seven.",
+"o": [
+"at",
+"on",
+"in"
+],
+"ok": "Qoyil! Soat — at.",
+"no": "Aniq soat — at: at seven."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: joy — ichida **in**, ustida **on**, nuqtada **at**: at home, at work. Vaqt — oy va yil **in**, kun **on**, soat **at**. Endi mashq va quti o'yini — bu A1 ning oxirgi grammatikasi!"
+}
+],
+"i": [
+[
+920901,
+"The keys are in my bag.",
+"Kalitlar sumkamda.",
+"👜",
+"ichida → in",
+[
+"The keys are on my bag.",
+"The keys are at my bag."
+]
+],
+[
+920902,
+"The phone is on the table.",
+"Telefon stol ustida.",
+"📱",
+"ustida → on",
+[
+"The phone is in the table.",
+"The phone is at the table."
+]
+],
+[
+920903,
+"I am at home.",
+"Men uydaman.",
+"🏠",
+"at home — ibora",
+[
+"I am in home.",
+"I am on home."
+]
+],
+[
+920904,
+"We live in Bukhara.",
+"Biz Buxoroda yashaymiz.",
+"🕌",
+"shahar → in",
+[
+"We live at Bukhara.",
+"We live on Bukhara."
+]
+],
+[
+920905,
+"My birthday is in May.",
+"Tug'ilgan kunim mayda.",
+"🎂",
+"oy → in",
+[
+"My birthday is on May.",
+"My birthday is at May."
+]
+],
+[
+920906,
+"See you on Monday.",
+"Dushanba ko'rishamiz.",
+"📅",
+"hafta kuni → on",
+[
+"See you in Monday.",
+"See you at Monday."
+]
+],
+[
+920907,
+"The lesson starts at five o'clock.",
+"Dars soat beshda boshlanadi.",
+"🕔",
+"soat → at",
+[
+"The lesson starts in five o'clock.",
+"The lesson starts on five o'clock."
+]
+],
+[
+920908,
+"She is at work now.",
+"U hozir ishda.",
+"💼",
+"at work — ibora",
+[
+"She is in work now.",
+"She is on work now."
+]
+],
+[
+920909,
+"I drink coffee in the morning.",
+"Ertalab qahva ichaman.",
+"🌅",
+"kun qismi → in",
+[
+"I drink coffee at the morning.",
+"I drink coffee on the morning."
+]
+],
+[
+920910,
+"I sleep well at night.",
+"Kechasi yaxshi uxlayman.",
+"🌙",
+"at night — istisno",
+[
+"I sleep well in night.",
+"I sleep well on night."
+]
+],
+[
+920911,
+"There is a picture on the wall.",
+"Devorda rasm bor.",
+"🖼️",
+"devor sirti → on",
+[
+"There is a picture in the wall.",
+"There is a picture at the wall."
+]
+],
+[
+920912,
+"He was born in 2010.",
+"U 2010-yilda tug'ilgan.",
+"📆",
+"yil → in",
+[
+"He was born on 2010.",
+"He was born at 2010."
+]
+]
+],
+"q": [
+[
+"The keys are ___ my bag.",
+"in",
+"on",
+"at",
+"ichida → in",
+"The keys are in my bag.",
+"Kalitlar sumkamda."
+],
+[
+"The phone is ___ the table.",
+"on",
+"in",
+"at",
+"ustida → on",
+"The phone is on the table.",
+"Telefon stol ustida."
+],
+[
+"I am ___ home.",
+"at",
+"in",
+"on",
+"at home",
+"I am at home.",
+"Men uydaman."
+],
+[
+"We live ___ Bukhara.",
+"in",
+"at",
+"on",
+"shahar → in",
+"We live in Bukhara.",
+"Biz Buxoroda yashaymiz."
+],
+[
+"My birthday is ___ May.",
+"in",
+"on",
+"at",
+"oy → in",
+"My birthday is in May.",
+"Tug'ilgan kunim mayda."
+],
+[
+"See you ___ Monday.",
+"on",
+"in",
+"at",
+"kun → on",
+"See you on Monday.",
+"Dushanba ko'rishamiz."
+],
+[
+"The lesson starts ___ five o'clock.",
+"at",
+"in",
+"on",
+"soat → at",
+"The lesson starts at five o'clock.",
+"Dars soat beshda boshlanadi."
+],
+[
+"I drink coffee ___ the morning.",
+"in",
+"at",
+"on",
+"kun qismi → in",
+"I drink coffee in the morning.",
+"Ertalab qahva ichaman."
+],
+[
+"I sleep well ___ night.",
+"at",
+"in",
+"on",
+"at night",
+"I sleep well at night.",
+"Kechasi yaxshi uxlayman."
+],
+[
+"There is a picture ___ the wall.",
+"on",
+"in",
+"at",
+"devor sirti → on",
+"There is a picture on the wall.",
+"Devorda rasm bor."
+]
+],
+"bins": [
+[
+"b",
+"📦",
+"in"
+],
+[
+"y",
+"🔝",
+"on"
+],
+[
+"r",
+"📍",
+"at"
+]
+],
+"box": [
+[
+"___ the bag",
+0,
+"sumkada",
+"ichida → in"
+],
+[
+"___ the table",
+1,
+"stol ustida",
+"ustida → on"
+],
+[
+"___ home",
+2,
+"uyda",
+"at home"
+],
+[
+"___ May",
+0,
+"mayda",
+"oy → in"
+],
+[
+"___ Monday",
+1,
+"dushanba kuni",
+"kun → on"
+],
+[
+"___ 5 o'clock",
+2,
+"soat beshda",
+"soat → at"
+],
+[
+"___ Tashkent",
+0,
+"Toshkentda",
+"shahar → in"
+],
+[
+"___ the wall",
+1,
+"devorda",
+"sirt → on"
+],
+[
+"___ work",
+2,
+"ishda",
+"at work"
+],
+[
+"___ 2025",
+0,
+"2025-yilda",
+"yil → in"
+],
+[
+"___ Sunday",
+1,
+"yakshanba kuni",
+"kun → on"
+],
+[
+"___ night",
+2,
+"kechasi",
+"at night"
+],
+[
+"___ the morning",
+0,
+"ertalab",
+"kun qismi → in"
+],
+[
+"___ the floor",
+1,
+"polda",
+"sirt → on"
+],
+[
+"___ school",
+2,
+"maktabda",
+"at school"
+],
+[
+"___ summer",
+0,
+"yozda",
+"fasl → in"
+],
+[
+"___ my birthday",
+1,
+"tug'ilgan kunimda",
+"kun → on"
+],
+[
+"___ noon",
+2,
+"tushda",
+"aniq vaqt → at"
+],
+[
+"___ the box",
+0,
+"qutida",
+"ichida → in"
+],
+[
+"___ the door",
+2,
+"eshik oldida",
+"nuqta → at"
+]
+]
 }
 ]
 }
