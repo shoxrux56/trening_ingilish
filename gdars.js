@@ -140,11 +140,12 @@ function exDraw(){var sc=GDL.ex[EX.n],N=GDL.ex.length;EX.st="say";
       var r=a.duration&&!a.paused?a.currentTime/a.duration:0;if(!flown&&!EX.noaud&&(r>.4||a.paused&&cnt>40)){flown=1;fly();clearInterval(tick)}},150)}
   if(EX.noaud)return textMode();subStart(sc.say);play(sc.say,"",after)}
 function textMode(){clearInterval(SUBT);var sc=GDL.ex[EX.n];EX.ss=sents(sc.say);EX.si=0;EX.st="say";textShow()}
-function textShow(){var el=document.getElementById("gxs"),f=document.getElementById("gxft");if(!el||!f)return;
-  el.style.opacity=0;setTimeout(function(){el.innerHTML=cyr(EX.ss[EX.si]);el.style.opacity=1},100);
+var TXT=null;
+function textShow(){clearTimeout(TXT);var el=document.getElementById("gxs"),f=document.getElementById("gxft");if(!el||!f)return;var n=EX.n,txt=EX.ss[EX.si];
+  el.style.opacity=0;setTimeout(function(){el.innerHTML=cyr(txt);el.style.opacity=1},100);
   if(EX.si===Math.floor(EX.ss.length*.5))try{fly()}catch(e){}
-  f.innerHTML='<div class="gx-ctl"><button class="op" onclick="exReplay()" aria-label="Boshidan">🔁</button><button class="btn" style="flex:1" onclick="exStep()">Keyingisi ➜ <span style="opacity:.7;font-size:14px">'+(EX.si+1)+'/'+EX.ss.length+'</span></button></div>'}
-window.exStep=function(){if(!EX)return;if(EX.si<EX.ss.length-1){EX.si++;return textShow()}after()};
+  f.innerHTML='<div class="gx-ctl"><button class="op" onclick="exReplay()" aria-label="Boshidan">🔁</button><button class="btn" style="flex:1" onclick="exSkip()">Davom ➜</button></div>';
+  TXT=setTimeout(function(){if(!EX||EX.n!==n||EX.st!=="say")return;if(EX.si<EX.ss.length-1){EX.si++;textShow()}else after()},1800+txt.length*75)}   /* ovozsiz: o'qish tezligida o'zi almashadi */
 function after(){var sc=GDL.ex[EX.n];if(sc.ask&&EX.st==="say")return ask();showNext(1)}
 function showNext(auto){var f=document.getElementById("gxft");if(!f)return;var last=EX.n>=GDL.ex.length-1;
   f.innerHTML='<div class="gx-ctl"><button class="op" onclick="exReplay()" aria-label="Qayta eshitish">🔁</button><button class="btn" style="flex:1" onclick="exNext()">'+(last?"🎮 O'yinlarga o'tish":"Davom ➜")+'</button></div>';
@@ -160,9 +161,9 @@ window.exAns=function(j){if(!EX||EX.st!=="ask")return;var k=GDL.ex[EX.n].ask,ok=
   document.getElementById("gxft").innerHTML='<div class="gx-ctl"><button class="btn" style="flex:1" onclick="exNext()">Davom ➜</button></div>';
   play(t,ok?"ok":"no",function(){})};
 window.exReplay=function(){if(!EX)return;var sc=GDL.ex[EX.n];if(EX.st==="ask")return;if(EX.noaud)return textMode();EX.st="say";subStart(sc.say);play(sc.say,"",after)};
-window.exSkip=function(){if(!EX)return;var sc=GDL.ex[EX.n];if(sc.ask&&EX.st==="say"){try{aud().pause()}catch(e){}talk(0);return ask()}exNext()};
-window.exNext=function(){if(!EX)return;try{aud().pause()}catch(e){}if(EX.n>=GDL.ex.length-1)return exDone();EX.n++;exDraw()};
-window.exQuit=function(){try{aud().pause()}catch(e){}EX=null;home()};
+window.exSkip=function(){if(!EX)return;clearTimeout(TXT);var sc=GDL.ex[EX.n];if(sc.ask&&EX.st==="say"){try{aud().pause()}catch(e){}talk(0);return ask()}exNext()};
+window.exNext=function(){if(!EX)return;clearTimeout(TXT);try{aud().pause()}catch(e){}if(EX.n>=GDL.ex.length-1)return exDone();EX.n++;exDraw()};
+window.exQuit=function(){clearTimeout(TXT);try{aud().pause()}catch(e){}EX=null;home()};
 function exDone(){try{aud().pause()}catch(e){}EX=null;fin()}
 try{if(document.querySelector("#app .path,#app .unit"))home()}catch(e){}   /* sahifa allaqachon chizilgan bo'lsa: grammatika darsini ochamiz */
 })();
