@@ -1679,6 +1679,548 @@
 "ko'plik → -s"
 ]
 ]
+},
+{
+"id": "en-a1-4",
+"lv": "A1",
+"o": 4,
+"t": "Grammatika: this, that, these, those",
+"s": "«Bu», «u», «bular», «ular»: yaqin va uzoqdagi narsalarni ko'rsatish",
+"rule": [
+[
+"b",
+"bu — yaqinda, bitta",
+"this",
+"This is my bag."
+],
+[
+"r",
+"u — uzoqda, bitta",
+"that",
+"That is a bus."
+],
+[
+"y",
+"bular — yaqinda, ko'p",
+"these",
+"These are my keys."
+],
+[
+"g",
+"ular — uzoqda, ko'p",
+"those",
+"Those are birds."
+]
+],
+"rnote": "this/these + is/are: This IS, These ARE",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "👉",
+"t": "This or that?"
+},
+"say": "Salom! Lola bozorda qo'li bilan ko'rsatib: «Bu olma qancha? U-chi?» deyapti. Ko'rsatish uchun inglizchada to'rtta so'z bor. Kalit — ikkita savol: yaqinmi yoki uzoqmi? Bittami yoki ko'pmi?"
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"[this] 🍎🤚",
+"bu — qo'limda, yaqin",
+"b"
+],
+"b": [
+"[that] 👉 🚌",
+"u — narida, uzoq",
+"r"
+]
+},
+"say": "Narsa yaqinda, qo'lingizda bo'lsa — **this**: **This is my phone** — bu mening telefonim. Narsa uzoqda, narida bo'lsa — **that**: **That is a bus** — anavi avtobus. O'zbekchadagi «bu» va «u, anavi» bilan bir xil.",
+"ask": {
+"q": "Qo'lingizdagi kitob: ___ is my book.",
+"o": [
+"This",
+"That",
+"Those"
+],
+"ok": "Barakalla! Yaqin, bitta — this.",
+"no": "Qo'lda, yaqin va bitta — this."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"[these] 🔑🔑",
+"bular — yaqin, ko'p",
+"y"
+],
+"b": [
+"[those] 🐦🐦",
+"ular — uzoq, ko'p",
+"g"
+]
+},
+"say": "Ko'plik uchun boshqa so'zlar: yaqinda ko'p narsa — **these**: **These are my keys** — bular mening kalitlarim. Uzoqda ko'p narsa — **those**: **Those are birds** — anavilar qushlar.",
+"ask": {
+"q": "Osmondagi qushlar: ___ are birds.",
+"o": [
+"Those",
+"These",
+"That"
+],
+"ok": "Zo'r! Uzoq va ko'p — those.",
+"no": "Osmon — uzoq, qushlar — ko'p: those."
+}
+},
+{
+"v": {
+"k": "boxes",
+"b": [
+[
+"b",
+"🤚",
+"this",
+"yaqin · 1"
+],
+[
+"r",
+"👉",
+"that",
+"uzoq · 1"
+],
+[
+"y",
+"🤲",
+"these",
+"yaqin · ko'p"
+],
+[
+"g",
+"🙌",
+"those",
+"uzoq · ko'p"
+]
+],
+"fly": [
+"[keys] 🔑",
+"y",
+"qo'limda"
+]
+},
+"say": "Mana to'rttasi bitta jadvalda. Yaqin — **this** va **these**. Uzoq — **that** va **those**. Eslash oson: **this** — kichkina so'z, **these** — uzunroq, chunki narsa ko'p."
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"This [is] …",
+"bitta → is",
+"b"
+],
+[
+"These [are] …",
+"ko'p → are",
+"y"
+],
+[
+"this book[s] ✗",
+"these book[s] ✓",
+"r"
+]
+]
+},
+"say": "Diqqat: bitta bilan **is**, ko'p bilan **are**: **This is a pen**, **These are pens**. Va so'z ham mos bo'lishi kerak: **this book**, lekin **these books**.",
+"ask": {
+"q": "These ___ my shoes.",
+"o": [
+"are",
+"is",
+"am"
+],
+"ok": "Ajoyib! These — ko'p, demak are.",
+"no": "These ko'plik — are: These are my shoes."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: yaqin — **this, these**, uzoq — **that, those**. Bitta — **this, that** va **is**. Ko'p — **these, those** va **are**. Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+920401,
+"This is my phone.",
+"Bu mening telefonim.",
+"📱",
+"yaqin, bitta → this",
+[
+"These is my phone.",
+"Those is my phone."
+]
+],
+[
+920402,
+"That is a bus.",
+"Anavi avtobus.",
+"🚌",
+"uzoq, bitta → that",
+[
+"Those is a bus.",
+"These is a bus."
+]
+],
+[
+920403,
+"These are my keys.",
+"Bular mening kalitlarim.",
+"🔑",
+"yaqin, ko'p → these",
+[
+"This are my keys.",
+"These is my keys."
+]
+],
+[
+920404,
+"Those are birds.",
+"Anavilar qushlar.",
+"🐦",
+"uzoq, ko'p → those",
+[
+"That are birds.",
+"Those is birds."
+]
+],
+[
+920405,
+"This book is interesting.",
+"Bu kitob qiziq.",
+"📖",
+"this + bitta so'z",
+[
+"This books is interesting.",
+"These book is interesting."
+]
+],
+[
+920406,
+"These shoes are new.",
+"Bu tuflilar yangi.",
+"👟",
+"these + ko'plik + are",
+[
+"This shoes are new.",
+"These shoes is new."
+]
+],
+[
+920407,
+"That house is big.",
+"Anavi uy katta.",
+"🏠",
+"uzoq, bitta → that",
+[
+"Those house is big.",
+"That houses is big."
+]
+],
+[
+920408,
+"Those children are happy.",
+"Anavi bolalar xursand.",
+"🧒",
+"uzoq, ko'p → those",
+[
+"That children are happy.",
+"Those children is happy."
+]
+],
+[
+920409,
+"Is this your bag?",
+"Bu sizning sumkangizmi?",
+"👜",
+"savol: is oldinga",
+[
+"Is these your bag?",
+"This is your bag?"
+]
+],
+[
+920410,
+"Are these your books?",
+"Bular sizning kitoblaringizmi?",
+"📚",
+"savol: are oldinga",
+[
+"Is these your books?",
+"Are this your books?"
+]
+],
+[
+920411,
+"That is my friend.",
+"Anavi mening do'stim.",
+"🧑",
+"uzoq, bitta → that",
+[
+"Those is my friend.",
+"That are my friend."
+]
+],
+[
+920412,
+"These apples are sweet.",
+"Bu olmalar shirin.",
+"🍏",
+"yaqin, ko'p → these",
+[
+"This apples are sweet.",
+"These apples is sweet."
+]
+]
+],
+"q": [
+[
+"___ is my phone. (qo'limda)",
+"This",
+"These",
+"Those",
+"yaqin, bitta → this",
+"This is my phone.",
+"Bu mening telefonim."
+],
+[
+"___ is a bus. (uzoqda)",
+"That",
+"Those",
+"These",
+"uzoq, bitta → that",
+"That is a bus.",
+"Anavi avtobus."
+],
+[
+"___ are my keys. (qo'limda)",
+"These",
+"This",
+"That",
+"yaqin, ko'p → these",
+"These are my keys.",
+"Bular mening kalitlarim."
+],
+[
+"___ are birds. (osmonda)",
+"Those",
+"That",
+"This",
+"uzoq, ko'p → those",
+"Those are birds.",
+"Anavilar qushlar."
+],
+[
+"These shoes ___ new.",
+"are",
+"is",
+"am",
+"these → are",
+"These shoes are new.",
+"Bu tuflilar yangi."
+],
+[
+"This ___ is interesting.",
+"book",
+"books",
+"bookes",
+"this + bitta",
+"This book is interesting.",
+"Bu kitob qiziq."
+],
+[
+"___ children are happy. (narida)",
+"Those",
+"That",
+"This",
+"uzoq, ko'p → those",
+"Those children are happy.",
+"Anavi bolalar xursand."
+],
+[
+"Is ___ your bag? (qo'limda)",
+"this",
+"these",
+"those",
+"yaqin, bitta → this",
+"Is this your bag?",
+"Bu sizning sumkangizmi?"
+],
+[
+"___ these your books?",
+"Are",
+"Is",
+"Am",
+"these → are",
+"Are these your books?",
+"Bular sizning kitoblaringizmi?"
+],
+[
+"___ house is big. (narida)",
+"That",
+"Those",
+"These",
+"uzoq, bitta → that",
+"That house is big.",
+"Anavi uy katta."
+]
+],
+"bins": [
+[
+"b",
+"🤚",
+"this"
+],
+[
+"r",
+"👉",
+"that"
+],
+[
+"y",
+"🤲",
+"these"
+],
+[
+"g",
+"🙌",
+"those"
+]
+],
+"box": [
+[
+"🤚 bitta olma (qo'limda)",
+0,
+"bu olma",
+"yaqin · 1 → this"
+],
+[
+"👉 bitta avtobus (narida)",
+1,
+"anavi avtobus",
+"uzoq · 1 → that"
+],
+[
+"🤲 kalitlar (qo'limda)",
+2,
+"bu kalitlar",
+"yaqin · ko'p → these"
+],
+[
+"🙌 qushlar (osmonda)",
+3,
+"anavi qushlar",
+"uzoq · ko'p → those"
+],
+[
+"🤚 telefonim (qo'limda)",
+0,
+"bu telefon",
+"yaqin · 1 → this"
+],
+[
+"👉 tog' (uzoqda)",
+1,
+"anavi tog'",
+"uzoq · 1 → that"
+],
+[
+"🤲 olmalar (stolda, yonimda)",
+2,
+"bu olmalar",
+"yaqin · ko'p → these"
+],
+[
+"🙌 yulduzlar (osmonda)",
+3,
+"anavi yulduzlar",
+"uzoq · ko'p → those"
+],
+[
+"___ book (yaqin)",
+0,
+"bu kitob",
+"yaqin · 1 → this"
+],
+[
+"___ books (yaqin)",
+2,
+"bu kitoblar",
+"yaqin · ko'p → these"
+],
+[
+"___ house (uzoq)",
+1,
+"anavi uy",
+"uzoq · 1 → that"
+],
+[
+"___ houses (uzoq)",
+3,
+"anavi uylar",
+"uzoq · ko'p → those"
+],
+[
+"___ is my pen. (qo'limda)",
+0,
+"bu ruchkam",
+"yaqin · 1 → this"
+],
+[
+"___ are my shoes. (oyog'imda)",
+2,
+"bu tuflilarim",
+"yaqin · ko'p → these"
+],
+[
+"___ is the moon. (osmonda)",
+1,
+"anavi oy",
+"uzoq · 1 → that"
+],
+[
+"___ are cars. (yo'lning narigi tomonida)",
+3,
+"anavi mashinalar",
+"uzoq · ko'p → those"
+],
+[
+"🤚 bitta choy (qo'limda)",
+0,
+"bu choy",
+"yaqin · 1 → this"
+],
+[
+"👉 bitta qiz (narida)",
+1,
+"anavi qiz",
+"uzoq · 1 → that"
+],
+[
+"🤲 rasmlar (qo'limda)",
+2,
+"bu rasmlar",
+"yaqin · ko'p → these"
+],
+[
+"🙌 bolalar (hovlining narigi chetida)",
+3,
+"anavi bolalar",
+"uzoq · ko'p → those"
+]
+]
 }
 ]
 }
