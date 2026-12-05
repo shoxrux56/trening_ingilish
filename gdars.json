@@ -1,11 +1,12 @@
 {
 "v": 1,
-"L": [],
+"srv": "https://rumiyo-ai.onrender.com",
 "plan": {
 "A1": 9,
 "A2": 13,
 "B1": 17,
 "B2": 16,
 "C1": 12
-}
+},
+"L": []
 }
