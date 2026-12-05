@@ -48,10 +48,12 @@ def edge_all(data, force):
                 out += ch["data"]
         if len(out) > 2000:
             open(path, "wb").write(out)
+            SRC[os.path.basename(path)] = "edge"
             return True
 
     async def run():
         made = 0
+        global SRC
         for lid, q, key in jobs(data):
             path = os.path.join(ROOT, "gv", hs(key) + ".mp3")
             if os.path.exists(path) and not force:
@@ -70,6 +72,17 @@ def edge_all(data, force):
     asyncio.run(run())
 
 
+def src_load():
+    try:
+        return json.load(open(os.path.join(ROOT, "gv", "src.json")))
+    except Exception:
+        return {}
+
+
+def src_save(m):
+    json.dump(m, open(os.path.join(ROOT, "gv", "src.json"), "w"), sort_keys=True, indent=0)
+
+
 def prune(data):
     """Matni o'zgargan/o'chirilgan sahnalarning eski ovozlari o'chiriladi."""
     keep = {hs(k) + ".mp3" for _, _, k in jobs(data)}
@@ -84,16 +97,20 @@ def main():
     os.makedirs(os.path.join(ROOT, "gv"), exist_ok=True)
     prune(data)
     mode, force = os.getenv("GV_MODE", "rumiyo"), os.getenv("GV_FORCE") == "1"
+    global SRC
+    SRC = src_load()
     if mode == "edge":
-        return edge_all(data, force)
+        edge_all(data, force)
+        return src_save(SRC)
     srv = (os.getenv("RUMIYO_SRV") or data.get("srv") or "").rstrip("/")
     if not srv.startswith("https://"):
         print("gdars.json da srv (Rumiyo serveri manzili) yo'q: o'tkazib yuborildi")
         return
-    todo = [(lid, q, key) for lid, q, key in jobs(data) if force or not os.path.exists(os.path.join(ROOT, "gv", hs(key) + ".mp3"))]
+    todo = [(lid, q, key) for lid, q, key in jobs(data) if force or SRC.get(hs(key) + ".mp3") != "rumiyo" and not ("i" in q and os.path.exists(os.path.join(ROOT, "gv", hs(key) + ".mp3")))]
+    todo.sort(key=lambda j: os.path.exists(os.path.join(ROOT, "gv", hs(j[2]) + ".mp3")))     # avval umuman ovozi yo'qlar
     print("kerak:", len(todo))
     made = bad = 0
-    deadline = time.time() + 45 * 60
+    deadline = time.time() + 40 * 60
     for lid, q, key in todo:
         if time.time() > deadline:
             break
@@ -106,6 +123,8 @@ def main():
                     ok = r.status == 200 and "audio" in (r.headers.get("Content-Type") or "") and len(body) > 2000
                 if ok:
                     open(os.path.join(ROOT, "gv", hs(key) + ".mp3"), "wb").write(body)
+                    SRC[hs(key) + ".mp3"] = "rumiyo"
+                    src_save(SRC)
                     made += 1
                     print("ok", lid, q, len(body))
                     break
@@ -116,6 +135,8 @@ def main():
             bad += 1
     print("yaratildi:", made, "qoldi:", bad + max(0, len(todo) - made - bad))
 
+
+SRC = {}
 
 if __name__ == "__main__":
     main()
