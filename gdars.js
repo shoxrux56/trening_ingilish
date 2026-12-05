@@ -16,9 +16,9 @@ var css=document.createElement("style");css.textContent=
 '.gx-card b{font-size:26px}.gx-card span{color:var(--mut);font-weight:800}'+
 '.gx-h{border-radius:8px;padding:0 3px}.c-b{color:#1899d6;background:rgba(28,176,246,.15)}.c-r{color:#ea2b2b;background:rgba(255,75,75,.15)}.c-y{color:#c48f00;background:rgba(255,200,0,.22)}.c-g{color:#46a302;background:rgba(88,204,2,.15)}'+
 '.gx-pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:100%}.gx-pc{border:2px solid var(--bd);border-bottom-width:5px;border-radius:20px;padding:18px 8px;text-align:center;animation:gxin .45s both}'+
-'.gx-pc b{display:block;font-size:30px;margin-bottom:6px}.gx-pc span{font-weight:800;color:var(--mut)}'+
+'.gx-pc>b{display:block;font-size:30px;margin-bottom:6px}.gx-h{display:inline}.gx-pc span{font-weight:800;color:var(--mut)}'+
 '.gx-boxes{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;width:100%;margin-top:70px}.gx-box{border:3px dashed var(--bd);border-radius:20px;padding:14px 4px;text-align:center;transition:.3s;animation:gxin .4s both}'+
-'.gx-box .e{font-size:30px}.gx-box b{display:block;font-size:24px;margin:4px 0}.gx-box small{font-weight:800;color:var(--mut)}'+
+'.gx-box .e{font-size:30px}.gx-box>b{display:block;font-size:24px;margin:4px 0}.gx-box small{font-weight:800;color:var(--mut)}'+
 '.gx-box.hit{transform:scale(1.08);border-style:solid}.gx-box.b.hit{border-color:#1cb0f6;background:rgba(28,176,246,.12)}.gx-box.r.hit{border-color:#ff4b4b;background:rgba(255,75,75,.12)}.gx-box.y.hit{border-color:#ffc800;background:rgba(255,200,0,.16)}'+
 '.gx-fly{position:absolute;top:0;left:50%;transform:translateX(-50%);font-size:34px;font-weight:900;background:var(--bg);border:2px solid var(--bd);border-bottom-width:5px;border-radius:16px;padding:6px 16px;z-index:3;transition:transform .9s cubic-bezier(.5,-.3,.4,1.3),opacity .3s;animation:gxin .4s both;white-space:nowrap}'+
 '.gx-fly small{display:block;font-size:13px;color:var(--mut);text-align:center;font-weight:800}'+
@@ -36,7 +36,7 @@ var css=document.createElement("style");css.textContent=
 document.head.appendChild(css);
 
 function hl(t,c){return esc(t).replace(/\[(.+?)\]/g,'<b class="gx-h c-'+(c||"g")+'">$1</b>')}
-function bold(t){return esc(t).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>")}
+function bold(t){return esc(t).replace(/\*\*(.+?)\*\*/g,'<b class="gx-h c-b">$1</b>')}
 function cyr(t){return bold(t).replace(/([А-Яа-яЁё][А-Яа-яЁё\-]*(?:\s+[А-Яа-яЁё][А-Яа-яЁё\-]*)*)/g,'<b class="gx-h c-b">$1</b>')}
 function sents(t){return String(t).split(/(?<=[.!?])\s+/).filter(Boolean)}
 var SUBT=null;

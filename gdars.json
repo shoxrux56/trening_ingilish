@@ -8,5 +8,569 @@
 "B2": 16,
 "C1": 12
 },
-"L": []
+"L": [
+{
+"id": "en-a1-1",
+"lv": "A1",
+"o": 1,
+"t": "Grammatika: I am, you are, he is",
+"s": "O'zingizni tanishtirish: «Men talabaman», «U shifokor», «Biz do'stmiz»",
+"rule": [
+[
+"b",
+"I — men",
+"am",
+"I am a student."
+],
+[
+"r",
+"he · she · it — u",
+"is",
+"She is a doctor."
+],
+[
+"y",
+"you · we · they — sen/siz · biz · ular",
+"are",
+"We are friends."
+]
+],
+"rnote": "am / is / are = o'zbekchadagi -man, -dir, -miz qo'shimchalari",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "🙋",
+"t": "Hello!"
+},
+"say": "Salom! Men Rumiyo. Bugun inglizchaning eng birinchi va eng muhim qoidasini o'rganamiz. Usiz birorta ham gap tuzib bo'lmaydi. Lola Londonga keldi va «Men talabaman», «U mening do'stim» demoqchi. Keling, unga yordam beramiz."
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"talaba[man]",
+"o'zbekcha: qo'shimcha so'z oxirida",
+"b"
+],
+"b": [
+"I [am] a student",
+"inglizcha: alohida so'z",
+"r"
+]
+},
+"say": "O'zbekchada «talabaman» deymiz: «-man» so'z oxiriga yopishadi. Inglizchada bu qo'shimcha alohida so'z bo'lib, oldinroq turadi: **I am a student** — men talabaman. **am** — bu bizning «-man»imiz!",
+"ask": {
+"q": "«Men talabaman» inglizcha qanday?",
+"o": [
+"I am a student.",
+"I student.",
+"I is a student."
+],
+"ok": "Barakalla! I am a student. am = -man.",
+"no": "«-man» inglizchada alohida so'z — am: I am a student."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"I [am]",
+"men …man",
+"b"
+],
+[
+"he / she / it [is]",
+"u …dir",
+"r"
+],
+[
+"you / we / they [are]",
+"sen, biz, ular …",
+"y"
+]
+]
+},
+"say": "Bu so'z uch xil bo'ladi. **I** bilan — doim **am**. **He, she, it** bilan — **is**. **You, we, they** bilan — **are**. Uchta so'z, uchta rang. Kartochkalarni bosib eshiting.",
+"ask": {
+"q": "She ___ a doctor.",
+"o": [
+"is",
+"am",
+"are"
+],
+"ok": "Zo'r! She — is: She is a doctor.",
+"no": "She bilan doim is: She is a doctor."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"[he] 👨",
+"u — erkak",
+"b"
+],
+"b": [
+"[she] 👩",
+"u — ayol",
+"r"
+]
+},
+"say": "O'zbekchada «u» bitta. Inglizchada uchta: **he** — erkak uchun, **she** — ayol uchun, **it** — narsa yoki hayvon uchun. My father is a doctor — **He is a doctor**. My mother — **she**. Kitob yoki mushuk — **it**.",
+"ask": {
+"q": "«Mushuk» haqida: ___ is black.",
+"o": [
+"It",
+"He",
+"She"
+],
+"ok": "Qoyil! Hayvon va narsa — it.",
+"no": "Narsa va hayvon uchun — it: It is black."
+}
+},
+{
+"v": {
+"k": "boxes",
+"b": [
+[
+"b",
+"🙋",
+"am",
+"I"
+],
+[
+"r",
+"👤",
+"is",
+"u, bitta"
+],
+[
+"y",
+"👥",
+"are",
+"ko'p, you"
+]
+],
+"fly": [
+"[we]",
+"y",
+"biz"
+]
+},
+"say": "Ko'plikka qarang: **we** — biz, **they** — ular, **you** — sen yoki siz. Ularning hammasi bilan — **are**. **We are friends** — biz do'stmiz. **They are at home** — ular uyda.",
+"ask": {
+"q": "They ___ at home.",
+"o": [
+"are",
+"is",
+"am"
+],
+"ok": "Ajoyib! They — are.",
+"no": "They bilan doim are: They are at home."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"I[’m] · he[’s] · they[’re]",
+"qisqa shakl",
+"g"
+],
+[
+"I am [not]",
+"…emasman",
+"r"
+]
+]
+},
+"say": "Gaplashganda qisqasi ishlatiladi: **I am** — **I'm**, **he is** — **he's**, **they are** — **they're**. «Emas» uchun **not** qo'shamiz: **I am not tired** — men charchamaganman, **she is not here** — u bu yerda emas.",
+"ask": {
+"q": "«U (ayol) bu yerda emas»?",
+"o": [
+"She is not here.",
+"She not is here.",
+"She are not here."
+],
+"ok": "To'ppa-to'g'ri! is + not: She is not here.",
+"no": "not — is dan keyin: She is not here."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: **I — am**. **He, she, it — is**. **You, we, they — are**. Bu bizning -man, -san, -dir qo'shimchalarimiz, faqat alohida so'z. Endi mashq va tezkor quti o'yini! Ketdik!"
+}
+],
+"i": [
+[
+920101,
+"I am a student.",
+"Men talabaman.",
+"🧑‍🎓",
+"I → am",
+[
+"I is a student.",
+"I are a student."
+]
+],
+[
+920102,
+"She is a doctor.",
+"U (ayol) shifokor.",
+"👩‍⚕️",
+"she → is",
+[
+"She are a doctor.",
+"She am a doctor."
+]
+],
+[
+920103,
+"He is my brother.",
+"U mening akam.",
+"👦",
+"he → is",
+[
+"He are my brother.",
+"He am my brother."
+]
+],
+[
+920104,
+"We are friends.",
+"Biz do'stmiz.",
+"🤝",
+"we → are",
+[
+"We is friends.",
+"We am friends."
+]
+],
+[
+920105,
+"They are at home.",
+"Ular uyda.",
+"🏠",
+"they → are",
+[
+"They is at home.",
+"They am at home."
+]
+],
+[
+920106,
+"You are right.",
+"Sen haqsan.",
+"👍",
+"you → are",
+[
+"You is right.",
+"You am right."
+]
+],
+[
+920107,
+"It is cold today.",
+"Bugun sovuq.",
+"🥶",
+"it → is",
+[
+"It are cold today.",
+"It am cold today."
+]
+],
+[
+920108,
+"I am not tired.",
+"Men charchamaganman.",
+"💪",
+"I → am + not",
+[
+"I is not tired.",
+"I not am tired."
+]
+],
+[
+920109,
+"My mother is a teacher.",
+"Onam o'qituvchi.",
+"👩‍🏫",
+"mother = she → is",
+[
+"My mother are a teacher.",
+"My mother am a teacher."
+]
+],
+[
+920110,
+"The cat is black.",
+"Mushuk qora.",
+"🐈‍⬛",
+"cat = it → is",
+[
+"The cat are black.",
+"The cat am black."
+]
+],
+[
+920111,
+"Ali and Lola are students.",
+"Ali va Lola talabalar.",
+"👥",
+"ikki kishi = they → are",
+[
+"Ali and Lola is students.",
+"Ali and Lola am students."
+]
+],
+[
+920112,
+"Are you happy?",
+"Sen xursandmisan?",
+"😊",
+"savol: are oldinga chiqadi",
+[
+"Is you happy?",
+"Am you happy?"
+]
+]
+],
+"q": [
+[
+"I ___ a student.",
+"am",
+"is",
+"are",
+"I → am",
+"I am a student.",
+"Men talabaman."
+],
+[
+"She ___ a doctor.",
+"is",
+"are",
+"am",
+"she → is",
+"She is a doctor.",
+"U (ayol) shifokor."
+],
+[
+"We ___ friends.",
+"are",
+"is",
+"am",
+"we → are",
+"We are friends.",
+"Biz do'stmiz."
+],
+[
+"They ___ at home.",
+"are",
+"is",
+"am",
+"they → are",
+"They are at home.",
+"Ular uyda."
+],
+[
+"It ___ cold today.",
+"is",
+"are",
+"am",
+"it → is",
+"It is cold today.",
+"Bugun sovuq."
+],
+[
+"___ is my brother.",
+"He",
+"She",
+"It",
+"erkak → he",
+"He is my brother.",
+"U mening akam."
+],
+[
+"My mother ___ a teacher.",
+"is",
+"are",
+"am",
+"mother = she → is",
+"My mother is a teacher.",
+"Onam o'qituvchi."
+],
+[
+"You ___ right.",
+"are",
+"is",
+"am",
+"you → are",
+"You are right.",
+"Sen haqsan."
+],
+[
+"The cat ___ black.",
+"is",
+"are",
+"am",
+"cat = it → is",
+"The cat is black.",
+"Mushuk qora."
+],
+[
+"I am ___ tired.",
+"not",
+"no",
+"don't",
+"emas → not",
+"I am not tired.",
+"Men charchamaganman."
+]
+],
+"bins": [
+[
+"b",
+"🙋",
+"am"
+],
+[
+"r",
+"👤",
+"is"
+],
+[
+"y",
+"👥",
+"are"
+]
+],
+"box": [
+[
+"I",
+0,
+"men",
+"I → am"
+],
+[
+"he",
+1,
+"u (erkak)",
+"he → is"
+],
+[
+"she",
+1,
+"u (ayol)",
+"she → is"
+],
+[
+"it",
+1,
+"u (narsa)",
+"it → is"
+],
+[
+"we",
+2,
+"biz",
+"we → are"
+],
+[
+"you",
+2,
+"sen / siz",
+"you → are"
+],
+[
+"they",
+2,
+"ular",
+"they → are"
+],
+[
+"my mother",
+1,
+"onam",
+"= she → is"
+],
+[
+"my father",
+1,
+"otam",
+"= he → is"
+],
+[
+"the cat",
+1,
+"mushuk",
+"= it → is"
+],
+[
+"Ali and Lola",
+2,
+"Ali va Lola",
+"= they → are"
+],
+[
+"my friends",
+2,
+"do'stlarim",
+"= they → are"
+],
+[
+"the book",
+1,
+"kitob",
+"= it → is"
+],
+[
+"Lola",
+1,
+"Lola",
+"= she → is"
+],
+[
+"Ali",
+1,
+"Ali",
+"= he → is"
+],
+[
+"the children",
+2,
+"bolalar",
+"= they → are"
+],
+[
+"my brother and I",
+2,
+"akam va men",
+"= we → are"
+],
+[
+"the weather",
+1,
+"ob-havo",
+"= it → is"
+],
+[
+"your sister",
+1,
+"opang",
+"= she → is"
+],
+[
+"the students",
+2,
+"talabalar",
+"= they → are"
+]
+]
+}
+]
 }
