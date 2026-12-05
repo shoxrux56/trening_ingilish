@@ -1,0 +1,27 @@
+name: Grammatika ovozlari
+on:
+  push:
+    paths: ["gdars.json", "tools/gvoice.py", ".github/workflows/gvoice.yml"]
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: gvoice
+jobs:
+  ovoz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rumiyo ovozlarini yozib olish
+        run: python3 tools/gvoice.py
+      - name: Saqlash
+        run: |
+          git add gv
+          if git diff --cached --quiet; then echo "yangi ovoz yo'q"; exit 0; fi
+          git config user.name "rumiyo-ovoz"
+          git config user.email "actions@users.noreply.github.com"
+          git commit -m "Grammatika ovozlari: $(git diff --cached --name-only | wc -l) ta yangi fayl"
+          git pull --rebase -q || true
+          git push

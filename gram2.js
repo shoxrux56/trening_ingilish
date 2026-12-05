@@ -1,7 +1,7 @@
 /* Grammatika o'yini: alohida dars, kichik qadamlar, har qadamda savol va «nega» tushuntirishi.
    Mavzuning o'yin qadamlari GGAME[idx] da; bo'lmasa gramatika.js dagi qoida+savollardan avtomatik yig'iladi. */
 (function(){
-var EN=/ingliz/.test(location.pathname),TL=EN?"Ingliz":"Rus";
+var EN=/ingli/.test(location.pathname),TL=EN?"Ingliz":"Rus";
 var css=document.createElement("style");css.textContent=
 '.gg-say{display:flex;gap:12px;align-items:flex-start;margin-top:6px}.gg-m{font-size:46px;line-height:1;flex:none;animation:ggb 1.6s ease-in-out infinite}'+
 '@keyframes ggb{50%{transform:translateY(-5px)}}.gg-b{flex:1;min-width:0;background:var(--sel);border-radius:18px;border-top-left-radius:4px;padding:14px 16px;font-size:18px;line-height:1.6}'+

@@ -2,7 +2,7 @@
    ?gl=<id> : grammatika darsi. Tugunlar: 🎬 Tushuntirish (Rumiyo ovozi + animatsiya + savollar) → 🎮 Mashq → 🏃 Poyga.
    Ovoz Rumiyo serverida bir marta yaratiladi (/gram/voice), keyin hammaga keshdan beriladi. */
 (function(){
-var LANG=/ingliz/.test(location.pathname)?"en":"ru";
+var LANG=/ingli/.test(location.pathname)?"en":"ru";
 var GLID=Q.get("gl"),GDL=null,GLOAD=0;
 /* --- Rumiyo serveri manzili: saytdan ochilganda ret= dan olinadi va eslab qolinadi --- */
 var SRV=(function(){var s="";try{var r=Q.get("ret")||"";if(/^https:\/\//.test(r)){s=r.split("?")[0].split("#")[0].replace(/\/+$/,"");localStorage.setItem("rm_srv",s)}}catch(e){}
@@ -70,6 +70,7 @@ window.gramFor=function(){return null};   /* eski grammatika qatlami bu darsda i
 var _home=home;home=function(){
   if(!GDL){if(!GLOAD){GLOAD=1;$("#app").innerHTML='<div class="end"><div class="e">📘</div><p class="note">Grammatika darsi yuklanmoqda…</p></div>';
       fetch("gdars.json?v="+Math.floor(Date.now()/3e5)).then(function(r){return r.json()}).then(function(j){(j.L||[]).forEach(function(x){if(x.id===GLID)GDL=x});
+        if(!SRV&&/^https:\/\//.test(j.srv||""))SRV=j.srv.replace(/\/+$/,"");
         if(!GDL)throw 0;setup();home()}).catch(function(){$("#app").innerHTML='<div class="end"><div class="e">🦊</div><h1>Dars topilmadi</h1><p class="note">Botdagi tugma orqali oching.</p></div>'})}
     return}
   var r=_home.apply(this,arguments);try{[].forEach.call(document.querySelectorAll("#app .path button.nd"),function(b){if(/start\(3\)/.test(b.getAttribute("onclick")||"")||/Yakuniy/.test((b.parentNode||{}).textContent||""))b.parentNode.remove()})}catch(e){}return r};
@@ -99,27 +100,30 @@ var _mk=mk;mk=function(u){var U=UN[u];if(!GDL||!U)return _mk.apply(this,argument
   ks.filter(function(k){return words(its[k][1]).length>=3}).slice(0,2).forEach(function(k){arr.push(_mkEx("build",its[k],k))});
   return fixAdj(sh(arr)).concat([mkMatch(sh(U.k).slice(0,5))])};
 var _sayCur=sayCur;sayCur=function(){var it=L&&L.q[L.i],n=it&&it.item&&it.item[0];
-  if(GDL&&SRV&&n>=900000){var k=-1;GDL.i.forEach(function(x,j){if(x[0]===n)k=j});if(k>=0){var A=auxA();A.onerror=function(){_sayCur()};A.src=SRV+"/gram/voice?g="+LANG+"&id="+encodeURIComponent(GLID)+"&i="+k+"&v="+hs(GDL.i[k][1]);
-    try{var p=A.play();if(p&&p.catch)p.catch(function(){_sayCur()})}catch(e){_sayCur()}return}}return _sayCur.apply(this,arguments)};
+  if(GDL&&n>=900000){var k=-1;GDL.i.forEach(function(x,j){if(x[0]===n)k=j});if(k>=0){var A=auxA(),c=[lurl("i",GDL.i[k][1])],ci=0;
+    if(SRV)c.push(SRV+"/gram/voice?g="+LANG+"&id="+encodeURIComponent(GLID)+"&i="+k+"&v="+hs(GDL.i[k][1]));
+    var go=function(){if(ci>=c.length){A.onerror=null;return _sayCur()}A.src=c[ci++];try{var p=A.play();if(p&&p.catch)p.catch(function(){})}catch(e){}};A.onerror=go;go();return}}return _sayCur.apply(this,arguments)};
 var _start=start;start=function(u){if(GDL&&UN[u]&&UN[u].m==="gex")return exStart(u);return _start.apply(this,arguments)};
 
 /* =============== 🎬 TUSHUNTIRISH: Rumiyo ovozi + animatsiya + savollar =============== */
 var EX=null,AUD=null,PRE={};
 function aud(){if(!AUD){AUD=new Audio();AUD.preload="auto"}return AUD}
 function vurl(n,x,text){return SRV?SRV+"/gram/voice?g="+LANG+"&id="+encodeURIComponent(GLID)+"&n="+n+(x?"&x="+x:"")+"&v="+hs(text||""):""}
-function prefetch(n){var sc=GDL.ex[n];if(!sc||!SRV)return;[["",sc.say],["ok",sc.ask&&sc.ask.ok],["no",sc.ask&&sc.ask.no]].forEach(function(p){if(!p[1])return;var u=vurl(n,p[0],p[1]);
-  if(!PRE[u]){var a=new Audio();a.preload="auto";a.src=u;PRE[u]=a}})}
-function exStart(u){try{rStop()}catch(e){}L={u:u,q:[],i:0,d:0,tot:1,hp:5,st:"ask",xp:0,err:0,wrongK:{},res:[]};EX={n:0,ok:0,asked:0,noaud:!SRV};
+function lurl(x,text){return "gv/"+hs((x||"")+"|"+text)+".mp3"}   /* GitHub'da yozib olingan Rumiyo ovozi */
+function prefetch(n){var sc=GDL.ex[n];if(!sc)return;[["",sc.say],["ok",sc.ask&&sc.ask.ok],["no",sc.ask&&sc.ask.no]].forEach(function(p){if(!p[1])return;
+  [lurl(p[0],p[1])].concat(EX&&EX.lmiss&&SRV?[vurl(n,p[0],p[1])]:[]).forEach(function(u){if(!PRE[u]){var a=new Audio();a.preload="auto";a.src=u;PRE[u]=a}})})}
+function exStart(u){try{rStop()}catch(e){}L={u:u,q:[],i:0,d:0,tot:1,hp:5,st:"ask",xp:0,err:0,wrongK:{},res:[]};EX={n:0,ok:0,asked:0,noaud:0};
   try{var a=aud();a.src="data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=";var p=a.play();if(p&&p.catch)p.catch(function(){})}catch(e){}  /* tegish paytida ovozni «ochib» qo'yamiz */
   exDraw()}
 function talk(on,wait){var av=document.querySelector(".gx-av");if(!av)return;av.classList.toggle("talk",!!on);av.classList.toggle("wait",!!wait)}
-function play(text,x,done){var a=aud(),n=EX.n,u=vurl(n,x,text),fin=false,t0;
+function play(text,x,done){var a=aud(),n=EX.n,fin=false,t0,cand=[lurl(x,text)],su=vurl(n,x,text),ci=0;if(su)cand.push(su);
   var end=function(){if(fin)return;fin=true;clearTimeout(t0);talk(0);if(EX&&EX.n===n)done&&done()};
-  if(EX.noaud||!u)return;   /* ovozsiz: o'quvchi o'zi «Keyingisi» ni bosadi */
-  talk(0,1);a.onplaying=function(){clearTimeout(t0);talk(1)};a.onended=end;
-  a.onerror=function(){EX.fails=(EX.fails||0)+1;if(EX.fails>=2)EX.noaud=1;talk(0);fin=true;if(EX&&EX.n===n&&!x)textMode()};
-  t0=setTimeout(function(){if(a.paused||a.readyState<2){EX.fails=(EX.fails||0)+1;if(EX.fails>=2)EX.noaud=1;try{a.pause()}catch(e){}talk(0);fin=true;if(EX&&EX.n===n&&!x)textMode()}},20000);
-  a.src=u;try{var p=a.play();if(p&&p.catch)p.catch(function(){talk(0);fin=true;if(EX&&EX.n===n&&!x)textMode()})}catch(e){end()}}
+  var fail=function(){if(fin)return;fin=true;clearTimeout(t0);EX.fails=(EX.fails||0)+1;if(EX.fails>=2)EX.noaud=1;try{a.pause()}catch(e){}talk(0);if(EX&&EX.n===n&&!x)textMode()};
+  var go=function(){if(ci>=cand.length)return fail();if(ci===1)EX.lmiss=1;var u=cand[ci++];a.src=u;try{var p=a.play();if(p&&p.catch)p.catch(function(e){if(a.src.indexOf(u)>=0&&e&&e.name==="NotAllowedError")fail()})}catch(e){fail()}};
+  if(EX.noaud)return;
+  talk(0,1);a.onplaying=function(){talk(1)};a.onended=end;a.onerror=function(){if(!fin)go()};
+  t0=setTimeout(function(){if(a.paused||a.readyState<2)fail()},25000);
+  go()}
 function stage(v){if(!v)return "";
   if(v.k==="hero")return '<div class="gx-hero">'+esc(v.e)+'</div><div class="gx-ht">'+esc(v.t)+'</div>';
   if(v.k==="cards")return '<div class="gx-cards">'+v.c.map(function(c,i){return '<div class="gx-card" style="animation-delay:'+(i*.35)+'s" onclick="sayT(this.dataset.t)" data-t="'+esc(c[0].replace(/[\[\]]/g,""))+'"><b>'+hl(c[0],c[2])+'</b><span>'+esc(c[1])+' 🔊</span></div>'}).join("")+'</div>';
