@@ -61,7 +61,8 @@ function intro(it){var K=kindBy(it.kind),rb=recGet();
    (rb?'<br><span class="rn-rec">🏆 Rekordingiz: '+rb+' 🔥</span>':'')+'</div></div></div><div class="ft"><button class="btn" onclick="rainGo()">Boshlash '+K[1]+'</button></div>'}
 window.rainGo=function(){var it=L.q[L.i];if(!it||it.t!=="rain")return;cancelAnimationFrame(RAF);var K=kindBy(it.kind);
   var deck=(it.ks&&it.ks.length?it.ks:its.map(function(_,k){return k}));
-  R={it:it,K:K,deck:deck,pool:[],sc:0,lives:3,combo:0,best:0,lock:1,nr:0,rb:recGet(),
+  if(!it.old)it.old=(!window.GDLON&&it.kind!=="box"&&window.OLD&&OLD.length)?OLD.splice(0,5):[];   /* 🔁 Anki: vaqti kelgan eski gaplar yomg'irga aralashadi */
+  R={it:it,K:K,deck:deck,pool:[],sc:0,lives:3,combo:0,best:0,lock:1,nr:0,rb:recGet(),n:0,oldq:it.old.filter(function(w){return !w.graded}),
      dur:it.kind==="box"?4.6:it.kind==="tf"?5.2:it.kind==="ear"?7:6.2,min:it.kind==="box"?1.6:it.kind==="tf"?2.4:3};
   $("#app").innerHTML='<div class="top"><button class="x" onclick="rainQuit()" aria-label="Yopish">✕</button><div class="pg"><i id="rnp" style="width:0%"></i></div><span style="font-size:18px">'+K[1]+'</span></div><div class="bd">'+
    '<div class="rn-hud"><span id="rnl"></span><span id="rnc" style="color:#ff9600"></span><span id="rns" style="color:#ce82ff"></span></div>'+
@@ -73,8 +74,9 @@ function hud(){var l=document.getElementById("rnl");if(!l||!R)return;l.textConte
   document.getElementById("rnc").textContent=R.combo>=2?"🔥 x"+R.combo:"";document.getElementById("rns").textContent="🎯 "+R.sc+" / "+GOAL;
   var p=document.getElementById("rnp");if(p)p.style.width=Math.min(100,R.sc/GOAL*100)+"%"}
 function next(){var a=document.getElementById("rna"),bx=document.getElementById("rnb");if(!a||!R)return;var c,tries=0;
-  var box=R.it.kind==="box";
-  do{if(!R.pool.length)R.pool=sh(box?R.it.cfg.box.map(function(_,i){return i}):R.deck);var k=R.pool.pop();c=box?card("box",null,R.it.cfg,k):card(R.it.kind,its[k],R.it.cfg)}while(R.cur&&c.key===R.cur.key&&++tries<4);
+  var box=R.it.kind==="box";R.n++;
+  if(R.oldq.length&&R.n%2===0){var w=R.oldq.shift();c=card(R.it.kind,w.it,R.it.cfg);c.old=w;c.sub="🔁 takrorlash"+(c.sub?" · "+c.sub:"")}
+  else do{if(!R.pool.length)R.pool=sh(box?R.it.cfg.box.map(function(_,i){return i}):R.deck);var k=R.pool.pop();c=box?card("box",null,R.it.cfg,k):card(R.it.kind,its[k],R.it.cfg)}while(R.cur&&c.key===R.cur.key&&++tries<4);
   var n=c.o.length;
   if(!c.fixed||!bx.children.length){bx.className="rn-btns c"+(c.fixed?n:n===2?2:1);
     bx.innerHTML=c.o.map(function(o,i){return '<button class="rn-b '+((c.cls||[])[i]||"")+'" id="rnb'+i+'" onpointerdown="rainHit('+i+');event.preventDefault()">'+esc(o)+'</button>'}).join("")}
@@ -86,7 +88,8 @@ function next(){var a=document.getElementById("rna"),bx=document.getElementById(
 function loop(now){if(!R)return;var a=document.getElementById("rna");if(!a)return;var c=R.cur;
   if(c&&!R.lock){var h=a.clientHeight-c.el.offsetHeight-6,r=(now-c.t)/1000/R.dur;c.el.style.top=Math.min(1,r)*h+"px";if(r>=1)miss(-1)}
   RAF=requestAnimationFrame(loop)}
-window.rainHit=function(i){if(!R||R.lock||!R.cur)return;var c=R.cur;if(i!==c.a)return miss(i);
+function grade1(c,ok){try{if(c.old&&!c.old.graded){c.old.graded=1;markOld(c.old,ok)}}catch(e){}}
+window.rainHit=function(i){if(!R||R.lock||!R.cur)return;var c=R.cur;if(i!==c.a)return miss(i);grade1(c,true);
   R.lock=1;R.sc++;R.combo++;if(R.combo>R.best)R.best=R.combo;R.dur=Math.max(R.min,R.dur*.93);
   snd(560+Math.min(R.combo,10)*45,.12);try{hap(true)}catch(e){}
   var b=document.getElementById("rnb"+i);if(b){b.classList.add("hit");setTimeout(function(){b.classList.remove("hit")},200)
@@ -94,7 +97,7 @@ window.rainHit=function(i){if(!R||R.lock||!R.cur)return;var c=R.cur;if(i!==c.a)r
   c.el.classList.add("ok");
   if(R.rb>0&&R.combo>R.rb&&!R.nr){R.nr=1;var d=document.createElement("div");d.className="rn-nr";d.textContent="🏆 YANGI REKORD!";document.body.appendChild(d);setTimeout(function(){d.remove()},1700)}
   hud();setTimeout(function(){c.el.remove();if(!R)return;if(R.sc>=GOAL)return end();next()},230)};
-function miss(i){var c=R.cur;R.lock=1;R.lives--;R.combo=0;try{L.err++}catch(e){}snd(180,.25);try{hap(false)}catch(e){}c.el.classList.add("no");
+function miss(i){var c=R.cur;grade1(c,false);R.lock=1;R.lives--;R.combo=0;try{L.err++}catch(e){}snd(180,.25);try{hap(false)}catch(e){}c.el.classList.add("no");
   if(c.key!=null&&c.it)try{(window.WK=window.WK||{})[its.indexOf(c.it)]=1}catch(e){}
   var t=document.getElementById("rnt");if(t){t.innerHTML="💡 "+esc(c.why||"");t.classList.add("on")}
   var rb=document.getElementById("rnb"+c.a);if(rb)rb.classList.add("hit");var wb=i>=0&&document.getElementById("rnb"+i);if(wb)wb.style.borderColor="#ff4b4b";hud();
@@ -118,7 +121,7 @@ var _mk=mk;mk=function(u){var U=UN[u];if(window.GDLON||!U||u>=UN.length||U.m==="
   if(k1!=null)arr.push(mkEx("build",its[k1],k1));
   if(k2!=null)arr.push(mkEx("dict",its[k2],k2));
   if(k3==null)k3=g[0];arr.push(mkEx("pic",its[k3],k3));   /* ovoz chiqarib aytish olib tashlandi: gapirishni Rumiyo tekshiradi */
-  q=q.concat(arr);if(ks.length>=3)q.push(mkMatch(sh(ks).slice(0,5)));return q};
+  return q.concat(arr)};   /* juftlik olib tashlandi: tanib olishni yomg'ir o'yini qiladi */
 var _start=start;start=function(u){var U=UN[u];if(!window.GDLON&&U&&U.m==="rain"){var o=OLD;OLD=[];try{return _start.apply(this,arguments)}finally{OLD=o}}
   if(!window.GDLON&&U&&U.m==="mash")OLDPER=Math.min(OLDPER,2);return _start.apply(this,arguments)};   /* takrorlash: mashqqa ko'pi bilan 2 ta, yomg'irga yo'q */
 function reshape(){if(window.GDLON||UN.rs||!UN.length)return;UN.rs=1;var K=kindOf(DAY),n0=UN.length,all=[];UN.forEach(function(u){all=all.concat(u.k)});
