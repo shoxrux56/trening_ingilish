@@ -571,6 +571,581 @@
 "= they → are"
 ]
 ]
+},
+{
+"id": "en-a1-2",
+"lv": "A1",
+"o": 2,
+"t": "Grammatika: my, your, his, her va Ali's",
+"s": "Oila va narsalar: «mening kitobim», «uning ismi», «Alining mashinasi»",
+"rule": [
+[
+"b",
+"mening · sening",
+"my · your",
+"my book"
+],
+[
+"b",
+"uning (erkak)",
+"his",
+"his car"
+],
+[
+"r",
+"uning (ayol)",
+"her",
+"her name"
+],
+[
+"y",
+"bizning · ularning",
+"our · their",
+"their house"
+],
+[
+"y",
+"kimningdir: ism + 's",
+"'s",
+"Ali's book"
+]
+],
+"rnote": "His / her — EGASIGA qarab: Alining (erkak) — his, Lolaning (ayol) — her",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "👨‍👩‍👧",
+"t": "Lolaning oilasi"
+},
+"say": "Salom! Lola o'z oilasining rasmini ko'rsatyapti: «Bu mening onam, bu uning mashinasi, bu Alining kitobi». Bugun inglizchada «kimniki» ekanini aytishni o'rganamiz. O'zbekchadan ham oson, ko'rasiz!"
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"[mening] kitob[im]",
+"o'zbekcha: ikki joyda",
+"b"
+],
+"b": [
+"[my] book",
+"inglizcha: faqat bir so'z",
+"r"
+]
+},
+"say": "O'zbekchada «mening kitobim» deymiz: «mening» ham, oxirida «-im» ham bor. Inglizchada faqat oldidagi so'z kifoya: **my book** — mening kitobim. Kitobning o'zi o'zgarmaydi!",
+"ask": {
+"q": "«Mening telefonim» inglizcha qanday?",
+"o": [
+"my phone",
+"my phoneim",
+"me phone"
+],
+"ok": "Barakalla! my phone — hech narsa qo'shilmaydi.",
+"no": "Faqat my + so'z: my phone."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"[my] · [your]",
+"mening · sening/sizning",
+"b"
+],
+[
+"[his] · [her]",
+"uning (erkak) · uning (ayol)",
+"r"
+],
+[
+"[our] · [their]",
+"bizning · ularning",
+"y"
+]
+]
+},
+"say": "Mana hammasi: **my** — mening, **your** — sening yoki sizning, **his** — uning, erkak bo'lsa, **her** — uning, ayol bo'lsa, **our** — bizning, **their** — ularning. Bosib eshiting."
+},
+{
+"v": {
+"k": "boxes",
+"b": [
+[
+"b",
+"👨",
+"his",
+"egasi erkak"
+],
+[
+"r",
+"👩",
+"her",
+"egasi ayol"
+],
+[
+"y",
+"👥",
+"their",
+"egasi ko'p"
+]
+],
+"fly": [
+"Lola",
+"r",
+"Lolaning"
+]
+},
+"say": "Eng muhim joyi: his yoki her — EGASIGA qarab tanlanadi. Narsa egasi erkak bo'lsa — **his**: Ali's car — **his car**. Egasi ayol bo'lsa — **her**: Lola's name — **her name**. Egasi ko'p bo'lsa — **their**.",
+"ask": {
+"q": "Lola haqida: ___ name is Lola.",
+"o": [
+"Her",
+"His",
+"Their"
+],
+"ok": "Zo'r! Lola ayol — her name.",
+"no": "Egasi ayol bo'lsa — her: Her name is Lola."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"Ali[ning] kitob[i]",
+"o'zbekcha",
+"b"
+],
+"b": [
+"Ali[’s] book",
+"inglizcha — xuddi shunday tartib!",
+"r"
+]
+},
+"say": "Endi kimningdir narsasi. O'zbekchada: Alining kitobi — avval egasi, keyin narsa. Inglizchada ham aynan shu tartib! Egasiga **'s** qo'shamiz: **Ali's book** — Alining kitobi. **My mother's name** — onamning ismi.",
+"ask": {
+"q": "«Lolaning mashinasi»?",
+"o": [
+"Lola's car",
+"car Lola's",
+"Lola car's"
+],
+"ok": "Qoyil! Egasi + 's + narsa: Lola's car.",
+"no": "Avval egasi va 's, keyin narsa: Lola's car."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"This is [my] mother.",
+"Bu mening onam.",
+"b"
+],
+[
+"[Her] name is Malika.",
+"Uning ismi Malika.",
+"r"
+],
+[
+"This is [Ali's] car.",
+"Bu Alining mashinasi.",
+"y"
+]
+]
+},
+"say": "Gapda: **This is my mother** — bu mening onam. **Her name is Malika** — uning ismi Malika. **This is Ali's car** — bu Alining mashinasi. Endi oilangizni inglizcha tanishtira olasiz!",
+"ask": {
+"q": "Ali haqida: ___ brother is tall.",
+"o": [
+"His",
+"Her",
+"My"
+],
+"ok": "Ajoyib! Ali erkak — his brother.",
+"no": "Egasi Ali — erkak, demak his: His brother is tall."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: **my, your, his, her, our, their** — narsaning oldida, narsa o'zgarmaydi. His yoki her — egasiga qarab. Kimningdir — ism va **'s**: **Ali's book**. Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+920201,
+"This is my mother.",
+"Bu mening onam.",
+"👩",
+"mening → my",
+[
+"This is me mother.",
+"This is I mother."
+]
+],
+[
+920202,
+"Her name is Malika.",
+"Uning (ayol) ismi Malika.",
+"👩‍🦱",
+"egasi ayol → her",
+[
+"His name is Malika.",
+"She name is Malika."
+]
+],
+[
+920203,
+"His car is new.",
+"Uning (erkak) mashinasi yangi.",
+"🚗",
+"egasi erkak → his",
+[
+"Her car is new.",
+"He car is new."
+]
+],
+[
+920204,
+"This is Ali's book.",
+"Bu Alining kitobi.",
+"📗",
+"Alining → Ali's",
+[
+"This is book Ali's.",
+"This is Alis book."
+]
+],
+[
+920205,
+"Our house is big.",
+"Bizning uyimiz katta.",
+"🏠",
+"bizning → our",
+[
+"We house is big.",
+"Us house is big."
+]
+],
+[
+920206,
+"Their children are happy.",
+"Ularning bolalari xursand.",
+"👧",
+"ularning → their",
+[
+"They children are happy.",
+"Them children are happy."
+]
+],
+[
+920207,
+"What is your name?",
+"Ismingiz nima?",
+"❓",
+"sizning → your",
+[
+"What is you name?",
+"What is yours name?"
+]
+],
+[
+920208,
+"My father's car is red.",
+"Otamning mashinasi qizil.",
+"🚙",
+"otamning → my father's",
+[
+"My father car is red.",
+"My car father's is red."
+]
+],
+[
+920209,
+"Lola's sister is a doctor.",
+"Lolaning opasi shifokor.",
+"👩‍⚕️",
+"Lolaning → Lola's",
+[
+"Lola sister is a doctor.",
+"Sister Lola's is a doctor."
+]
+],
+[
+920210,
+"Where is my phone?",
+"Telefonim qayerda?",
+"📱",
+"mening → my",
+[
+"Where is me phone?",
+"Where is I phone?"
+]
+],
+[
+920211,
+"This is our teacher.",
+"Bu bizning o'qituvchimiz.",
+"👨‍🏫",
+"bizning → our",
+[
+"This is us teacher.",
+"This is we teacher."
+]
+],
+[
+920212,
+"Is this your bag?",
+"Bu sizning sumkangizmi?",
+"👜",
+"sizning → your",
+[
+"Is this you bag?",
+"Is this yours bag?"
+]
+]
+],
+"q": [
+[
+"This is ___ mother. (mening)",
+"my",
+"me",
+"I",
+"mening → my",
+"This is my mother.",
+"Bu mening onam."
+],
+[
+"___ name is Malika. (Malika haqida)",
+"Her",
+"His",
+"She",
+"egasi ayol → her",
+"Her name is Malika.",
+"Uning ismi Malika."
+],
+[
+"___ car is new. (Ali haqida)",
+"His",
+"Her",
+"He",
+"egasi erkak → his",
+"His car is new.",
+"Uning mashinasi yangi."
+],
+[
+"This is ___ book. (Alining)",
+"Ali's",
+"Alis",
+"Ali",
+"Alining → Ali's",
+"This is Ali's book.",
+"Bu Alining kitobi."
+],
+[
+"___ house is big. (bizning)",
+"Our",
+"We",
+"Us",
+"bizning → our",
+"Our house is big.",
+"Bizning uyimiz katta."
+],
+[
+"___ children are happy. (ularning)",
+"Their",
+"They",
+"Them",
+"ularning → their",
+"Their children are happy.",
+"Ularning bolalari xursand."
+],
+[
+"What is ___ name? (sizning)",
+"your",
+"you",
+"yours",
+"sizning → your",
+"What is your name?",
+"Ismingiz nima?"
+],
+[
+"Where is ___ phone? (mening)",
+"my",
+"me",
+"mine",
+"mening → my",
+"Where is my phone?",
+"Telefonim qayerda?"
+],
+[
+"___ sister is a doctor. (Lolaning)",
+"Lola's",
+"Lola",
+"Lolas",
+"Lolaning → Lola's",
+"Lola's sister is a doctor.",
+"Lolaning opasi shifokor."
+],
+[
+"This is ___ teacher. (bizning)",
+"our",
+"us",
+"we",
+"bizning → our",
+"This is our teacher.",
+"Bu bizning o'qituvchimiz."
+]
+],
+"bins": [
+[
+"b",
+"🙋",
+"my"
+],
+[
+"g",
+"👨",
+"his"
+],
+[
+"r",
+"👩",
+"her"
+],
+[
+"y",
+"👥",
+"their"
+]
+],
+"box": [
+[
+"I → … book",
+0,
+"mening kitobim",
+"I → my"
+],
+[
+"Ali → … car",
+1,
+"Alining mashinasi",
+"Ali — erkak → his"
+],
+[
+"Lola → … name",
+2,
+"Lolaning ismi",
+"Lola — ayol → her"
+],
+[
+"Ali and Lola → … house",
+3,
+"ularning uyi",
+"ko'p → their"
+],
+[
+"my father → … job",
+1,
+"otamning ishi",
+"erkak → his"
+],
+[
+"my mother → … bag",
+2,
+"onamning sumkasi",
+"ayol → her"
+],
+[
+"the students → … teacher",
+3,
+"talabalarning o'qituvchisi",
+"ko'p → their"
+],
+[
+"I → … phone",
+0,
+"mening telefonim",
+"I → my"
+],
+[
+"my brother → … room",
+1,
+"akamning xonasi",
+"erkak → his"
+],
+[
+"my sister → … friend",
+2,
+"opamning dugonasi",
+"ayol → her"
+],
+[
+"the children → … toys",
+3,
+"bolalarning o'yinchoqlari",
+"ko'p → their"
+],
+[
+"I → … name",
+0,
+"mening ismim",
+"I → my"
+],
+[
+"the boy → … ball",
+1,
+"bolaning to'pi",
+"erkak → his"
+],
+[
+"the girl → … doll",
+2,
+"qizning qo'g'irchog'i",
+"ayol → her"
+],
+[
+"my parents → … car",
+3,
+"ota-onamning mashinasi",
+"ko'p → their"
+],
+[
+"I → … family",
+0,
+"mening oilam",
+"I → my"
+],
+[
+"Mr Brown → … dog",
+1,
+"janob Braunning iti",
+"erkak → his"
+],
+[
+"Mrs Brown → … cat",
+2,
+"Braun xonimning mushugi",
+"ayol → her"
+],
+[
+"my friends → … city",
+3,
+"do'stlarimning shahri",
+"ko'p → their"
+],
+[
+"I → … teacher",
+0,
+"mening o'qituvchim",
+"I → my"
+]
+]
 }
 ]
 }
