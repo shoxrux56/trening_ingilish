@@ -3372,6 +3372,546 @@
 ]
 ]
 ]
+},
+{
+"id": "en-a1-7",
+"lv": "A1",
+"o": 7,
+"t": "Grammatika: don't, doesn't, do you?",
+"s": "Inkor va savol: «Men qahva ichmayman», «U ishlaydimi?»",
+"rule": [
+[
+"b",
+"I · you · we · they + emas",
+"don't",
+"I don't drink coffee."
+],
+[
+"r",
+"he · she · it + emas",
+"doesn't",
+"She doesn't eat meat."
+],
+[
+"y",
+"savol (I, you, we, they)",
+"Do …?",
+"Do you speak English?"
+],
+[
+"g",
+"savol (he, she, it)",
+"Does …?",
+"Does he work here?"
+]
+],
+"rnote": "doesn't / does dan keyin fe'l -s SIZ: She doesn't work (works ✗)",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "☕",
+"t": "I don't drink coffee"
+},
+"say": "Salom! Kafeda ofitsiant Loladan so'radi: «Qahva ichasizmi?» Lola: «Yo'q, men qahva ichmayman, choy ichaman». Bugun inglizchada «-mayman» deyishni va savol berishni o'rganamiz. Buning uchun yordamchi so'z kerak: **do**."
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"ich[may]man",
+"o'zbekcha: -ma qo'shimchasi",
+"b"
+],
+"b": [
+"I [don't] drink",
+"inglizcha: don't fe'ldan oldin",
+"r"
+]
+},
+"say": "O'zbekchada inkor fe'l ichiga kiradi: ichaman — ich-ma-yman. Inglizchada fe'ldan oldin **don't** qo'yamiz: **I drink** — ichaman, **I don't drink** — ichmayman. **don't** — bu do not ning qisqasi.",
+"ask": {
+"q": "«Men qahva ichmayman»?",
+"o": [
+"I don't drink coffee.",
+"I not drink coffee.",
+"I drink not coffee."
+],
+"ok": "Barakalla! don't + fe'l.",
+"no": "Fe'ldan oldin don't: I don't drink coffee."
+}
+},
+{
+"v": {
+"k": "boxes",
+"b": [
+[
+"b",
+"👥",
+"don't",
+"I, you, we, they"
+],
+[
+"r",
+"👤",
+"doesn't",
+"he, she, it"
+]
+],
+"fly": [
+"[he]",
+"r",
+"u"
+]
+},
+"say": "O'tgan darsni eslang: he, she, it — alohida. Ular bilan **doesn't** ishlatamiz: **She doesn't eat meat** — u go'sht yemaydi. Muhim: -s endi doesn't ga o'tdi, fe'l o'zi toza qoladi: **doesn't eat**, eats emas!",
+"ask": {
+"q": "He ___ like milk.",
+"o": [
+"doesn't",
+"don't",
+"not"
+],
+"ok": "Zo'r! He — doesn't.",
+"no": "He bilan doesn't: He doesn't like milk."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"She [works].",
+"oddiy gap: -s fe'lda",
+"b"
+],
+"b": [
+"She [doesn't] work.",
+"inkor: -s doesn't da",
+"r"
+]
+},
+"say": "Buni rasm kabi tasavvur qiling: -s bitta, u faqat bitta joyda turadi. Oddiy gapda — fe'lda: **she works**. Inkorda — doesn't da: **she doesn't work**. «She doesn't works» — xato, chunki -s ikki marta!",
+"ask": {
+"q": "To'g'risini tanlang:",
+"o": [
+"My sister doesn't work.",
+"My sister doesn't works.",
+"My sister don't work."
+],
+"ok": "Ajoyib! -s faqat doesn't da.",
+"no": "-s bir marta: doesn't work."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"[Do] you speak English?",
+"inglizcha gapirasizmi?",
+"y"
+],
+[
+"[Does] he work here?",
+"u shu yerda ishlaydimi?",
+"g"
+],
+[
+"Yes, I [do]. · No, he [doesn't].",
+"qisqa javob",
+"b"
+]
+]
+},
+"say": "Savol uchun **do** yoki **does** gapning boshiga chiqadi: **Do you speak English?** — inglizcha gapirasizmi? **Does he work here?** — u shu yerda ishlaydimi? Qisqa javob: **Yes, I do**, **No, he doesn't**.",
+"ask": {
+"q": "___ she live in Samarkand?",
+"o": [
+"Does",
+"Do",
+"Is"
+],
+"ok": "Qoyil! she — Does.",
+"no": "she bilan savol — Does: Does she live in Samarkand?"
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: inkor — **don't**, he, she, it bilan — **doesn't**. Savol — **Do …?**, he, she, it bilan — **Does …?** doesn't va does dan keyin fe'l -s siz. Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+920701,
+"I don't drink coffee.",
+"Men qahva ichmayman.",
+"☕",
+"I → don't",
+[
+"I doesn't drink coffee.",
+"I not drink coffee."
+]
+],
+[
+920702,
+"She doesn't eat meat.",
+"U go'sht yemaydi.",
+"🥩",
+"she → doesn't + eat",
+[
+"She doesn't eats meat.",
+"She don't eat meat."
+]
+],
+[
+920703,
+"Do you speak English?",
+"Inglizcha gapirasizmi?",
+"🗣️",
+"you → Do",
+[
+"Does you speak English?",
+"You speak English do?"
+]
+],
+[
+920704,
+"Does he work here?",
+"U shu yerda ishlaydimi?",
+"🏢",
+"he → Does + work",
+[
+"Does he works here?",
+"Do he work here?"
+]
+],
+[
+920705,
+"We don't live in Tashkent.",
+"Biz Toshkentda yashamaymiz.",
+"🏙️",
+"we → don't",
+[
+"We doesn't live in Tashkent.",
+"We not live in Tashkent."
+]
+],
+[
+920706,
+"My father doesn't smoke.",
+"Otam chekmaydi.",
+"🚭",
+"father = he → doesn't",
+[
+"My father don't smoke.",
+"My father doesn't smokes."
+]
+],
+[
+920707,
+"Do they like football?",
+"Ular futbolni yoqtiradimi?",
+"⚽",
+"they → Do",
+[
+"Does they like football?",
+"Do they likes football?"
+]
+],
+[
+920708,
+"Yes, I do.",
+"Ha (qilaman).",
+"✅",
+"qisqa javob → do",
+[
+"Yes, I does.",
+"Yes, I am."
+]
+],
+[
+920709,
+"No, she doesn't.",
+"Yo'q (qilmaydi).",
+"❌",
+"she → doesn't",
+[
+"No, she don't.",
+"No, she isn't do."
+]
+],
+[
+920710,
+"I don't understand.",
+"Men tushunmayapman.",
+"🤔",
+"I → don't",
+[
+"I doesn't understand.",
+"I not understand."
+]
+],
+[
+920711,
+"Does your sister have a car?",
+"Opangizning mashinasi bormi?",
+"🚗",
+"Does + have (has ✗)",
+[
+"Does your sister has a car?",
+"Do your sister have a car?"
+]
+],
+[
+920712,
+"It doesn't matter.",
+"Farqi yo'q.",
+"🤷",
+"it → doesn't",
+[
+"It don't matter.",
+"It doesn't matters."
+]
+]
+],
+"q": [
+[
+"I ___ drink coffee.",
+"don't",
+"doesn't",
+"not",
+"I → don't",
+"I don't drink coffee.",
+"Men qahva ichmayman."
+],
+[
+"She ___ eat meat.",
+"doesn't",
+"don't",
+"not",
+"she → doesn't",
+"She doesn't eat meat.",
+"U go'sht yemaydi."
+],
+[
+"___ you speak English?",
+"Do",
+"Does",
+"Are",
+"you → Do",
+"Do you speak English?",
+"Inglizcha gapirasizmi?"
+],
+[
+"___ he work here?",
+"Does",
+"Do",
+"Is",
+"he → Does",
+"Does he work here?",
+"U shu yerda ishlaydimi?"
+],
+[
+"My father doesn't ___.",
+"smoke",
+"smokes",
+"smoking",
+"doesn't + toza fe'l",
+"My father doesn't smoke.",
+"Otam chekmaydi."
+],
+[
+"We ___ live in Tashkent.",
+"don't",
+"doesn't",
+"aren't",
+"we → don't",
+"We don't live in Tashkent.",
+"Biz Toshkentda yashamaymiz."
+],
+[
+"Do they ___ football?",
+"like",
+"likes",
+"liking",
+"Do + toza fe'l",
+"Do they like football?",
+"Ular futbolni yoqtiradimi?"
+],
+[
+"Does your sister ___ a car?",
+"have",
+"has",
+"haves",
+"Does + have",
+"Does your sister have a car?",
+"Opangizning mashinasi bormi?"
+],
+[
+"No, she ___.",
+"doesn't",
+"don't",
+"isn't",
+"she → doesn't",
+"No, she doesn't.",
+"Yo'q, u unday qilmaydi."
+],
+[
+"Yes, I ___.",
+"do",
+"does",
+"am",
+"I → do",
+"Yes, I do.",
+"Ha."
+]
+],
+"bins": [
+[
+"b",
+"👥",
+"don't"
+],
+[
+"r",
+"👤",
+"doesn't"
+],
+[
+"y",
+"❓",
+"Do …?"
+],
+[
+"g",
+"❔",
+"Does …?"
+]
+],
+"box": [
+[
+"I ___ drink coffee.",
+0,
+"ichmayman",
+"I → don't"
+],
+[
+"She ___ eat meat.",
+1,
+"yemaydi",
+"she → doesn't"
+],
+[
+"___ you speak English?",
+2,
+"gapirasizmi?",
+"you → Do"
+],
+[
+"___ he work here?",
+3,
+"ishlaydimi?",
+"he → Does"
+],
+[
+"We ___ live here.",
+0,
+"yashamaymiz",
+"we → don't"
+],
+[
+"My father ___ smoke.",
+1,
+"chekmaydi",
+"= he → doesn't"
+],
+[
+"___ they like tea?",
+2,
+"yoqtiradimi?",
+"they → Do"
+],
+[
+"___ your mother cook?",
+3,
+"pishiradimi?",
+"= she → Does"
+],
+[
+"They ___ know.",
+0,
+"bilishmaydi",
+"they → don't"
+],
+[
+"It ___ matter.",
+1,
+"farqi yo'q",
+"it → doesn't"
+],
+[
+"___ we need a taxi?",
+2,
+"kerakmi?",
+"we → Do"
+],
+[
+"___ Lola study here?",
+3,
+"o'qiydimi?",
+"= she → Does"
+],
+[
+"You ___ understand.",
+0,
+"tushunmaysan",
+"you → don't"
+],
+[
+"Ali ___ like fish.",
+1,
+"yoqtirmaydi",
+"= he → doesn't"
+],
+[
+"___ I look tired?",
+2,
+"ko'rinamanmi?",
+"I → Do"
+],
+[
+"___ it rain here?",
+3,
+"yog'adimi?",
+"it → Does"
+],
+[
+"My friends ___ drive.",
+0,
+"haydamaydi",
+"= they → don't"
+],
+[
+"The shop ___ open on Sunday.",
+1,
+"ochilmaydi",
+"= it → doesn't"
+],
+[
+"___ your parents live here?",
+2,
+"yashaydimi?",
+"= they → Do"
+],
+[
+"___ the bus stop here?",
+3,
+"to'xtaydimi?",
+"= it → Does"
+]
+]
 }
 ]
 }
