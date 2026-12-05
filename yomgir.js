@@ -59,11 +59,11 @@ function card(kind,it,cfg,bi){
   return c}
 
 /* ---- ekranlar ---- */
-function intro(it){var K=kindBy(it.kind),rb=recGet();
+function intro(it){var K=kindBy(it.kind),rb=recGet();if(it.kind==="box"&&!((it.cfg||{}).bins||[]).length)K=["box","🎯","Tanlov o'yini","So'z tushadi — to'g'ri shaklini toping!"];
   $("#app").innerHTML='<div class="top"><button class="x" onclick="home()" aria-label="Yopish">✕</button><div class="pg"><i style="width:'+(L&&L.tot?L.d/L.tot*100:0)+'%"></i></div><span style="font-size:18px">'+K[1]+'</span></div>'+
    '<div class="bd"><div class="q">'+K[1]+' '+esc(K[2])+'</div><div class="owl"><div class="o">🦊</div><div class="bub">'+esc(K[3])+'<br>Pastga yetguncha to‘g‘ri javobni bosing. <b>'+GOAL+' ta to‘g‘ri</b> — o‘yin tugaydi. Tobora tezlashadi. Bitta xato — boshidan boshlanadi! 🔥'+
    (rb?'<br><span class="rn-rec">🏆 Rekordingiz: '+sec(rb)+' — tezroq bajara olasizmi?</span>':'')+'</div></div></div><div class="ft"><button class="btn" onclick="rainGo()">Boshlash '+K[1]+'</button></div>'}
-window.rainGo=function(){var it=L.q[L.i];if(!it||it.t!=="rain")return;cancelAnimationFrame(RAF);var K=kindBy(it.kind);
+window.rainGo=function(){var it=L.q[L.i];if(!it||it.t!=="rain")return;cancelAnimationFrame(RAF);var K=kindBy(it.kind);if(it.kind==="box"&&!((it.cfg||{}).bins||[]).length)K=["box","🎯","Tanlov o'yini",""];
   var deck=(it.ks&&it.ks.length?it.ks:its.map(function(_,k){return k}));
   if(!it.old)it.old=(!window.GDLON&&it.kind!=="box"&&window.OLD&&OLD.length)?OLD.splice(0,5):[];   /* 🔁 Anki: vaqti kelgan eski gaplar yomg'irga aralashadi */
   R={it:it,K:K,deck:deck,pool:[],sc:0,lives:LIVES,combo:0,best:0,lock:1,nr:0,rb:recGet(),n:0,oldq:it.old.filter(function(w){return !w.graded}),
