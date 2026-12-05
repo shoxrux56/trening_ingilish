@@ -35,14 +35,49 @@ def jobs(data):
             yield lid, {"i": i}, "i|" + it[1]
 
 
+def edge_all(data, force):
+    """Vaqtinchalik: Microsoft bepul ovozlari (Rumiyo serveri manzili bo'lmaganda sinash uchun)."""
+    import asyncio, re
+    import edge_tts
+    voice_uz, voice_t = "uz-UZ-MadinaNeural", ("en-US-AriaNeural" if LANG == "en" else "ru-RU-DariyaNeural")
+
+    async def one(text, voice, path):
+        out = b""
+        async for ch in edge_tts.Communicate(text, voice, rate="-5%").stream():
+            if ch["type"] == "audio":
+                out += ch["data"]
+        if len(out) > 2000:
+            open(path, "wb").write(out)
+            return True
+
+    async def run():
+        made = 0
+        for lid, q, key in jobs(data):
+            path = os.path.join(ROOT, "gv", hs(key) + ".mp3")
+            if os.path.exists(path) and not force:
+                continue
+            text = re.sub(r"\*\*|[\[\]]", "", key.split("|", 1)[1])
+            try:
+                if await one(text, voice_t if "i" in q else voice_uz, path):
+                    made += 1
+                    print("ok", lid, q)
+            except Exception as e:
+                print("xato", lid, q, type(e).__name__)
+        print("yaratildi:", made)
+    asyncio.run(run())
+
+
 def main():
     data = json.load(open(os.path.join(ROOT, "gdars.json"), encoding="utf-8"))
+    mode, force = os.getenv("GV_MODE", "rumiyo"), os.getenv("GV_FORCE") == "1"
+    os.makedirs(os.path.join(ROOT, "gv"), exist_ok=True)
+    if mode == "edge":
+        return edge_all(data, force)
     srv = (os.getenv("RUMIYO_SRV") or data.get("srv") or "").rstrip("/")
     if not srv.startswith("https://"):
         print("gdars.json da srv (Rumiyo serveri manzili) yo'q: o'tkazib yuborildi")
         return
-    os.makedirs(os.path.join(ROOT, "gv"), exist_ok=True)
-    todo = [(lid, q, key) for lid, q, key in jobs(data) if not os.path.exists(os.path.join(ROOT, "gv", hs(key) + ".mp3"))]
+    todo = [(lid, q, key) for lid, q, key in jobs(data) if force or not os.path.exists(os.path.join(ROOT, "gv", hs(key) + ".mp3"))]
     print("kerak:", len(todo))
     made = bad = 0
     deadline = time.time() + 45 * 60

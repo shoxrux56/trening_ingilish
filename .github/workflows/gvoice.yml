@@ -5,6 +5,13 @@ on:
   schedule:
     - cron: "17 */6 * * *"
   workflow_dispatch:
+    inputs:
+      mode:
+        description: "rumiyo (Gemini, server orqali) yoki edge (vaqtinchalik Microsoft ovozi)"
+        default: rumiyo
+      force:
+        description: "1 = mavjud ovozlarni ham qayta yozish"
+        default: "0"
 permissions:
   contents: write
 concurrency: gvoice
@@ -15,7 +22,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Rumiyo ovozlarini yozib olish
-        run: python3 tools/gvoice.py
+        env:
+          GV_MODE: ${{ github.event.inputs.mode || 'rumiyo' }}
+          GV_FORCE: ${{ github.event.inputs.force || '0' }}
+        run: |
+          if [ "$GV_MODE" = "edge" ]; then pip install -q edge-tts; fi
+          python3 tools/gvoice.py
       - name: Saqlash
         run: |
           git add gv
