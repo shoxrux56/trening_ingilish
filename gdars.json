@@ -2742,6 +2742,636 @@
 "ko'p → are"
 ]
 ]
+},
+{
+"id": "en-a1-6",
+"lv": "A1",
+"o": 6,
+"t": "Grammatika: I work, he works",
+"s": "Hozirgi oddiy zamon: har kuni, doim qiladigan ishlar. He/she/it bilan -s",
+"rule": [
+[
+"b",
+"I · you · we · they",
+"work",
+"I work every day."
+],
+[
+"r",
+"he · she · it — oxiriga -s",
+"works",
+"She works in a bank."
+],
+[
+"g",
+"s, sh, ch, o, x bilan tugasa",
+"-es",
+"He watches TV. She goes."
+],
+[
+"y",
+"undosh + y",
+"-ies",
+"study → studies"
+]
+],
+"rnote": "Har kuni / doim / odatda qilinadigan ish. He, she, it bilan fe'lga -s!",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "⏰",
+"t": "Every day"
+},
+"say": "Salom! Lola har kuni ertalab soat yettida turadi, ishga boradi, kechqurun kitob o'qiydi. Har kuni takrorlanadigan ishlar uchun inglizchada eng ko'p ishlatiladigan zamon bor. Uning bitta sirli qoidasi bor — bugun shuni ochamiz."
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"men ishla[yman]",
+"o'zbekcha: qo'shimcha o'zgaradi",
+"b"
+],
+"b": [
+"I [work]",
+"inglizcha: fe'l o'zgarmaydi",
+"r"
+]
+},
+"say": "O'zbekchada fe'l har kishi bilan o'zgaradi: ishlayman, ishlaysan, ishlaydi. Inglizchada deyarli o'zgarmaydi: **I work, you work, we work, they work**. Faqat bitta istisno bor.",
+"ask": {
+"q": "«Biz ishlaymiz»?",
+"o": [
+"We work.",
+"We works.",
+"We are work."
+],
+"ok": "Barakalla! we + work, hech narsa qo'shilmaydi.",
+"no": "We bilan fe'l o'zgarmaydi: We work."
+}
+},
+{
+"v": {
+"k": "boxes",
+"b": [
+[
+"b",
+"👥",
+"work",
+"I, you, we, they"
+],
+[
+"r",
+"👤",
+"works",
+"he, she, it"
+]
+],
+"fly": [
+"[she]",
+"r",
+"u (ayol)"
+]
+},
+"say": "Mana sir: **he, she, it** bilan fe'l oxiriga **-s** qo'shiladi! **She works in a bank** — u bankda ishlaydi. **He lives in Tashkent**. **It rains** — yomg'ir yog'adi. Bu -s ni unutish — eng ko'p uchraydigan xato.",
+"ask": {
+"q": "My father ___ in a hospital.",
+"o": [
+"works",
+"work",
+"is work"
+],
+"ok": "Zo'r! father = he, demak works.",
+"no": "Otam = he, he bilan -s: works."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"watch → watch[es]",
+"ch bilan tugasa",
+"g"
+],
+[
+"go → go[es]",
+"o bilan tugasa",
+"g"
+],
+[
+"study → stud[ies]",
+"undosh + y",
+"y"
+],
+[
+"have → [has]",
+"istisno!",
+"r"
+]
+]
+},
+"say": "Ba'zan **-es** qo'shamiz: **watch — watches**, **go — goes**, **do — does**. Y bilan tugasa — **-ies**: **study — studies**. Va bitta istisno: **have** emas, **has**: **She has a car**.",
+"ask": {
+"q": "He ___ TV every evening.",
+"o": [
+"watches",
+"watchs",
+"watch"
+],
+"ok": "Ajoyib! ch bilan tugaydi — watches.",
+"no": "watch ch bilan tugaydi: He watches."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"[every day]",
+"har kuni",
+"b"
+],
+[
+"[always] · [usually]",
+"doim · odatda",
+"y"
+],
+[
+"[often] · [never]",
+"tez-tez · hech qachon",
+"g"
+]
+]
+},
+"say": "Bu zamonni qachon ishlatamiz? Har kuni, doim, odatda qilinadigan ishlar uchun. Yordamchi so'zlar: **every day** — har kuni, **always** — doim, **usually** — odatda. **I usually drink tea** — men odatda choy ichaman.",
+"ask": {
+"q": "«U (ayol) har kuni yuguradi»?",
+"o": [
+"She runs every day.",
+"She run every day.",
+"She is run every day."
+],
+"ok": "Qoyil! She + runs.",
+"no": "She bilan -s: She runs every day."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: **I, you, we, they** — fe'l o'zgarmaydi: **I work**. **He, she, it** — fe'lga **-s**: **she works**. **watches, goes, studies, has**. Endi mashq va tanlov o'yini!"
+}
+],
+"i": [
+[
+920601,
+"I work every day.",
+"Men har kuni ishlayman.",
+"💼",
+"I → work",
+[
+"I works every day.",
+"I am work every day."
+]
+],
+[
+920602,
+"She works in a bank.",
+"U bankda ishlaydi.",
+"🏦",
+"she → works",
+[
+"She work in a bank.",
+"She working in a bank."
+]
+],
+[
+920603,
+"He lives in Tashkent.",
+"U Toshkentda yashaydi.",
+"🏙️",
+"he → lives",
+[
+"He live in Tashkent.",
+"He is live in Tashkent."
+]
+],
+[
+920604,
+"We drink tea in the morning.",
+"Biz ertalab choy ichamiz.",
+"🍵",
+"we → drink",
+[
+"We drinks tea in the morning.",
+"We are drink tea in the morning."
+]
+],
+[
+920605,
+"My brother watches TV.",
+"Akam televizor ko'radi.",
+"📺",
+"brother = he → watches",
+[
+"My brother watch TV.",
+"My brother watchs TV."
+]
+],
+[
+920606,
+"She goes to school.",
+"U maktabga boradi.",
+"🏫",
+"go → goes",
+[
+"She go to school.",
+"She gos to school."
+]
+],
+[
+920607,
+"He studies English.",
+"U ingliz tilini o'rganadi.",
+"📘",
+"study → studies",
+[
+"He studys English.",
+"He study English."
+]
+],
+[
+920608,
+"My mother has a car.",
+"Onamning mashinasi bor.",
+"🚗",
+"have → has",
+[
+"My mother have a car.",
+"My mother haves a car."
+]
+],
+[
+920609,
+"They play football on Sundays.",
+"Ular yakshanba kunlari futbol o'ynaydi.",
+"⚽",
+"they → play",
+[
+"They plays football on Sundays.",
+"They are play football on Sundays."
+]
+],
+[
+920610,
+"It rains a lot in spring.",
+"Bahorda yomg'ir ko'p yog'adi.",
+"🌧️",
+"it → rains",
+[
+"It rain a lot in spring.",
+"It is rain a lot in spring."
+]
+],
+[
+920611,
+"I usually get up at seven.",
+"Men odatda yettida turaman.",
+"⏰",
+"I → get up",
+[
+"I usually gets up at seven.",
+"I am usually get up at seven."
+]
+],
+[
+920612,
+"Lola speaks English well.",
+"Lola inglizcha yaxshi gapiradi.",
+"🗣️",
+"Lola = she → speaks",
+[
+"Lola speak English well.",
+"Lola is speak English well."
+]
+]
+],
+"q": [
+[
+"I ___ every day.",
+"work",
+"works",
+"working",
+"I → work",
+"I work every day.",
+"Men har kuni ishlayman."
+],
+[
+"She ___ in a bank.",
+"works",
+"work",
+"is work",
+"she → works",
+"She works in a bank.",
+"U bankda ishlaydi."
+],
+[
+"He ___ in Tashkent.",
+"lives",
+"live",
+"living",
+"he → lives",
+"He lives in Tashkent.",
+"U Toshkentda yashaydi."
+],
+[
+"My brother ___ TV.",
+"watches",
+"watchs",
+"watch",
+"ch → -es",
+"My brother watches TV.",
+"Akam televizor ko'radi."
+],
+[
+"She ___ to school.",
+"goes",
+"gos",
+"go",
+"go → goes",
+"She goes to school.",
+"U maktabga boradi."
+],
+[
+"He ___ English.",
+"studies",
+"studys",
+"study",
+"y → -ies",
+"He studies English.",
+"U ingliz tilini o'rganadi."
+],
+[
+"My mother ___ a car.",
+"has",
+"have",
+"haves",
+"have → has",
+"My mother has a car.",
+"Onamning mashinasi bor."
+],
+[
+"They ___ football on Sundays.",
+"play",
+"plays",
+"playing",
+"they → play",
+"They play football on Sundays.",
+"Ular yakshanba futbol o'ynaydi."
+],
+[
+"We ___ tea in the morning.",
+"drink",
+"drinks",
+"drinking",
+"we → drink",
+"We drink tea in the morning.",
+"Biz ertalab choy ichamiz."
+],
+[
+"Lola ___ English well.",
+"speaks",
+"speak",
+"speaking",
+"Lola = she → speaks",
+"Lola speaks English well.",
+"Lola inglizcha yaxshi gapiradi."
+]
+],
+"box": [
+[
+"He ___ (work)",
+0,
+"u ishlaydi",
+"he → -s",
+[
+"works",
+"work",
+"workes"
+]
+],
+[
+"They ___ (work)",
+0,
+"ular ishlaydi",
+"they → o'zgarmaydi",
+[
+"work",
+"works",
+"workes"
+]
+],
+[
+"She ___ (go)",
+0,
+"u boradi",
+"go → goes",
+[
+"goes",
+"gos",
+"go"
+]
+],
+[
+"I ___ (go)",
+0,
+"men boraman",
+"I → o'zgarmaydi",
+[
+"go",
+"goes",
+"gos"
+]
+],
+[
+"He ___ (watch)",
+0,
+"u ko'radi",
+"ch → -es",
+[
+"watches",
+"watchs",
+"watch"
+]
+],
+[
+"She ___ (study)",
+0,
+"u o'qiydi",
+"y → -ies",
+[
+"studies",
+"studys",
+"study"
+]
+],
+[
+"It ___ (have)",
+0,
+"unda bor",
+"have → has",
+[
+"has",
+"haves",
+"have"
+]
+],
+[
+"We ___ (have)",
+0,
+"bizda bor",
+"we → have",
+[
+"have",
+"has",
+"haves"
+]
+],
+[
+"My father ___ (drive)",
+0,
+"otam haydaydi",
+"= he → -s",
+[
+"drives",
+"drive",
+"drivees"
+]
+],
+[
+"You ___ (play)",
+0,
+"sen o'ynaysan",
+"you → o'zgarmaydi",
+[
+"play",
+"plays",
+"plaies"
+]
+],
+[
+"Lola ___ (do)",
+0,
+"Lola qiladi",
+"do → does",
+[
+"does",
+"dos",
+"do"
+]
+],
+[
+"The cat ___ (sleep)",
+0,
+"mushuk uxlaydi",
+"= it → -s",
+[
+"sleeps",
+"sleep",
+"sleepes"
+]
+],
+[
+"Ali ___ (fix)",
+0,
+"Ali tuzatadi",
+"x → -es",
+[
+"fixes",
+"fixs",
+"fix"
+]
+],
+[
+"My friends ___ (live)",
+0,
+"do'stlarim yashaydi",
+"= they → o'zgarmaydi",
+[
+"live",
+"lives",
+"livs"
+]
+],
+[
+"He ___ (fly)",
+0,
+"u uchadi",
+"y → -ies",
+[
+"flies",
+"flys",
+"fly"
+]
+],
+[
+"She ___ (wash)",
+0,
+"u yuvadi",
+"sh → -es",
+[
+"washes",
+"washs",
+"wash"
+]
+],
+[
+"I ___ (speak)",
+0,
+"men gapiraman",
+"I → o'zgarmaydi",
+[
+"speak",
+"speaks",
+"speakes"
+]
+],
+[
+"My sister ___ (cook)",
+0,
+"opam pishiradi",
+"= she → -s",
+[
+"cooks",
+"cook",
+"cookes"
+]
+],
+[
+"He ___ (play)",
+0,
+"u o'ynaydi",
+"unli + y → faqat -s",
+[
+"plays",
+"plaies",
+"play"
+]
+],
+[
+"The children ___ (run)",
+0,
+"bolalar yuguradi",
+"= they → o'zgarmaydi",
+[
+"run",
+"runs",
+"runes"
+]
+]
+]
 }
 ]
 }
