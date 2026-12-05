@@ -542,7 +542,7 @@ function init(){
       var r=S["s"+DAY];if(r&&r.ver!==COURSE)r=null;dayRec={v:(r&&r.v)||[],p:(r&&r.p)||0}}
     if(TESTMODE&&day)return startTest();
     if(REVMODE){var dl=dueAll();return dl.length?startReview(dl):memo()}
-    OLD=(window.MBQ||[]).concat(dueAll().filter(function(w){return w.day!==DAY}).slice(0,Math.min(28,UN.length*7)));window.OLDSET=1;var nPlay=UN.filter(function(u){return u.m!=="see"}).length||1;OLDPER=Math.min(7,Math.ceil(OLD.length/nPlay))||1;
+    OLD=(window.MBQ||[]).concat(dueAll().filter(function(w){return w.day!==DAY}).slice(0,Math.min(60,UN.length*10)));window.OLDSET=1;var nPlay=UN.filter(function(u){return u.m!=="see"}).length||1;OLDPER=Math.min(10,Math.ceil(OLD.length/nPlay))||1;
     home()})}
 
 /* ===== ANKI ko'rinishi: eski gap ustida «🔁 Takrorlash» belgisi, javobdan keyin qiziqarli natija ===== */
@@ -565,4 +565,4 @@ function init(){
 init();
 </script>
 <script src="gram2.js"></script>
-<div style="position:fixed;right:8px;bottom:4px;font-size:11px;opacity:.45;pointer-events:none">v24</div><script src="extra.js?v=30"></script></body></html>
+<div style="position:fixed;right:8px;bottom:4px;font-size:11px;opacity:.45;pointer-events:none">v24</div><script src="extra.js?v=31"></script></body></html>

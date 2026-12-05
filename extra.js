@@ -149,7 +149,7 @@ if(RET){
   (function(){try{var tk=(RET.match(/[?&]t=([^&#]+)/)||[])[1];if(!tk)return;var RO=RET.split("/").slice(0,3).join("/");tk=decodeURIComponent(tk);
     fetch(RO+"/lesson/mb?t="+encodeURIComponent(tk),{cache:"no-store"}).then(function(r){return r.json()}).then(function(j){
       var a=((j&&j.i)||[]).map(function(x){return {mb:x[0],day:true,idx:-1,it:["mb"+x[0],x[1],x[2],""],r:nr([1])}});if(!a.length)return;
-      window.MBQ=a;if(window.OLDSET){OLD=a.concat(OLD);var np=UN.filter(function(u){return u.m!=="see"}).length||1;OLDPER=Math.min(7,Math.ceil(OLD.length/np))||1}}).catch(function(){});
+      window.MBQ=a;if(window.OLDSET){OLD=a.concat(OLD);var np=UN.filter(function(u){return u.m!=="see"}).length||1;OLDPER=Math.min(10,Math.ceil(OLD.length/np))||1}}).catch(function(){});
     var _mo=window.markOld;window.markOld=function(w,ok){if(!w||!w.mb)return _mo.apply(this,arguments);
       try{fetch(RO+"/lesson/mb",{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain"},body:JSON.stringify({token:tk,id:w.mb,ok:!!ok}),keepalive:true}).catch(function(){})}catch(e){}
       if(L&&L.res)L.res.push({it:w.it,ok:ok,gap:0,lap:0,iv:ok?2:1,old:w.r})}}catch(e){}})();
