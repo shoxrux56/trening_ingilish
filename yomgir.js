@@ -5,7 +5,7 @@
 (function(){
 var GOAL=10,R=null,RAF=0;
 var KINDS=[["tr","⚡","Tarjima yomg'iri","Ruscha gap tushadi — o'zbekchasini toping!"],
-  ["ear","🎧","Quloq yomg'iri","Yopiq karta tushadi va gap eshittiriladi — eshitganingizni toping!"],
+  ["ear","🎧","Quloq yomg'iri","Gap tushadi va eshittiriladi — eshiting va o'zbekchasini toping!"],
   ["pic","🖼","Rasm yomg'iri","Rasm tushadi — unga mos gapni toping!"],
   ["tf","✅","Ha yoki Yo'q","Gap va tarjima tushadi — to'g'rimi yoki yo'q?"],
   ["fill","✏️","So'z ovi","Bitta so'zi yo'q gap tushadi — yo'qolgan so'zni toping!"],
@@ -46,7 +46,7 @@ function card(kind,it,cfg,bi){
   var c={key:it[0],it:it};
   if(kind==="tr"){var o=sh([it[2]].concat(distract(it,2,2)));c.w=esc(it[1]);c.o=o;c.a=o.indexOf(it[2]);c.why=it[1]+" = "+it[2]}
   else if(kind==="rev"){var o2=sh([it[1]].concat(distract(it,1,2)));c.w=esc(it[2]);c.o=o2;c.a=o2.indexOf(it[1]);c.why=it[2]+" = "+it[1]}
-  else if(kind==="ear"){var o3=sh([it[1]].concat(distract(it,1,2)));c.w="🔊";c.sub="bosib qayta eshiting";c.o=o3;c.a=o3.indexOf(it[1]);c.say=1;c.big=1;c.why="Eshitilgani: "+it[1]+" ("+it[2]+")"}
+  else if(kind==="ear"){var o3=sh([it[2]].concat(distract(it,2,2)));c.w="🔊 "+esc(it[1]);c.sub="bosib qayta eshiting";c.o=o3;c.a=o3.indexOf(it[2]);c.say=1;c.why=it[1]+" = "+it[2]}
   else if(kind==="pic"){var o4=sh([it[1]].concat(distract(it,1,2)));c.w='<span style="font-size:56px">'+esc(it[3])+'</span>';c.o=o4;c.a=o4.indexOf(it[1]);c.why=it[3]+" = "+it[1]+" ("+it[2]+")"}
   else if(kind==="tf"){var good=Math.random()<.5,shown=good?it[2]:(distract(it,2,1)[0]||it[2]);if(shown===it[2])good=true;
     c.w=esc(it[1]);c.sub="= "+shown;c.o=["✅ To‘g‘ri","❌ Noto‘g‘ri"];c.a=good?0:1;c.cls=["g","r"];c.why="To‘g‘ri tarjima: "+it[2]}
@@ -111,14 +111,20 @@ window.RAINdbg=function(){return R};
 /* ---- darsga ulash ---- */
 var _draw=draw;draw=function(){var it=L&&L.q&&L.q[L.i];if(it&&it.t==="rain"&&!it.done)return intro(it);return _draw.apply(this,arguments)};
 var _mk=mk;mk=function(u){var U=UN[u];if(window.GDLON||!U||u>=UN.length||U.m==="see")return _mk.apply(this,arguments);
+  if(U.m==="rain")return [{t:"rain",kind:kindOf(DAY)[0],ks:U.k.slice()}];
   var ks=U.k.slice(),q=[],g=sh(ks),arr=[];
-  if(U.m!=="play")ks.forEach(function(k){q.push({t:"teach",k:k,item:its[k]})});
+  if(U.m!=="mash")ks.forEach(function(k){q.push({t:"teach",k:k,item:its[k]})});
   var bl=g.filter(function(k){return words(its[k][1]).length>=3}),k1=bl[0],k2=bl[1]!=null?bl[1]:g.filter(function(k){return k!==k1})[0],k3=g.filter(function(k){return k!==k1&&k!==k2})[0];
   if(k1!=null)arr.push(mkEx("build",its[k1],k1));
   if(k2!=null)arr.push(mkEx("dict",its[k2],k2));
   if(k3==null)k3=g[0];arr.push(mkEx(RECOK?"speak":"listen",its[k3],k3));
-  q=q.concat(arr);if(ks.length>=3)q.push(mkMatch(sh(ks).slice(0,5)));
-  q.push({t:"rain",kind:kindOf(DAY)[0],ks:ks});return q};
-var _home=home;home=function(){try{if(!window.GDLON){var K=kindOf(DAY);UN.forEach(function(u){if(u.m==="play"){u.e=K[1];u.n=K[2]}})}}catch(e){}return _home.apply(this,arguments)};
+  q=q.concat(arr);if(ks.length>=3)q.push(mkMatch(sh(ks).slice(0,5)));return q};
+var _start=start;start=function(u){var U=UN[u];if(!window.GDLON&&U&&U.m==="rain"){var o=OLD;OLD=[];try{return _start.apply(this,arguments)}finally{OLD=o}}
+  if(!window.GDLON&&U&&U.m==="mash")OLDPER=Math.min(OLDPER,2);return _start.apply(this,arguments)};   /* takrorlash: mashqqa ko'pi bilan 2 ta, yomg'irga yo'q */
+function reshape(){if(window.GDLON||UN.rs||!UN.length)return;UN.rs=1;var K=kindOf(DAY),n0=UN.length,all=[];UN.forEach(function(u){all=all.concat(u.k)});
+  UN.forEach(function(u){if(u.m==="play"){u.m="mash";u.e="🧩";u.n="Mashq"}});
+  UN.push({k:all,e:K[1],n:K[2],m:"rain"});
+  if(dayRec&&dayRec.p>=n0)dayRec.p+=1}   /* eski tuzilishda tugatilgan dars tugagan bo'lib qoladi */
+var _home=home;home=function(){try{reshape()}catch(e){}return _home.apply(this,arguments)};
 try{if(document.querySelector("#app .path"))home()}catch(e){}
 })();
