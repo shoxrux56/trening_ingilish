@@ -1,190 +1,96 @@
-/* ===== gram2.js — grammatika: rasmli qoida + eslab qolish + mini-o'yinlar ===== */
+/* Grammatika o'yini: alohida dars, kichik qadamlar, har qadamda savol va «nega» tushuntirishi.
+   Mavzuning o'yin qadamlari GGAME[idx] da; bo'lmasa gramatika.js dagi qoida+savollardan avtomatik yig'iladi. */
 (function(){
-var st=document.createElement("style");st.textContent=
-".g2h{width:116px;height:116px;border-radius:50%;background:var(--sel);display:flex;align-items:center;justify-content:center;font-size:62px;margin:4px auto 10px;animation:g2pop .6s both}"+
-"@keyframes g2pop{0%{transform:scale(.3) rotate(-20deg)}70%{transform:scale(1.15)}100%{transform:scale(1)}}"+
-"@keyframes g2in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}"+
-"@keyframes g2sk{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}"+
-".g2t{text-align:center;font-size:23px;font-weight:900;margin:0 0 12px}"+
-".g2c{border:2px solid var(--bd);border-left:7px solid var(--b);border-radius:14px;padding:12px 14px;margin:10px 0;font-size:18px;line-height:1.6;animation:g2in .4s both}"+
-".g2c mark,.g2f mark{background:var(--sel);color:var(--b);padding:1px 7px;border-radius:7px;font-weight:900}"+
-".g2x{border:2px solid var(--bd);border-bottom-width:5px;border-radius:16px;padding:12px 14px;margin:10px 0;cursor:pointer;animation:g2in .4s both}"+
-".g2x .f{font-size:21px;font-weight:900;display:flex;gap:10px;align-items:center;justify-content:space-between}"+
-".g2x .u{margin-top:6px;color:var(--mut);font-size:15px}.g2x.on{border-color:var(--g);background:var(--gl)}.g2x.on .u{color:var(--gd)}"+
-".g2hook{background:linear-gradient(135deg,#ce82ff,#1cb0f6);color:#fff;border-radius:22px;padding:22px 18px;text-align:center;animation:g2pop .6s both}"+
-".g2hook .p{font-size:34px;line-height:1.5;margin:6px 0 14px}.g2hook .k{font-size:12px;letter-spacing:.14em;font-weight:900;opacity:.9}.g2hook .tx{font-size:18px;line-height:1.55;font-weight:800}"+
-".g2bn{display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:900;color:var(--mut);letter-spacing:.06em;margin:0 0 10px}.g2bn b{color:var(--b)}"+
-".g2grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.g2grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}"+
-".g2b{padding:14px 8px;border:2px solid var(--bd);border-bottom-width:5px;border-radius:14px;background:var(--bg);color:var(--tx);font:inherit;font-size:16px;font-weight:800;cursor:pointer;min-height:62px;line-height:1.25}"+
-".g2b.sel{border-color:var(--b);background:var(--sel)}.g2b.ok{border-color:var(--g);background:var(--gl);color:var(--gd);opacity:.75}.g2b.no{border-color:var(--r);background:var(--rl);animation:g2sk .35s}"+
-".g2fc{height:86px;font-size:34px;border-radius:16px;border:2px solid var(--bd);border-bottom-width:5px;background:var(--b);color:#fff;font:inherit;font-weight:900;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:4px;text-align:center}"+
-".g2fc.up{background:var(--bg);color:var(--tx);font-size:16px;border-color:var(--b)}.g2fc.ok{background:var(--gl);color:var(--gd);border-color:var(--g)}"+
-".g2tm{height:12px;border-radius:7px;background:var(--bd);overflow:hidden;margin:6px 0 14px}.g2tm i{display:block;height:100%;background:var(--g);width:100%}"+
-".g2sb{display:flex;justify-content:space-between;font-size:20px;font-weight:900;margin-bottom:4px}.g2cb{color:#ff9600}"+
-".g2f{font-size:19px;line-height:1.4}";
-document.head.appendChild(st);
+var EN=/ingliz/.test(location.pathname),TL=EN?"Ingliz":"Rus";
+var css=document.createElement("style");css.textContent=
+'.gg-say{display:flex;gap:12px;align-items:flex-start;margin-top:6px}.gg-m{font-size:46px;line-height:1;flex:none;animation:ggb 1.6s ease-in-out infinite}'+
+'@keyframes ggb{50%{transform:translateY(-5px)}}.gg-b{flex:1;min-width:0;background:var(--sel);border-radius:18px;border-top-left-radius:4px;padding:14px 16px;font-size:18px;line-height:1.6}'+
+'.gg-b h2{margin:0 0 8px;font-size:21px}.gg-b p{margin:0 0 8px}.gg-b p:last-child{margin:0}.gg-b b{color:var(--bd2)}'+
+'.gg-ex{display:flex;align-items:center;gap:10px;border:2px solid var(--bd);border-radius:14px;padding:10px 12px;margin-top:10px;cursor:pointer;background:var(--bg)}.gg-ex b{font-size:20px}.gg-ex small{color:var(--mut);display:block}'+
+'.gg-why{margin-top:10px;font-weight:700;font-size:16px;line-height:1.5;color:var(--tx)}'+
+'.gg-word{text-align:center;font-size:40px;font-weight:900;margin:22px 0 4px;animation:ggp .25s}.gg-tr{text-align:center;color:var(--mut);margin-bottom:22px}@keyframes ggp{from{transform:scale(.6);opacity:0}}'+
+'.gg-bins{display:grid;gap:10px}.gg-bin{font:inherit;font-size:19px;font-weight:900;padding:16px;border-radius:16px;border:2px solid var(--bd);border-bottom-width:5px;background:var(--bg);color:var(--tx);cursor:pointer}'+
+'.gg-bin:active{transform:translateY(3px);border-bottom-width:2px}.gg-combo{text-align:center;font-weight:900;color:#ff9600;min-height:24px}'+
+'.gg-card{display:flex;align-items:center;gap:12px;border:2px solid var(--bd);border-bottom-width:5px;border-radius:20px;padding:14px;margin:6px 0 4px;cursor:pointer;background:linear-gradient(135deg,#1cb0f6,#7b5cff);color:#fff;text-align:left}'+
+'.gg-card .ic{font-size:38px}.gg-card small{display:block;font-weight:900;opacity:.85;letter-spacing:.06em;font-size:11px}.gg-card b{display:block;font-size:19px}.gg-card span{font-size:13px;opacity:.9}.gg-card .go{margin-left:auto;background:#fff;color:#1899d6;font-weight:900;border-radius:12px;padding:8px 10px;font-size:13px;flex:none}'+
+'.gg-card.done{background:var(--gl);color:var(--tx)}.gg-card.done .go{color:var(--gd)}.gg-sec{font-size:11px;font-weight:900;letter-spacing:.08em;color:var(--mut);margin:18px 0 6px;text-align:center}';
+document.head.appendChild(css);
 
-var HK={
-"would like: muloyim «xohlayman»":["🎩 I'D LIKE …","Would like = muloyim xohlayman. I'd like a coffee. Would you like some tea? Hamma shaxsga bir xil, -s yo'q."],
-"there was / there were":["⏪ THERE WAS · THERE WERE","Bitta narsa — there was, ko'p — there were. Savol: Was there …? Inkor: wasn't / weren't."],
-"and / but / so / because":["🔗 AND · BUT · SO · BECAUSE","and — va, but — lekin, so — shuning uchun (natija), because — chunki (sabab)."],
-"may / might: ehtimol va ruxsat":["🤔 MAY · MIGHT","Balki! It might rain. Ruxsat: May I come in? Fe'l o'zgarmaydi, to yo'q."],
-"Present Perfect Continuous: have been + -ing":["⏳ HAVE BEEN WORKING","Davom etayotgan ish: I have been working since morning. for — qancha, since — qachondan."],
-"Question tags: isn't it? don't you?":["🏷️ …, ISN'T IT?","Darak gap ➜ inkor tag, inkor gap ➜ oddiy tag. You are tired, aren't you? He isn't here, is he?"],
-"a / an / the":["🍎 an · 🚗 a · ☀️ the","AN — unli TOVUSH oldidan (an apple, an egg). A — undosh oldidan (a car). THE — 👆 ko'rsatkich barmoq: aniq narsa."],
-"Ko'plik (plural)":["🐱 ➜ 🐱🐱🐱","Ko'p bo'lsa +s: cat ➜ cats. s, sh, ch, x bilan tugasa +es: bus ➜ buses. Sirli: man ➜ men, child ➜ children."],
-"I, you, he, she, it, we, they":["👦 he · 👧 she · 🐶 it · 👥 we","Faqat 7 ta so'z! I=men, you=sen/siz, he=u (o'g'il), she=u (qiz), it=u (narsa/hayvon), we=biz, they=ular."],
-"To be: am / is / are":["🙋 I AM · 👦 he IS · 👥 we ARE","AM — faqat I bilan. IS — bitta kishi/narsa. ARE — ko'p yoki you. «I AM, HE IS, WE ARE» — 3 marta qo'shiq qilib ayting!"],
-"Present Simple (har kuni)":["☀️ 🪥 🚌 har kuni","Har kuni takrorlanadigan ish. He/she/it bo'lsa fe'lga +s: He works. Soat kabi — har kuni, har kuni!"],
-"have / has":["🎒 I HAVE · 👧 she HAS","I/you/we/they ➜ HAVE. He/she/it ➜ HAS. «U» (he/she/it) — HAS!"],
-"there is / there are":["🪑 There IS · 🪑🪑 There ARE","Bitta narsa — there IS. Ko'p narsa — there ARE. Xonaga kirib «Mana!» deganingiz kabi."],
-"Inkor: don't / doesn't":["🚫 I DON'T · 🚫 he DOESN'T","DON'T — I/you/we/they bilan. DOESN'T — he/she/it bilan. DOESN'T dan keyin fe'lga -s QO'SHILMAYDI: He doesn't work."],
-"Savol: do / does + Wh-":["❓ DO you…? DOES he…?","Savolda DO/DOES gapning BOSHIGA chiqadi. Savol so'zlari: What, Where, When, Why, Who, How — 5W+H!"],
-"can / can't":["💪 I CAN · 🚫 I CAN'T","CAN + fe'l (to yo'q, -s yo'q): I can swim. Superman: «I CAN fly!» 🦸"],
-"Past Simple: was / were":["⏪ I WAS · they WERE","I/he/she/it ➜ WAS. You/we/they ➜ WERE. «Kecha» bo'lsa: is/are ➜ was/were."],
-"Past Simple: fe'l + -ed":["⏪ work ➜ work-ED","O'tgan zamon belgisi — oxirida -ed. «Kecha ishladim» = I worked. ED = ertalabki «o'tib ketdi» 🚪"],
-"Irregular fe'llar (o'tgan zamon)":["🔀 go ➜ went · see ➜ saw","Bu fe'llar -ed olmaydi, shakli o'zgaradi. Har kuni 3 tasini yodlang: go–went, see–saw, eat–ate."],
-"Future: will / going to":["🔮 WILL · 🎯 GOING TO","WILL — hozir qaror yoki bashorat. GOING TO — oldindan reja. Birinchisi «bo'ladi», ikkinchisi «mo'ljal olganman»."],
-"Prepositions: in / on / at":["📦 IN · 🪑 ON · 📍 AT","IN — ichida (qutida). ON — ustida (stol ustida). AT — aniq nuqtada (bekatda, soat 5 da)."],
-"my / your / his / her":["👋 my · your · his · her","my=mening, your=sening, his=uning (o'g'il), her=uning (qiz), our=bizning, their=ularning. Ot oldidan turadi: my book."],
-"Comparative: katta-roq":["📏 tall ➜ taller","Qisqa so'z +er (tall ➜ taller). Uzun so'z oldiga MORE (more beautiful). Keyin THAN: taller than me."],
-"Present Continuous: hozir":["▶️ am/is/are + -ING","Aynan hozir bo'layotgan ish: I am reading. Kamera yoqilgan ▶️ — hozir sodir bo'lmoqda!"],
-"this / that / these / those":["👉 THIS · 👆 THAT","THIS/THESE — yonimda. THAT/THOSE — uzoqda. THIS ichida «is» bor: shu yerda."],
-"Egalik: Ali's book":["👦📘 Ali'S book","Egalik: ot + 's. Ali's book = Ali ning kitobi. Ko'plikda: parents' house."],
-"Buyruq: Open! / Don't! / Let's":["📢 Open! · 🚫 Don't! · 🤝 Let's","Buyruq — faqat fe'l: Open! Sit! Inkor — Don't + fe'l. Taklif — Let's + fe'l (keling…)."],
-"like + -ing, want + to":["❤️ like swimming · 🎯 want TO swim","LIKE + -ing (yoqtiraman). WANT + TO + fe'l (xohlayman). Ikki do'st: like—ing, want—to."],
-"Past Simple: did / didn't":["⏪ DID you…? · I DIDN'T","Savol va inkorda DID bor, fe'l esa ASL holida: Did you go? I didn't go. (went ✗)"],
-"Present Perfect: have / has + V3":["🧳 HAVE/HAS + V3","«Hayotimda…» yoki natija hozir muhim: I have visited Paris. Aniq vaqt aytilmaydi!"],
-"ever, never, just, already, yet":["🌍 ever · never · just · already · yet","Ever — qachondir (savolda). Never — hech qachon. Just — hozirgina. Already — allaqachon. Yet — hali (inkor/savolda)."],
-"Present Perfect yoki Past Simple?":["⏰ yesterday ➜ Past · ever ➜ Perfect","Aniq vaqt bor (yesterday, in 2020) — Past Simple. Vaqt yo'q yoki ever/never — Present Perfect."],
-"for va since":["⏳ FOR 2 years · 📅 SINCE 2020","FOR + davomiylik (3 hours). SINCE + boshlanish nuqtasi (Monday, 2020)."],
-"Superlative: eng katta":["🏆 THE biggest","Eng…: THE + qisqa so'z+est (the tallest) yoki THE MOST + uzun so'z. Kubok 🏆 olish uchun «the» kerak!"],
-"as ... as, too, enough":["⚖️ AS tall AS · 🔥 TOO hot","AS…AS = teng. TOO = ortiqcha (yomon): too hot = ichib bo'lmaydi. ENOUGH = yetarli."],
-"some / any, much / many":["➕ SOME · ❓ ANY","SOME — darak gapda. ANY — savol va inkorda. MANY — sanaladigan (apples), MUCH — sanalmaydigan (water)."],
-"must / have to / should":["🔴 MUST · 🟡 HAVE TO · 🟢 SHOULD","Svetofor! MUST = shart. HAVE TO = majburiyat. SHOULD = maslahat."],
-"used to: oldin shunday edi":["📼 USED TO","Oldin shunday edi, endi yo'q: I used to smoke. Eski kassetani eslang 📼"],
-"Past Continuous: was / were + -ing":["⏪▶️ WAS/WERE + -ing","O'tgan paytda jarayon: I was sleeping when you called. Uzun jarayon + qisqa voqea."],
-"First conditional: If ... will":["☔ If it rains, I WILL stay","Real shart: If + hozirgi zamon, will + fe'l. If dan keyin WILL qo'yilmaydi!"],
-"Second conditional: If I were ...":["💭 If I WERE rich…","Xayol: If + o'tgan, would + fe'l. Hamma shaxsga WERE: If I were you…"],
-"me, him, us va mine, yours":["👉 me · him · us / mine · yours","Me/him/us — fe'ldan keyin. Mine/yours — «meniki, seniki» (ot kerak emas)."],
-"Iltimos va taklif: Could, Would, Let's":["🙏 COULD you…? · WOULD you…?","Iltimosda Could/Would — Can dan muloyimroq. Could you help me? Taklif: Let's go!"],
-"-ing yoki to + fe'l":["🔀 enjoy -ING · decide TO","Enjoy, finish, stop + -ing. Want, decide, hope + to. Ro'yxatni kartochka qilib yodlang."],
-"who / which / that / where":["🧲 who · which · where","Who — odam, which — narsa, where — joy, that — ikkalasi. Bular gapni «yopishtiruvchi» so'zlar 🧲"],
-"always, usually ... va -ly ravishlar":["📊 always 100% … never 0%","Chastota: always, usually, often, sometimes, never. Fe'ldan OLDIN, am/is/are dan KEYIN: He always works. He is always late."],
-"Passive: is made, was built":["🏗️ is MADE · was BUILT","Kim qildi emas, NIMA bo'ldi muhim: The house was built. Formula: be + V3."],
-"Reported speech: said / asked":["💬 He SAID he WAS…","Boshqaning gapini aytib berish: zamon bir qadam ortga: «I am» ➜ he said he was."],
-"Phrasal verbs: fe'l + kichik so'z":["🧩 give UP · look FOR","Fe'l + kichik so'z = yangi ma'no: give up (taslim bo'lmoq), look for (qidirmoq). Jumboqdek yig'ing 🧩"],
-"wish va Third conditional":["🌠 I WISH… · If I HAD known…","Wish + o'tgan = hozirgi orzu. If + had V3, would have V3 = o'tmishdagi afsus."]
-};
-
-
-var G2=null,E=function(s){return esc(s)};
-function emo(h){var m=h.match(/^(\p{Extended_Pictographic}️?(?:‍\p{Extended_Pictographic}️?)*)/u);return m?m[1]:"📘"}
-function nohd(h){return h.replace(/^\p{Extended_Pictographic}️?(?:‍\p{Extended_Pictographic}️?)*\s*/u,"")}
-function bf(x){return E(x).replace(/\*\*(.+?)\*\*/g,"<mark>$1</mark>")}
-function clean(s){return s.replace(/[🔵🔴🟡]/g,"").trim()}
-function top(p){return '<div class="top"><button class="x" onclick="home()" aria-label="Yopish">✕</button><div class="pg"><i style="width:'+Math.round(p*100)+'%"></i></div></div>'}
-function pairsOf(t){var a=[],seen={};
-  t.s.forEach(function(s){s.e.forEach(function(e){var f=clean(e[0]);if(f&&e[1]&&!seen[f]){seen[f]=1;a.push([f,e[1]])}})});
-  t.q.forEach(function(q){if(q[0]==="build"&&q[2]&&q[1]&&!seen[q[2]]){seen[q[2]]=1;a.push([q[2],q[1]])}});
-  return a}
-function mcs(t){return t.q.filter(function(q){return q[0]==="mc"&&q[1].indexOf("___")>=0})}
-function plan(t){var g=[],pr=pairsOf(t),m=mcs(t);
-  if(pr.length>=3)g.push("match");
-  if(pr.length>=3)g.push("memory");
-  if(m.length>=3)g.push("pick");
-  if(m.length>=4)g.push("speed");
-  return g}
-var NM={match:"Juftlikni top",memory:"Xotira kartalari",pick:"Qaysi gap to'g'ri?",speed:"Tezkor raund"};
-
-/* ---- qoida ekranlari ---- */
-function rule(){var t=GR.t,si=GR.si||0,sd=t.s[si],last=si>=t.s.length-1,n=t.s.length+1;
-  GR.rv={};
-  $("#app").innerHTML=top((si+1)/(n+1))+'<div class="bd"><small style="color:var(--b);font-weight:900">'+E(t.lv)+' · '+E(t.t)+' · '+(si+1)+'/'+t.s.length+'</small>'+
-   '<div class="g2h" key="'+si+'">'+emo(sd.h)+'</div><h2 class="g2t">'+bf(nohd(sd.h))+'</h2>'+
-   sd.p.map(function(p,k){return '<div class="g2c" style="animation-delay:'+(k*.12)+'s">'+bf(p)+'</div>'}).join("")+
-   (sd.e.length?'<div class="note" style="margin-top:14px">👇 Bosib tarjimani ko\'ring, 🔊 bilan eshiting</div>'+sd.e.map(function(e,k){var f=clean(e[0]);
-     return '<div class="g2x" id="gx'+k+'" onclick="g2rv('+k+')"><div class="f"><span>'+E(f)+'</span><button class="spk" onclick="event.stopPropagation();sayT(this.dataset.t)" data-t="'+E(f)+'" aria-label="Eshitish">🔊</button></div><div class="u" id="gu'+k+'">👆 tarjimasi</div></div>'}).join(""):"")+
-   '</div><div class="ft"><button class="btn" onclick="g2go()">'+(last?"Tushunarli ➜":"Davom ➜")+'</button></div>';
-  window.g2rvE=sd.e}
-window.g2rv=function(k){var e=window.g2rvE[k],b=$("#gx"+k);if(!e||!b)return;b.classList.add("on");$("#gu"+k).textContent="🇺🇿 "+e[1];hap(true);snd(600,.08)};
-window.g2go=function(){var t=GR.t;
-  if(GR.st==="rule"){if((GR.si||0)<t.s.length-1){GR.si=(GR.si||0)+1;return rule()}GR.st="hook";return hook()}
-  if(GR.st==="hook"){GR.st="g2";G2={g:plan(t),k:0,pts:0,max:0};return nextGame()}
-  if(GR.st==="g2"){G2.k++;return nextGame()}
-  };
-function hook(){var t=GR.t,h=HK[t.t]||["📘","Qoidani 3 marta ovoz chiqarib ayting."];
-  $("#app").innerHTML=top(.85)+'<div class="bd"><small style="color:var(--b);font-weight:900">'+E(t.lv)+' · '+E(t.t)+'</small><div style="height:12px"></div>'+
-   '<div class="g2hook"><div class="k">🧠 ESDA QOLADI</div><div class="p">'+E(h[0])+'</div><div class="tx">'+E(h[1])+'</div></div>'+
-   '<div class="note" style="text-align:center;margin-top:16px">'+(G2plan(t))+'</div></div><div class="ft"><button class="btn" onclick="g2go()">🎮 O\'yinlarga!</button></div>';snd(660,.15)}
-function G2plan(t){var g=plan(t);return g.length?"Oldinda: "+g.map(function(x){return "🎮 "+NM[x]}).join(" · ")+" · 🏁 Yakuniy test":"Oldinda: 🏁 Yakuniy test"}
-
-/* ---- o'yinlar ---- */
-function banner(name,extra){return '<div class="g2bn"><span>🎮 O\'YIN '+(G2.k+1)+'/'+G2.g.length+' · <b>'+E(name)+'</b></span><span>'+(extra||"")+'</span></div>'}
-function nextGame(){
-  if(G2.k>=G2.g.length)return endGames();
-  var g=G2.g[G2.k];({match:gMatch,memory:gMemory,pick:gPick2,speed:gSpeed})[g]()}
-function shell(inner,p){$("#app").innerHTML=top(p)+'<div class="bd">'+inner+'</div>'}
-function done(label,pts,max){G2.pts+=pts;G2.max+=max;hap(true);snd(784,.25);
-  var f=document.createElement("div");f.className="ft ok";f.innerHTML='<div class="fm">'+label+' · ⭐ +'+pts+'</div><button class="btn" onclick="g2go()">Davom</button>';$("#app").appendChild(f)}
-
-/* 1. match */
-function gMatch(){var P=sh(pairsOf(GR.t)).slice(0,4),L=sh(P.map(function(p,i){return [p[0],i]})),R=sh(P.map(function(p,i){return [p[1],i]}));
-  var S={l:null,r:null,ok:0,err:0};window.g2m=S;
-  shell(banner("Juftlikni top","❤️ juft: "+P.length)+'<div class="note" style="margin-top:0">Chapdagini o\'ngdagi tarjimasi bilan bog\'lang</div><div class="g2grid"><div id="ml">'+L.map(function(x,k){return '<button class="g2b" style="width:100%;margin-bottom:10px" id="l'+k+'" onclick="g2mp(0,'+k+')">'+E(x[0])+'</button>'}).join("")+'</div><div id="mr">'+R.map(function(x,k){return '<button class="g2b" style="width:100%;margin-bottom:10px" id="r'+k+'" onclick="g2mp(1,'+k+')">'+E(x[0])+'</button>'}).join("")+'</div></div>',.9);
-  S.L=L;S.R=R;S.n=P.length}
-window.g2mp=function(side,k){var S=window.g2m,id=(side?"r":"l")+k,b=$("#"+id);if(!b||b.classList.contains("ok"))return;
-  if(!side)try{sayT(S.L[k][0])}catch(e){}
-  if(side){if(S.r!==null)$("#r"+S.r).classList.remove("sel");S.r=k}else{if(S.l!==null)$("#l"+S.l).classList.remove("sel");S.l=k}
-  b.classList.add("sel");
-  if(S.l===null||S.r===null)return;
-  var a=$("#l"+S.l),c=$("#r"+S.r);
-  if(S.L[S.l][1]===S.R[S.r][1]){a.className="g2b ok";c.className="g2b ok";snd(660,.12);hap(true);S.ok++;S.l=S.r=null;
-    if(S.ok>=S.n)done("🎉 Hammasi to'g'ri!",Math.max(10,40-S.err*8),40)}
-  else{a.className="g2b no";c.className="g2b no";S.err++;hap(false);snd(200,.15);
-    var l=S.l,r=S.r;S.l=S.r=null;setTimeout(function(){a.className="g2b";c.className="g2b"},450)}};
-
-/* 2. memory */
-function gMemory(){var P=sh(pairsOf(GR.t)).slice(0,3),C=[];P.forEach(function(p,i){C.push([p[0],i,1]);C.push([p[1],i,0])});C=sh(C);
-  var S={C:C,a:null,ok:0,mv:0,lock:false,n:P.length};window.g2mm=S;
-  shell(banner("Xotira kartalari","")+'<div class="note" style="margin-top:0">Kartalarni oching: so\'z va uning tarjimasi juft bo\'lsin. Harakatlar: <b id="mv">0</b></div><div class="g2grid3">'+C.map(function(c,k){return '<button class="g2fc" id="c'+k+'" onclick="g2mc('+k+')">❓</button>'}).join("")+'</div>',.9)}
-window.g2mc=function(k){var S=window.g2mm,b=$("#c"+k),c=S.C[k];if(S.lock||!b||b.classList.contains("up")||b.classList.contains("ok"))return;
-  b.classList.add("up");b.textContent=c[0];snd(500,.06);if(c[2])try{sayT(c[0])}catch(e){}
-  if(S.a===null){S.a=k;return}
-  S.mv++;$("#mv").textContent=S.mv;var o=S.a,oc=S.C[o];S.a=null;
-  if(oc[1]===c[1]&&o!==k){$("#c"+o).className="g2fc ok";b.className="g2fc ok";S.ok++;hap(true);snd(700,.12);if(S.ok>=S.n)done("🧠 Xotirangiz zo'r!",Math.max(10,40-(S.mv-S.n)*6),40)}
-  else{S.lock=true;hap(false);setTimeout(function(){$("#c"+o).className="g2fc";$("#c"+o).textContent="❓";b.className="g2fc";b.textContent="❓";S.lock=false},800)}};
-
-/* 3. pick the right sentence */
-function gPick2(){var Q=sh(mcs(GR.t)).slice(0,4).map(function(q){var w=[q[3],q[4]].filter(function(x){return x&&x!==q[2]});return {q:q,o:sh([q[2]].concat(w.slice(0,2)))}});
-  window.g2p={Q:Q,i:0,ok:0,lock:false};pickDraw()}
-function pickDraw(){var S=window.g2p;if(S.i>=S.Q.length)return done("🔍 Ko'zingiz o'tkir!",S.ok*10,S.Q.length*10);
-  var it=S.Q[S.i];S.lock=false;
-  shell(banner("Qaysi gap to'g'ri?","✅ "+S.ok)+'<div class="note" style="margin-top:0">Faqat bittasi to\'g\'ri. Toping!</div>'+it.o.map(function(o,k){return '<button class="g2b g2f" style="width:100%;text-align:left;margin-bottom:10px;padding:16px" id="p'+k+'" onclick="g2pk('+k+')">'+E(it.q[1].replace("___",o))+'</button>'}).join(""),.9)}
-window.g2pk=function(k){var S=window.g2p;if(S.lock)return;S.lock=true;var it=S.Q[S.i],right=it.q[2],ok=it.o[k]===right;
-  it.o.forEach(function(o,j){if(o===right)$("#p"+j).className="g2b g2f ok"});if(!ok)$("#p"+k).className="g2b g2f no";
-  ok?S.ok++:0;hap(ok);snd(ok?660:200,.15);setTimeout(function(){S.i++;pickDraw()},ok?650:1500)};
-
-/* 4. speed round */
-function gSpeed(){var Q=sh(mcs(GR.t)).slice(0,6);window.g2s={Q:Q,i:0,hp:3,combo:0,pts:0,t:null};speedDraw()}
-function speedDraw(){var S=window.g2s;clearTimeout(S.t);if(S.hp<=0||S.i>=S.Q.length)return done(S.hp<=0?"💔 Yurak tugadi":"⚡ Tezkor raund tugadi",S.pts,S.Q.length*10*3);
-  var q=S.Q[S.i],o=sh([q[2]].concat([q[3],q[4]].filter(function(x){return x&&x!==q[2]})));S.o=o;S.lock=false;
-  shell(banner("Tezkor raund","")+'<div class="g2sb"><span>'+"❤️".repeat(S.hp)+'</span><span class="g2cb">'+(S.combo>1?"🔥 x"+S.combo:"")+'</span><span>⭐ '+S.pts+'</span></div><div class="g2tm"><i id="tm" style="transition:width 8s linear"></i></div>'+
-   '<div class="q" style="font-size:22px">'+E(q[1])+'</div>'+o.map(function(x,k){return '<button class="g2b" style="width:100%;text-align:left;margin-bottom:10px;padding:15px" id="s'+k+'" onclick="g2sp('+k+')">'+E(x)+'</button>'}).join(""),.9);
-  setTimeout(function(){var t=$("#tm");if(t)t.style.width="0"},30);S.t=setTimeout(function(){g2sp(-1)},8100)}
-window.g2sp=function(k){var S=window.g2s;if(S.lock)return;S.lock=true;clearTimeout(S.t);var q=S.Q[S.i],ok=k>=0&&S.o[k]===q[2];
-  S.o.forEach(function(x,j){if(x===q[2])$("#s"+j).className="g2b ok"});if(!ok&&k>=0)$("#s"+k).className="g2b no";
-  if(ok){S.combo++;S.pts+=10*Math.min(S.combo,3)}else{S.combo=0;S.hp--}
-  hap(ok);snd(ok?700:200,.15);S.i++;setTimeout(speedDraw,ok?500:1100)};
-
-/* o'yinlar tugadi */
-function endGames(){var p=G2.pts,mx=Math.max(1,G2.max),r=p/mx,s=r>=.8?3:r>=.5?2:1;
-  GR.bonus=Math.min(20,Math.round(p/10));
-  $("#app").innerHTML=top(.95)+'<div class="bd"><div class="end" style="padding-top:20px"><div class="e">🎮</div><h1>O\'yinlar tugadi!</h1><div class="stars">'+"⭐".repeat(s)+'<span style="opacity:.25">'+"⭐".repeat(3-s)+'</span></div><div class="stat"><div style="color:#ce82ff">🎯 '+p+' ball</div><div style="color:var(--g)">🏅 +'+GR.bonus+' XP bonus</div></div><div class="note">Endi yakuniy test — o\'rgangan narsangizni mustahkamlang!</div></div></div><div class="ft"><button class="btn" onclick="GR.st=\'q\';GR.n=0;gDraw()">🏁 Yakuniy test</button></div>';
-  snd(523,.2);setTimeout(function(){snd(784,.3)},160)}
-
-/* ulash */
-var oDraw=window.gDraw,oFin=window.gFin;
-window.gDraw=function(){if(GR&&!GR.test&&GR.st==="rule")return rule();return oDraw()};
-window.gFin=function(){if(GR&&!GR.test&&GR.bonus&&!G.gr[GR.i]){G.xp+=GR.bonus}return oFin()};
+function gB(x){return esc(String(x)).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>")}
+function clean(t){return String(t).replace(/[🔵🔴🟡*]/g,"").trim()}
+/* mavzuning o'yin qadamlari */
+function steps(i,t){var g=window.GGAME&&GGAME[i];if(g)return g.map(function(s){return JSON.parse(JSON.stringify(s))});
+  var out=[],qs=t.q.slice(),per=Math.max(1,Math.ceil(qs.length/Math.max(1,t.s.length)));
+  t.s.forEach(function(sd){out.push({t:"say",h:sd.h,x:sd.p,ex:sd.e});
+    qs.splice(0,per).forEach(function(q){out.push(q[0]==="mc"?{t:"mc",q:q[1],o:[q[2],q[3],q[4]],w:t.tip}:{t:"build",q:q[1],a:q[2],x:q[3],w:t.tip})})});
+  qs.forEach(function(q){out.push(q[0]==="mc"?{t:"mc",q:q[1],o:[q[2],q[3],q[4]],w:t.tip}:{t:"build",q:q[1],a:q[2],x:q[3],w:t.tip})});
+  return out}
+var S=null;
+window.gStart=function(){var i=gramIdx(DAY),t=window.GRAM&&GRAM[i];if(!t)return;
+  var st=[];steps(i,t).forEach(function(s){if(s.t==="boss"){st.push({t:"say",e:"🏆",h:"Boss jangi!",x:["Hammasini o'rgandingiz. Endi tezkor sinov: har savolga **8 soniya**.","Xato qilsangiz ham qo'rqmang: to'g'ri javobni ko'rsataman."]});
+      sh(t.q).forEach(function(q){st.push(q[0]==="mc"?{t:"mc",q:q[1],o:[q[2],q[3],q[4]],w:t.tip,tm:8,boss:1}:{t:"build",q:q[1],a:q[2],x:q[3],w:t.tip,tm:14,boss:1})})}else st.push(s)});
+  S={i:i,t:t,st:st,k:0,ok:0,n:0,bok:0,bn:0,combo:0,re:{}};window.GR={i:i,t:t};draw()};
+function top(){var p=Math.round(S.k/S.st.length*100);
+  return '<div class="top"><button class="x" onclick="gQuit()" aria-label="Yopish">✕</button><div class="pg"><i style="width:'+p+'%"></i></div></div>'}
+window.gQuit=function(){S=null;if(window.GT)clearInterval(GT);home()};
+function nxt(){S.k++;draw()}
+window.gNext=nxt;
+function foot(h){return '<div class="ft" id="ft">'+h+'</div>'}
+function draw(){if(window.GT){clearInterval(GT);GT=null}try{scrollTo(0,0)}catch(e){}
+  if(S.k>=S.st.length)return fin();var s=S.st[S.k],T=S.t,head=top()+'<div class="bd"><small style="color:#1cb0f6;font-weight:900">'+T.lv+' · '+esc(T.t)+'</small>';
+  if(s.t==="say"){$("#app").innerHTML=head+'<div class="gg-say"><div class="gg-m">'+(s.e||"🦊")+'</div><div class="gg-b"><h2>'+gB(s.h)+'</h2>'+(s.x||[]).map(function(l){return '<p>'+gB(l)+'</p>'}).join("")+'</div></div>'+
+      (s.ex||[]).map(function(e){return '<div class="gg-ex" onclick="sayT(this.dataset.t)" data-t="'+esc(clean(e[0]))+'"><span style="font-size:22px">🔊</span><div><b>'+gB(e[0])+'</b><small>'+esc(e[1])+'</small></div></div>'}).join("")+'</div>'+
+      foot('<button class="btn" onclick="gNext()">'+(S.st[S.k+1]&&S.st[S.k+1].t!=="say"?"🎮 Sinab ko'raman":"Tushunarli ➜")+'</button>');return}
+  if(s.t==="mc"){var ops=sh(s.o.filter(function(v,k,a){return v&&a.indexOf(v)===k}));S.ops=ops;S.done=0;
+    $("#app").innerHTML=head+(s.tm?'<div class="rb" style="height:12px;margin:10px 0"><i id="gtb" style="width:100%"></i></div>':'')+'<h3 style="margin:14px 0">'+(s.boss?"⚡ Tez javob bering":"🤔 Qaysi biri to'g'ri?")+'</h3><div class="q" style="font-size:22px;margin-bottom:16px">'+gB(s.q)+'</div>'+
+      ops.map(function(o,k){return '<button class="op" id="o'+k+'" onclick="gAns('+k+')">'+gB(o)+'</button>'}).join("")+'</div>'+foot('<button class="op" onclick="gAns(-1)">🤷 Bilmayman</button>');timer(s);return}
+  if(s.t==="build"){S.bank=sh(s.a.split(" ").concat((s.x||"").split(" ").filter(Boolean)));S.ans=[];S.done=0;
+    $("#app").innerHTML=head+(s.tm?'<div class="rb" style="height:12px;margin:10px 0"><i id="gtb" style="width:100%"></i></div>':'')+'<h3 style="margin:14px 0">🧩 '+TL+' tilida tuzing</h3><div class="q" style="font-size:22px">'+gB(s.q)+'</div><div class="ans" id="ga"></div><div class="bank" id="gk"></div></div>'+foot('<button class="op" onclick="gAns(-1)">🤷 Bilmayman</button>');tiles();timer(s);return}
+  if(s.t==="sort"||s.t==="flash"){if(!s.q){s.q=sh(s.items.map(function(x,k){return k}));s.c=0}
+    if(!s.q.length){return nxt()}var it=s.items[s.q[0]],bins=s.t==="sort"?s.bins.map(function(b,k){return [b[0]+(b[1]?" "+b[1]:""),k]}):sh(it.slice(1,4).map(function(o,k){return [o,k]}));S.bins=bins;S.done=0;
+    $("#app").innerHTML=head+'<h3 style="margin:14px 0 0">🎯 '+gB(s.h)+'</h3><div class="gg-combo" id="gc">'+(S.combo>1?"🔥 x"+S.combo:"")+'</div><div class="gg-word" '+(s.t==="sort"?'onclick="sayT(this.dataset.t)" data-t="'+esc(clean(it[0]))+'" style="cursor:pointer"':'')+'>'+gB(it[0])+(s.t==="sort"?' <span style="font-size:22px">🔊</span>':'')+'</div><div class="gg-tr">'+esc(s.t==="sort"?(it[2]||""):"")+' · '+(s.items.length-s.q.length+1)+'/'+s.items.length+'</div>'+
+      '<div class="gg-bins">'+bins.map(function(b,k){return '<button class="gg-bin" id="o'+k+'" onclick="gAns('+k+')">'+gB(b[0])+'</button>'}).join("")+'</div></div>'+foot('');return}}
+function tiles(){var a=$("#ga"),k=$("#gk");if(!a)return;
+  a.innerHTML=S.ans.map(function(i){return '<button class="tl" onclick="gTile('+i+')">'+esc(S.bank[i])+'</button>'}).join("");
+  k.innerHTML=S.bank.map(function(w,i){return S.ans.indexOf(i)<0?'<button class="tl" onclick="gTile('+i+')">'+esc(w)+'</button>':'<button class="tl" disabled style="opacity:.25">'+esc(w)+'</button>'}).join("")}
+window.gTile=function(i){if(S.done)return;var k=S.ans.indexOf(i);if(k<0)S.ans.push(i);else S.ans.splice(k,1);tiles();if(S.ans.length===S.st[S.k].a.split(" ").length)gAns(0)};
+var GT=null;
+function timer(s){if(!s.tm)return;var t0=Date.now(),k=S.k;GT=setInterval(function(){var b=document.getElementById("gtb");if(!S||S.k!==k||S.done||!b){clearInterval(GT);GT=null;return}
+  var l=s.tm-(Date.now()-t0)/1000;b.style.width=Math.max(0,l)/s.tm*100+"%";b.style.background=l<3?"var(--r)":"";if(l<=0){clearInterval(GT);GT=null;gAns(-1)}},120)}
+function mark(k,right,sel){[].forEach.call(document.querySelectorAll("#app .op,#app .gg-bin"),function(b){b.disabled=true});
+  var r=document.getElementById("o"+right);if(r){r.style.borderColor="#58cc02";r.style.background="var(--gl)"}
+  if(sel>=0&&sel!==right){var w=document.getElementById("o"+sel);if(w){w.style.borderColor="#ff4b4b";w.style.background="var(--rl)"}}}
+window.gAns=function(k){if(!S||S.done)return;S.done=1;if(GT){clearInterval(GT);GT=null}var s=S.st[S.k],ok,right="",why=s.w||"";
+  if(s.t==="mc"){right=s.o[0];var ri=S.ops.indexOf(right);ok=k>=0&&S.ops[k]===right;mark(k,ri,k)}
+  else if(s.t==="build"){right=s.a;ok=k>=0&&S.ans.map(function(i){return S.bank[i]}).join(" ")===s.a}
+  else{var it=s.items[s.q[0]],rk;if(s.t==="sort"){rk=it[1];why=it[3]||(s.why&&s.why[rk])||"";right=s.bins[rk][0]+" "+(s.bins[rk][1]||"")}else{rk=0;right=it[1];why=it[4]||""}
+    ok=k>=0&&S.bins[k][1]===rk;mark(k,S.bins.map(function(b){return b[1]}).indexOf(rk),k)}
+  var first=!S.re[S.k+"|"+(s.q?s.q[0]:"")];if(first){S.n++;if(ok)S.ok++;if(s.boss){S.bn++;if(ok)S.bok++}}
+  S.combo=ok?S.combo+1:0;hap(ok);snd(ok?(560+Math.min(S.combo,6)*60):200,.18);
+  var f=document.getElementById("ft"),praise=["✅ To'g'ri!","🎉 Barakalla!","👏 Zo'r!","🔥 Ajoyib!","💪 Qoyil!"][S.n%5];
+  f.className="ft"+(ok?"":" no");
+  f.innerHTML='<div style="font-weight:900;font-size:19px;color:'+(ok?"var(--g)":"var(--r)")+'">'+(ok?praise+(S.combo>2?" 🔥x"+S.combo:""):"❌ To'g'risi: "+gB(right))+'</div>'+(why?'<div class="gg-why">💡 '+gB(why)+'</div>':'')+
+    '<button class="btn" style="margin-top:12px" onclick="gGo('+(ok?1:0)+')">Davom ➜</button>';
+  var c=document.getElementById("gc");if(c)c.textContent=S.combo>1?"🔥 x"+S.combo:"";
+  if(ok&&(s.t==="sort"||s.t==="flash")&&!why){setTimeout(function(){if(S&&S.done&&S.st[S.k]===s)gGo(1)},650)}};
+window.gGo=function(ok){var s=S.st[S.k];
+  if(s.t==="sort"||s.t==="flash"){var x=s.q.shift();if(!ok){s.q.push(x);S.re[S.k+"|"+x]=1}return draw()}
+  if(!ok&&!s.boss&&!s.rep){var c=JSON.parse(JSON.stringify(s));c.rep=1;S.st.splice(Math.min(S.st.length,S.k+3),0,c)}   /* xato savol 2 qadamdan keyin yana chiqadi */
+  nxt()};
+function fin(){var i=S.i,sc=S.n?S.ok/S.n:1,bs=S.bn?S.bok/S.bn:sc,pass=bs>=.7,xp=0,stars=sc>=.9?3:sc>=.7?2:1;
+  if(!G.gr[i]){G.gr[i]=1;xp+=20}if(pass&&!G.gt[i]){G.gt[i]=1;xp+=20}G.xp+=xp;try{bumpStreak()}catch(e){}saveG();snd(523);setTimeout(function(){snd(784,.3)},160);
+  var T=S.t;S=null;
+  $("#app").innerHTML=confetti()+'<div class="end"><div class="e">'+["","⭐","⭐⭐","⭐⭐⭐"][stars]+'</div><h1>Grammatika o\'zlashtirildi!</h1><div class="stat"><div style="color:#ce82ff">⭐ +'+xp+' XP</div><div style="color:var(--g)">🎯 '+Math.round(sc*100)+'%</div></div>'+
+    '<div class="note">'+esc(T.t)+': '+esc(T.tip||"")+'</div><div class="bd"><button class="btn" onclick="home()">'+(window.EMB0?"Endi darsga ➜":"Davom etish ➜")+'</button><br><br><button class="op" style="text-align:center" onclick="gStart()">🔁 Yana bir marta o\'ynash</button></div></div>'}
+/* grammatika kuni: dars yo'lining boshida alohida «1-qism» bo'lib turadi, tugamaguncha gaplar qulf */
+var oH=window.home;window.home=function(){oH.apply(this,arguments);try{
+  var i=gramIdx(DAY),t=gramFor(DAY),pt=document.querySelector("#app .path");if(!t||!pt||document.querySelector("#app .gg-card"))return;
+  [].forEach.call(pt.querySelectorAll("button.nd"),function(b){var oc=b.getAttribute("onclick")||"";if(/gStart|gtRum/.test(oc)&&b.parentNode)b.parentNode.remove()});
+  [].forEach.call(document.querySelectorAll("#app .note"),function(n){if(/grammatika/i.test(n.textContent))n.remove()});
+  var dn=!!G.gr[i];
+  if(!dn)[].forEach.call(pt.querySelectorAll("button.nd"),function(b){b.classList.remove("cur","done");b.classList.add("lock");b.removeAttribute("onclick");var s=b.querySelector(".s");if(s)s.remove()});
+  pt.insertAdjacentHTML("afterbegin",'<div class="gg-sec">1-QISM</div><div class="gg-card'+(dn?" done":"")+'" onclick="gStart()"><div class="ic">'+(dn?"✅":"🎮")+'</div><div><small>GRAMMATIKA O\'YINI</small><b>'+esc(t.t)+'</b><span>'+(dn?"O'tildi · yana o'ynash mumkin":"5 daqiqa · har qadamda savol")+'</span></div><div class="go">'+(dn?"🔁":"BOSHLASH")+'</div></div><div class="gg-sec" style="margin-bottom:30px">2-QISM · GAPLAR'+(dn?"":" (grammatikadan keyin ochiladi)")+'</div>');
+}catch(e){}};
+try{window.EMB0=new URLSearchParams(location.search).get("emb")==="1"}catch(e){}
+try{if(document.querySelector("#app .path"))home()}catch(e){}
 })();

@@ -158,8 +158,7 @@ if(RET){
       [].forEach.call(document.querySelectorAll("#app .note"),function(x){if(/botga qaytib/i.test(x.textContent))nt=x});   /* «🔁 eski gaplar» xulosasi o'chib ketmasin */
       try{autoRes()}catch(e){}   /* dars tugadi: natija darrov yuboriladi (odam ilovani shu yerda yopsa ham bot darsni tugatadi) */
       if(bt){if(!nt){nt=document.createElement("div");nt.className="note";bt.parentNode.insertBefore(nt,bt)}
-        if(EMB&&gramPend()){home();try{scrollTo(0,document.body.scrollHeight)}catch(e){}}   /* grammatika kuni: Rumiyoga qochmaydi, grammatika ko'rsatiladi */
-        else if(EMB){nt.textContent="🎉 Dars tugadi!";bt.textContent="▶️ Davom etish";bt.onclick=function(){goRumiyo()};setTimeout(function(){try{goRumiyo()}catch(e){}},1500);}   /* sayt ichida: o'zi Rumiyoga qaytadi, tugma kerak emas */
+        if(EMB){nt.textContent="🎉 Dars tugadi!";bt.textContent="▶️ Davom etish";bt.onclick=function(){goRumiyo()};setTimeout(function(){try{goRumiyo()}catch(e){}},1500);}   /* sayt ichida: o'zi Rumiyoga qaytadi, tugma kerak emas */
         else{nt.textContent="🎉 Dars tugadi! Endi Rumiyo bilan shu gaplarni ayting: u talaffuzingizni tuzatadi va darsni baholaydi.";
         bt.textContent="🗣 Rumiyo bilan gaplashish";bt.onclick=function(){goGo(bt,goRumiyo)}}}}}catch(e){}};
   /* Rumiyo sayti uyqudan uyg'onguncha 10-40 soniya ketishi mumkin: oldindan uyg'otamiz va bosilganda holatni ko'rsatamiz (ilgari odam 5 marta bosardi) */
@@ -181,9 +180,6 @@ if(RET){
     try{if(EMB){var dn=dayRec.p>=UN.length;[].forEach.call(document.querySelectorAll("#app .note"),function(x){if(/botga qaytib/i.test(x.textContent))x.textContent=""});
       if(dn){autoRes();var pt=document.querySelector("#app .path"),wb=document.createElement("div");wb.className="bd";wb.style.textAlign="center";
         var bb=document.createElement("button");bb.className="btn";bb.style.marginTop="14px";bb.textContent="▶️ Davom etish";bb.onclick=function(){goRumiyo()};wb.appendChild(bb);
-        if(gramPend()&&pt){var gt0=gramFor(DAY),k=UN.length+1;   /* grammatika kuni: darsdan keyin shu yerning o'zida grammatika */
-          pt.insertAdjacentHTML("beforeend",'<div class="note" style="text-align:center;margin:18px 16px 0">📘 Bugun grammatika kuni! Avval qoidani o\'qing, keyin Rumiyo og\'zaki test oladi.</div>'+gNode(k,gt0)+gTest(k+1,gt0));
-          bb.textContent="Keyinroq: Rumiyoga o'tish";bb.className="op";bb.style.textAlign="center"}
         if(pt)pt.insertAdjacentElement("afterend",wb);else document.getElementById("app").appendChild(wb)}
       return}}catch(e){}       /* sayt ichida: «Rumiyo bilan gaplashish» tugmasi kerak emas (Rumiyo shu saytning o'zida) */
     try{if(!GDAY){var done=dayRec.p>=UN.length,pth=document.querySelector("#app .path");
