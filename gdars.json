@@ -5628,6 +5628,534 @@
 "= it → is"
 ]
 ]
+},
+{
+"id": "en-a2-2",
+"lv": "A2",
+"o": 2,
+"t": "Grammatika: I work yoki I am working?",
+"s": "Ikki hozirgi zamon farqi: doim/odatda qiladigan ish va ayni damda bo'layotgan ish",
+"rule": [
+[
+"b",
+"doim, odatda, har kuni",
+"I work · she works",
+"I work every day."
+],
+[
+"r",
+"hozir, ayni damda",
+"I am working",
+"I'm working now."
+],
+[
+"g",
+"signal: every day, usually, often, always",
+"Present Simple",
+"He usually drives."
+],
+[
+"y",
+"signal: now, at the moment, today, Look!",
+"Present Continuous",
+"Look! It's snowing."
+]
+],
+"rnote": "his-tuyg'u fe'llari (like, know, want, need) -ing olmaydi: I know (I'm knowing ✗)",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "⚖️",
+"t": "work / working"
+},
+"say": "Salom! Ali — shifokor. U har kuni kasalxonada ishlaydi. Lekin hozir, ayni damda, u ta'tilda — dengizda suzyapti! Bitta odam, ikkita zamon. Bugun qaysi birini qachon ishlatishni aniq ajratamiz."
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"Ali [works] in a hospital.",
+"doim — kasbi",
+"b"
+],
+"b": [
+"Now he [is swimming].",
+"hozir — ayni damda",
+"r"
+]
+},
+"say": "O'zbekchada ham farq bor: «ishlaydi» va «ishlayapti». **Ali works in a hospital** — Ali kasalxonada ishlaydi (doim, kasbi). **Now he is swimming** — hozir u suzyapti. «-adi» — Present Simple, «-yapti» — Present Continuous.",
+"ask": {
+"q": "«Men odatda choy ichaman»?",
+"o": [
+"I usually drink tea.",
+"I am usually drinking tea.",
+"I usually drinking tea."
+],
+"ok": "Barakalla! Odat — Present Simple.",
+"no": "usually — odat: I usually drink tea."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"[every day] · [usually]",
+"har kuni · odatda",
+"b"
+],
+[
+"[often] · [always] · [never]",
+"tez-tez · doim · hech qachon",
+"b"
+],
+[
+"[now] · [at the moment]",
+"hozir · ayni damda",
+"r"
+],
+[
+"[Look!] · [Listen!]",
+"qara! · eshit!",
+"r"
+]
+]
+},
+"say": "Signal so'zlar yordam beradi: **every day, usually, often, always, never** — doimiy ish, **I work**. **now, at the moment, today, Look!, Listen!** — hozir, **I'm working**. **Listen! Someone is singing** — eshit! Kimdir qo'shiq aytyapti.",
+"ask": {
+"q": "Look! It ___.",
+"o": [
+"is snowing",
+"snows",
+"snow"
+],
+"ok": "Zo'r! Look! — hozir: is snowing.",
+"no": "Look! — ayni damda: It is snowing."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"I [know] him.",
+"know — -ing olmaydi",
+"g"
+],
+"b": [
+"I'm knowing ✗",
+"xato!",
+"r"
+]
+},
+"say": "Bitta muhim istisno: his-tuyg'u va fikr fe'llari hozir bo'lsa ham **-ing** olmaydi: **know** — bilmoq, **like** — yoqtirmoq, **want** — xohlamoq, **need** — kerak, **understand** — tushunmoq. **I understand you now** — hozir tushunyapman, lekin **understand** — oddiy shaklda!",
+"ask": {
+"q": "«Hozir menga suv kerak»?",
+"o": [
+"I need water now.",
+"I am needing water now.",
+"I needing water now."
+],
+"ok": "Ajoyib! need — -ing olmaydi.",
+"no": "need — his fe'li: I need water now."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"What [do] you do?",
+"kasbingiz nima?",
+"b"
+],
+[
+"What [are] you doing?",
+"hozir nima qilyapsiz?",
+"r"
+]
+]
+},
+"say": "Mashhur chalkashlik: **What do you do?** — kasbingiz nima? (doimiy). **What are you doing?** — hozir nima qilyapsiz? Birinchisiga javob: **I'm a teacher**. Ikkinchisiga: **I'm reading a book**.",
+"ask": {
+"q": "«Kasbingiz nima?»",
+"o": [
+"What do you do?",
+"What are you doing?",
+"What you do?"
+],
+"ok": "Qoyil! Doimiy — What do you do?",
+"no": "Kasb — doimiy: What do you do?"
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: doim, odat, kasb — **I work, she works**. Hozir, ayni damda — **I'm working**. Signal so'zlarga qarang. **know, like, want, need, understand** — -ing siz. Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+970201,
+"I usually drink tea.",
+"Odatda choy ichaman.",
+"🍵",
+"usually → Simple",
+[
+"I am usually drinking tea.",
+"I usually drinking tea."
+]
+],
+[
+970202,
+"Look! It is snowing.",
+"Qara! Qor yog'yapti.",
+"❄️",
+"Look! → Continuous",
+[
+"Look! It snows.",
+"Look! It snowing."
+]
+],
+[
+970203,
+"Ali works in a hospital.",
+"Ali kasalxonada ishlaydi.",
+"🏥",
+"kasb → Simple",
+[
+"Ali is working in a hospital always.",
+"Ali work in a hospital."
+]
+],
+[
+970204,
+"Now he is swimming in the sea.",
+"Hozir u dengizda suzyapti.",
+"🏊",
+"now → Continuous",
+[
+"Now he swims in the sea.",
+"Now he swimming in the sea."
+]
+],
+[
+970205,
+"I need water now.",
+"Hozir menga suv kerak.",
+"💧",
+"need → -ing yo'q",
+[
+"I am needing water now.",
+"I needing water now."
+]
+],
+[
+970206,
+"What do you do?",
+"Kasbingiz nima?",
+"💼",
+"kasb → do you do",
+[
+"What are you do?",
+"What you do?"
+]
+],
+[
+970207,
+"She often visits her grandmother.",
+"U buvisini tez-tez ziyorat qiladi.",
+"👵",
+"often → Simple",
+[
+"She is often visiting her grandmother.",
+"She often visit her grandmother."
+]
+],
+[
+970208,
+"I don't understand.",
+"Tushunmayapman.",
+"🤔",
+"understand → -ing yo'q",
+[
+"I'm not understanding.",
+"I not understand."
+]
+],
+[
+970209,
+"Listen! Someone is singing.",
+"Eshit! Kimdir qo'shiq aytyapti.",
+"🎤",
+"Listen! → Continuous",
+[
+"Listen! Someone sings.",
+"Listen! Someone singing."
+]
+],
+[
+970210,
+"We never eat meat.",
+"Biz hech qachon go'sht yemaymiz.",
+"🥗",
+"never → Simple",
+[
+"We are never eating meat.",
+"We never eats meat."
+]
+],
+[
+970211,
+"I like this song.",
+"Menga bu qo'shiq yoqadi.",
+"🎵",
+"like → -ing yo'q",
+[
+"I'm liking this song.",
+"I liking this song."
+]
+],
+[
+970212,
+"At the moment I'm cooking.",
+"Ayni damda ovqat pishiryapman.",
+"🍳",
+"at the moment → Continuous",
+[
+"At the moment I cook.",
+"At the moment I cooking."
+]
+]
+],
+"q": [
+[
+"I usually ___ tea.",
+"drink",
+"am drinking",
+"drinking",
+"usually → Simple",
+"I usually drink tea.",
+"Odatda choy ichaman."
+],
+[
+"Look! It ___.",
+"is snowing",
+"snows",
+"snow",
+"Look! → hozir",
+"Look! It is snowing.",
+"Qor yog'yapti."
+],
+[
+"Ali ___ in a hospital. (kasbi)",
+"works",
+"is working now",
+"work",
+"kasb → Simple",
+"Ali works in a hospital.",
+"Kasalxonada ishlaydi."
+],
+[
+"Now he ___ in the sea.",
+"is swimming",
+"swims",
+"swim",
+"now → hozir",
+"Now he is swimming in the sea.",
+"Hozir suzyapti."
+],
+[
+"I ___ water now.",
+"need",
+"am needing",
+"needing",
+"need → -ing yo'q",
+"I need water now.",
+"Suv kerak."
+],
+[
+"What ___ you do? (kasb)",
+"do",
+"are",
+"is",
+"kasb → do",
+"What do you do?",
+"Kasbingiz nima?"
+],
+[
+"She often ___ her grandmother.",
+"visits",
+"is visiting",
+"visit",
+"often → Simple",
+"She often visits her grandmother.",
+"Tez-tez ziyorat qiladi."
+],
+[
+"Listen! Someone ___.",
+"is singing",
+"sings",
+"sing",
+"Listen! → hozir",
+"Listen! Someone is singing.",
+"Kimdir kuylayapti."
+],
+[
+"I ___ this song.",
+"like",
+"am liking",
+"liking",
+"like → -ing yo'q",
+"I like this song.",
+"Qo'shiq yoqadi."
+],
+[
+"At the moment I ___.",
+"am cooking",
+"cook",
+"cooks",
+"at the moment → hozir",
+"At the moment I am cooking.",
+"Pishiryapman."
+]
+],
+"bins": [
+[
+"b",
+"🔁",
+"I work (doim)"
+],
+[
+"r",
+"📸",
+"I'm working (hozir)"
+]
+],
+"box": [
+[
+"every day …",
+0,
+"har kuni",
+"doim"
+],
+[
+"now …",
+1,
+"hozir",
+"ayni damda"
+],
+[
+"usually …",
+0,
+"odatda",
+"doim"
+],
+[
+"Look! …",
+1,
+"qara!",
+"ayni damda"
+],
+[
+"always …",
+0,
+"doim",
+"doim"
+],
+[
+"at the moment …",
+1,
+"ayni damda",
+"hozir"
+],
+[
+"often …",
+0,
+"tez-tez",
+"doim"
+],
+[
+"Listen! …",
+1,
+"eshit!",
+"ayni damda"
+],
+[
+"never …",
+0,
+"hech qachon",
+"doim"
+],
+[
+"right now …",
+1,
+"aynan hozir",
+"hozir"
+],
+[
+"on Sundays …",
+0,
+"yakshanbalari",
+"doim"
+],
+[
+"today (hozir jarayonda) …",
+1,
+"bugun",
+"hozir"
+],
+[
+"kasbi: He … in a bank",
+0,
+"bankda ishlaydi",
+"doim"
+],
+[
+"Be quiet! The baby …",
+1,
+"chaqaloq uxlayapti",
+"hozir"
+],
+[
+"sometimes …",
+0,
+"ba'zan",
+"doim"
+],
+[
+"Where are you? I … home",
+1,
+"uyga ketyapman",
+"hozir"
+],
+[
+"once a week …",
+0,
+"haftada bir",
+"doim"
+],
+[
+"Hurry! The bus …",
+1,
+"avtobus ketyapti",
+"hozir"
+],
+[
+"Water … at 100°C",
+0,
+"suv qaynaydi",
+"doim haqiqat"
+],
+[
+"Shh! I … on the phone",
+1,
+"telefonda gaplashyapman",
+"hozir"
+]
+]
 }
 ]
 }
