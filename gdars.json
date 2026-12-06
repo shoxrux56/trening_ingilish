@@ -28653,6 +28653,530 @@
 "either"
 ]
 ]
+},
+{
+"id": "en-b2-14",
+"lv": "B2",
+"o": 14,
+"t": "Grammatika: used to, be used to, get used to",
+"s": "Uchta o'xshash ibora: «ilgari …ardim», «…ga o'rganganman», «…ga o'rganyapman»",
+"rule": [
+[
+"b",
+"ilgari odat (endi emas)",
+"used to + fe'l",
+"I used to smoke."
+],
+[
+"g",
+"o'rganib qolganman (odatiy)",
+"be used to + ot / -ing",
+"I'm used to getting up early."
+],
+[
+"y",
+"o'rganyapman, ko'nikyapman",
+"get used to + ot / -ing",
+"I'm getting used to the cold."
+],
+[
+"r",
+"be/get used to dan keyin — -ing!",
+"used to working (work ✗)",
+""
+]
+],
+"rnote": "used to + toza fe'l (o'tmish). be/get used to + -ing (bu yerda to — predlog!)",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "🔄",
+"t": "Used to…"
+},
+"say": "Salom! Ali Londonga ko'chdi. «Ilgari issiq Toshkentda yashardim. Hozir sovuqqa ko'nikyapman. Lekin erta turishga allaqachon o'rganganman». Uchta gapda ham **used to** bor, lekin ma'nolari butunlay boshqa! Bu B2 imtihonlarining sevimli tuzog'i."
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"I [used to] live in Tashkent.",
+"ilgari …ardim (B1)",
+"b"
+],
+"b": [
+"I'm [used to] living here.",
+"bu yerda yashashga o'rganib qolganman",
+"g"
+]
+},
+"say": "**used to + fe'l** — ilgari odat, endi emas (B1 da o'rgandik): **I used to live in Tashkent**. **be used to + -ing / ot** — o'rganib qolganman, men uchun odatiy: **I'm used to getting up early** — erta turishga o'rganganman. **She's used to the noise** — u shovqinga o'rganib qolgan.",
+"ask": {
+"q": "«Men achchiq ovqatga o'rganib qolganman»?",
+"o": [
+"I'm used to spicy food.",
+"I used to spicy food.",
+"I'm used to eat spicy food."
+],
+"ok": "Barakalla! be used to + ot.",
+"no": "O'rganganman — I'm used to + ot."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"I'm [getting used to] the cold.",
+"sovuqqa ko'nikyapman (jarayon)",
+"y"
+],
+"b": [
+"You'll [get used to] it.",
+"ko'nikib ketasan",
+"y"
+]
+},
+"say": "**get used to** — ko'nikish jarayoni, asta-sekin o'rganish: **I'm getting used to the cold** — sovuqqa ko'nikyapman. **You'll get used to it** — ko'nikib ketasan (tasalli berishning eng mashhur iborasi!). **It took me a year to get used to driving on the left**.",
+"ask": {
+"q": "«Xavotir olma, ko'nikib ketasan»?",
+"o": [
+"Don't worry, you'll get used to it.",
+"Don't worry, you'll used to it.",
+"Don't worry, you're used to it get."
+],
+"ok": "Zo'r! get used to it.",
+"no": "Ko'nikib ketasan — you'll get used to it."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"I'm used to [work]ing.",
+"to — predlog, keyin -ing",
+"g"
+],
+"b": [
+"I'm used to work. ✗",
+"xato!",
+"r"
+]
+},
+"say": "Eng katta tuzoq: **be/get used to** dagi **to** — predlog, shuning uchun keyin **-ing**: **I'm used to working late** — kech ishlashga o'rganganman. «I'm used to work late» — xato! Faqat oddiy **used to** dan keyin toza fe'l: **I used to work late** — ilgari kech ishlardim.",
+"ask": {
+"q": "«U bir o'zi yashashga o'rganib qolgan»?",
+"o": [
+"She's used to living alone.",
+"She's used to live alone.",
+"She used to living alone."
+],
+"ok": "Ajoyib! be used to + living.",
+"no": "be used to + -ing: living."
+}
+},
+{
+"v": {
+"k": "boxes",
+"b": [
+[
+"b",
+"⏪",
+"used to + fe'l",
+"ilgari"
+],
+[
+"g",
+"😌",
+"be used to + -ing",
+"o'rganganman"
+],
+[
+"y",
+"🔄",
+"get used to + -ing",
+"ko'nikyapman"
+]
+],
+"fly": [
+"I'm …ing the climate",
+"y",
+"getting used to"
+]
+},
+"say": "Uchta quti: ilgari edi, endi yo'q — **used to do**. Allaqachon odatiy — **be used to doing**. Hali ko'nikyapman — **get used to doing**. Ali: **I used to live in heat. I'm getting used to the cold. I'm already used to the rain!**"
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: **used to + fe'l** — ilgari odat. **be used to + ot/-ing** — o'rganib qolganman. **get used to + ot/-ing** — ko'nikyapman. be/get used to dan keyin — doim **-ing**! Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+991401,
+"I used to live in Tashkent.",
+"Ilgari Toshkentda yashardim.",
+"🏙️",
+"used to + fe'l",
+[
+"I'm used to live in Tashkent.",
+"I used to living in Tashkent."
+]
+],
+[
+991402,
+"I'm used to getting up early.",
+"Erta turishga o'rganganman.",
+"⏰",
+"be used to + -ing",
+[
+"I'm used to get up early.",
+"I used to getting up early."
+]
+],
+[
+991403,
+"I'm getting used to the cold.",
+"Sovuqqa ko'nikyapman.",
+"🥶",
+"get used to + ot",
+[
+"I'm getting used the cold.",
+"I'm get used to the cold."
+]
+],
+[
+991404,
+"You'll get used to it.",
+"Ko'nikib ketasan.",
+"😌",
+"get used to",
+[
+"You'll used to it.",
+"You'll get use to it."
+]
+],
+[
+991405,
+"She's used to living alone.",
+"U yolg'iz yashashga o'rganib qolgan.",
+"🏠",
+"be used to + -ing",
+[
+"She's used to live alone.",
+"She used to living alone."
+]
+],
+[
+991406,
+"I'm used to spicy food.",
+"Achchiq ovqatga o'rganib qolganman.",
+"🌶️",
+"be used to + ot",
+[
+"I used to spicy food.",
+"I'm used to eat spicy food."
+]
+],
+[
+991407,
+"He used to smoke, but he stopped.",
+"U ilgari chekardi, lekin tashladi.",
+"🚭",
+"used to + fe'l",
+[
+"He was used to smoke, but he stopped.",
+"He used to smoking, but he stopped."
+]
+],
+[
+991408,
+"It took me a year to get used to driving here.",
+"Bu yerda haydashga ko'nikishim uchun bir yil kerak bo'ldi.",
+"🚗",
+"get used to + -ing",
+[
+"It took me a year to get used to drive here.",
+"It took me a year to used to driving here."
+]
+],
+[
+991409,
+"I'm not used to working at night.",
+"Kechasi ishlashga o'rganmaganman.",
+"🌙",
+"not used to + -ing",
+[
+"I'm not used to work at night.",
+"I didn't used to working at night."
+]
+],
+[
+991410,
+"Are you used to the noise yet?",
+"Shovqinga o'rgandingmi?",
+"🔊",
+"be used to savol",
+[
+"Do you used to the noise yet?",
+"Are you use to the noise yet?"
+]
+],
+[
+991411,
+"We didn't use to have a car.",
+"Ilgari mashinamiz yo'q edi.",
+"🚲",
+"didn't use to",
+[
+"We weren't used to have a car.",
+"We didn't used to have a car."
+]
+],
+[
+991412,
+"She's getting used to her new job.",
+"U yangi ishiga ko'nikyapti.",
+"💼",
+"getting used to + ot",
+[
+"She's getting used her new job.",
+"She gets use to her new job."
+]
+]
+],
+"q": [
+[
+"I ___ to live in Tashkent. (ilgari)",
+"used",
+"am used",
+"get used",
+"ilgari → used to",
+"I used to live in Tashkent.",
+"Ilgari yashardim."
+],
+[
+"I'm used to ___ up early.",
+"getting",
+"get",
+"got",
+"be used to + -ing",
+"I'm used to getting up early.",
+"Erta turishga o'rganganman."
+],
+[
+"I'm ___ used to the cold.",
+"getting",
+"get",
+"got to",
+"jarayon → getting",
+"I'm getting used to the cold.",
+"Ko'nikyapman."
+],
+[
+"You'll ___ used to it.",
+"get",
+"be getting to",
+"used",
+"ko'nikasan → get",
+"You'll get used to it.",
+"Ko'nikib ketasan."
+],
+[
+"She's used to ___ alone.",
+"living",
+"live",
+"lived",
+"+ -ing",
+"She's used to living alone.",
+"Yolg'iz yashashga."
+],
+[
+"He used to ___, but he stopped.",
+"smoke",
+"smoking",
+"smoked",
+"used to + toza",
+"He used to smoke, but he stopped.",
+"Chekardi."
+],
+[
+"I'm not used to ___ at night.",
+"working",
+"work",
+"worked",
+"+ -ing",
+"I'm not used to working at night.",
+"Kechasi ishlashga."
+],
+[
+"___ you used to the noise yet?",
+"Are",
+"Do",
+"Did",
+"be used to → Are",
+"Are you used to the noise yet?",
+"O'rgandingmi?"
+],
+[
+"We didn't ___ to have a car.",
+"use",
+"used",
+"using",
+"didn't use to",
+"We didn't use to have a car.",
+"Mashinamiz yo'q edi."
+],
+[
+"It took a year to get used to ___ here.",
+"driving",
+"drive",
+"drove",
+"+ -ing",
+"It took a year to get used to driving here.",
+"Haydashga ko'nikish."
+]
+],
+"bins": [
+[
+"b",
+"⏪",
+"used to (ilgari)"
+],
+[
+"g",
+"😌",
+"be used to (o'rganganman)"
+],
+[
+"y",
+"🔄",
+"get used to (ko'nikyapman)"
+]
+],
+"box": [
+[
+"Ilgari Toshkentda yashardim",
+0,
+"ilgari",
+"used to live"
+],
+[
+"Erta turishga o'rganganman",
+1,
+"odatiy",
+"am used to getting up"
+],
+[
+"Sovuqqa ko'nikyapman",
+2,
+"jarayon",
+"am getting used to"
+],
+[
+"Ilgari chekardi",
+0,
+"ilgari",
+"used to smoke"
+],
+[
+"Achchiq ovqatga o'rganganman",
+1,
+"odatiy",
+"am used to"
+],
+[
+"Ko'nikib ketasan",
+2,
+"jarayon",
+"will get used to"
+],
+[
+"Ilgari mashinamiz yo'q edi",
+0,
+"ilgari",
+"didn't use to"
+],
+[
+"U yolg'iz yashashga o'rgangan",
+1,
+"odatiy",
+"is used to living"
+],
+[
+"Yangi ishga ko'nikyapti",
+2,
+"jarayon",
+"is getting used to"
+],
+[
+"Bolaligimda sut ichardim",
+0,
+"ilgari",
+"used to drink"
+],
+[
+"Shovqinga o'rganib qolganmiz",
+1,
+"odatiy",
+"are used to"
+],
+[
+"Chapdan haydashga ko'nikish qiyin",
+2,
+"jarayon",
+"get used to driving"
+],
+[
+"Ilgari sochim uzun edi",
+0,
+"ilgari",
+"used to have"
+],
+[
+"Kechasi ishlashga o'rganmaganman",
+1,
+"odatiy emas",
+"am not used to"
+],
+[
+"Yangi shaharga asta ko'nikyapmiz",
+2,
+"jarayon",
+"are getting used to"
+],
+[
+"Ilgari futbol o'ynardik",
+0,
+"ilgari",
+"used to play"
+],
+[
+"U ko'p gapirishga o'rgangan",
+1,
+"odatiy",
+"is used to talking"
+],
+[
+"Ko'zoynakka ko'nikyapman",
+2,
+"jarayon",
+"am getting used to"
+],
+[
+"Ilgari bu yerda bozor bor edi",
+0,
+"ilgari",
+"used to be"
+],
+[
+"Issiqqa o'rganib qolganman",
+1,
+"odatiy",
+"am used to the heat"
+]
+]
 }
 ]
 }
