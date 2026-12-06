@@ -36751,6 +36751,549 @@
 "xulosa"
 ]
 ]
+},
+{
+"id": "en-c1-12",
+"lv": "C1",
+"o": 12,
+"t": "Grammatika: It seems that…, tend to — yumshoq va ehtiyotkor gapirish",
+"s": "Hedging: fikrni qat'iy emas, ehtiyotkor aytish — ilmiy, ish va muloyim nutq uchun",
+"rule": [
+[
+"b",
+"tuyuladi",
+"seem / appear + to + fe'l",
+"He seems to be tired."
+],
+[
+"g",
+"odatda shunday",
+"tend to + fe'l",
+"People tend to forget."
+],
+[
+"y",
+"ehtimol",
+"It is likely/unlikely that · be likely to",
+"Prices are likely to rise."
+],
+[
+"r",
+"yumshatish",
+"It could be argued that · somewhat · rather · may",
+"It could be argued that…"
+]
+],
+"rnote": "seem/appear + to be/ to have V3 (o'tmish): He seems to have left. Inkor: doesn't seem to / seems not to",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "🤔",
+"t": "It seems that…"
+},
+"say": "Salom! Qat'iy gap: **Prices will rise**. Ehtiyotkor gap: **Prices are likely to rise** — narxlar oshishi ehtimoli bor. Ilmiy maqolada, ish xatida, munozarada aynan ikkinchisi kerak — u aqlli va hurmatli eshitiladi. Bugun fikrni yumshatishni o'rganamiz!"
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"He [is] tired.",
+"qat'iy",
+"r"
+],
+"b": [
+"He [seems to be] tired.",
+"charchaganga o'xshaydi",
+"b"
+]
+},
+"say": "**seem / appear + to + fe'l** — tuyuladi, o'xshaydi: **He seems to be tired**. **appear** — rasmiyroq: **The data appears to show a trend**. O'tmish uchun — **to have + V3**: **She seems to have left** — u ketib qolganga o'xshaydi. Yoki: **It seems that he is tired**.",
+"ask": {
+"q": "«U ketib qolganga o'xshaydi»",
+"o": [
+"She seems to have left.",
+"She seems to left.",
+"She seems that she left."
+],
+"ok": "Barakalla! O'tmish — seems to have left.",
+"no": "O'tmish: seem + to have + V3."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"People [always] forget passwords.",
+"juda qat'iy",
+"r"
+],
+"b": [
+"People [tend to] forget passwords.",
+"odatda unutishadi",
+"g"
+]
+},
+"say": "**tend to + fe'l** — odatda shunday bo'ladi, umumlashtirishni yumshatadi: **People tend to forget passwords** — odamlar odatda parollarni unutishadi. **I tend to wake up early**. Inkor: **Men don't tend to…** yoki **tend not to**.",
+"ask": {
+"q": "«Bolalar odatda tez o'rganishadi»",
+"o": [
+"Children tend to learn quickly.",
+"Children tend learning quickly.",
+"Children are tend to learn quickly."
+],
+"ok": "Zo'r! tend to learn.",
+"no": "tend + to + fe'l."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"Prices [are likely to] rise.",
+"oshishi ehtimoli katta",
+"y"
+],
+[
+"[It is unlikely that] he'll win.",
+"yutishi dargumon",
+"y"
+],
+[
+"There [may/might] be a problem.",
+"muammo bo'lishi mumkin",
+"y"
+]
+]
+},
+"say": "Ehtimol: **be likely to** — ehtimoli katta: **Prices are likely to rise**. **It is unlikely that he'll win** — u yutishi dargumon. Modal fe'llar ham yumshatadi: **This may cause problems** — muammo keltirib chiqarishi mumkin. **will** o'rniga **may** — darhol ehtiyotkorroq!",
+"ask": {
+"q": "«U yutishi dargumon»",
+"o": [
+"He is unlikely to win.",
+"He is unlikely win.",
+"He unlikely to win."
+],
+"ok": "Ajoyib! be unlikely to win.",
+"no": "be + unlikely + to + fe'l."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"[It could be argued that] …",
+"…deb aytish mumkin",
+"r"
+],
+[
+"The results are [somewhat] unclear.",
+"biroz noaniq",
+"r"
+],
+[
+"[To some extent], this is true.",
+"ma'lum darajada",
+"r"
+],
+[
+"[I'd say] it's [rather] expensive.",
+"menimcha, ancha qimmat",
+"r"
+]
+]
+},
+"say": "Munozarada: **It could be argued that…** — …deb aytish mumkin. **To some extent** — ma'lum darajada. Kuchsizlantiruvchilar: **somewhat, rather, fairly**. Muloyim tanqid: **It's not very good** o'rniga **It's not quite what we expected**. Kuchli fikr, yumshoq shakl!",
+"ask": {
+"q": "«Ma'lum darajada, bu to'g'ri»",
+"o": [
+"To some extent, this is true.",
+"In some extent, this is true.",
+"To some extend, this is true."
+],
+"ok": "Qoyil! To some extent.",
+"no": "To some extent."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: **seem/appear to** — tuyuladi, o'tmish — **to have V3**. **tend to** — odatda. **be likely/unlikely to**, **It is likely that** — ehtimol. **may, might, somewhat, to some extent, It could be argued that** — yumshatish. Bu C1 kursining so'nggi darsi — tabriklayman! Endi mashq!"
+}
+],
+"i": [
+[
+922201,
+"He seems to be tired.",
+"U charchaganga o'xshaydi.",
+"😴",
+"seem to be",
+[
+"He seems be tired.",
+"He seems being tired."
+]
+],
+[
+922202,
+"She seems to have left.",
+"U ketib qolganga o'xshaydi.",
+"🚶‍♀️",
+"seem to have V3",
+[
+"She seems to left.",
+"She seems that she left."
+]
+],
+[
+922203,
+"People tend to forget passwords.",
+"Odamlar odatda parollarni unutishadi.",
+"🔑",
+"tend to",
+[
+"People tend forgetting passwords.",
+"People are tend to forget passwords."
+]
+],
+[
+922204,
+"Prices are likely to rise.",
+"Narxlar oshishi ehtimoli katta.",
+"📈",
+"be likely to",
+[
+"Prices are likely rise.",
+"Prices likely to rise."
+]
+],
+[
+922205,
+"He is unlikely to win.",
+"U yutishi dargumon.",
+"🏆",
+"be unlikely to",
+[
+"He is unlikely win.",
+"He unlikely to win."
+]
+],
+[
+922206,
+"It could be argued that it's unfair.",
+"Buni adolatsiz deb aytish mumkin.",
+"⚖️",
+"It could be argued",
+[
+"It could argued that it's unfair.",
+"It could be argue that it's unfair."
+]
+],
+[
+922207,
+"The data appears to show a trend.",
+"Ma'lumotlar tendensiyani ko'rsatayotganga o'xshaydi.",
+"📊",
+"appear to",
+[
+"The data appears showing a trend.",
+"The data appears that show a trend."
+]
+],
+[
+922208,
+"To some extent, this is true.",
+"Ma'lum darajada, bu to'g'ri.",
+"🤏",
+"To some extent",
+[
+"In some extent, this is true.",
+"To some extend, this is true."
+]
+],
+[
+922209,
+"This may cause problems.",
+"Bu muammo keltirib chiqarishi mumkin.",
+"⚠️",
+"may",
+[
+"This may causes problems.",
+"This may to cause problems."
+]
+],
+[
+922210,
+"The results are somewhat unclear.",
+"Natijalar biroz noaniq.",
+"🌫️",
+"somewhat",
+[
+"The results are somewhat of unclear.",
+"The results somewhat are unclear."
+]
+],
+[
+922211,
+"It seems that nobody knows.",
+"Hech kim bilmaganga o'xshaydi.",
+"🤷",
+"It seems that",
+[
+"It seems to nobody knows.",
+"It is seems that nobody knows."
+]
+],
+[
+922212,
+"Children tend to learn quickly.",
+"Bolalar odatda tez o'rganishadi.",
+"🧒",
+"tend to learn",
+[
+"Children tend learning quickly.",
+"Children are tend to learn quickly."
+]
+]
+],
+"q": [
+[
+"He seems ___ tired.",
+"to be",
+"be",
+"being",
+"seem to + fe'l",
+"He seems to be tired.",
+"Charchaganga o'xshaydi."
+],
+[
+"She seems to ___ left.",
+"have",
+"has",
+"be",
+"seem to have V3",
+"She seems to have left.",
+"Ketib qolganga o'xshaydi."
+],
+[
+"People tend ___ forget passwords.",
+"to",
+"—",
+"for",
+"tend to",
+"People tend to forget passwords.",
+"Odatda unutishadi."
+],
+[
+"Prices are ___ to rise.",
+"likely",
+"like",
+"likelihood",
+"be likely to",
+"Prices are likely to rise.",
+"Oshishi ehtimoli."
+],
+[
+"He is unlikely ___ win.",
+"to",
+"—",
+"for",
+"be unlikely to",
+"He is unlikely to win.",
+"Yutishi dargumon."
+],
+[
+"It could be ___ that it's unfair.",
+"argued",
+"argue",
+"arguing",
+"It could be argued",
+"It could be argued that it's unfair.",
+"Deyish mumkin."
+],
+[
+"To some ___, this is true.",
+"extent",
+"extend",
+"extant",
+"To some extent",
+"To some extent, this is true.",
+"Ma'lum darajada."
+],
+[
+"This ___ cause problems.",
+"may",
+"mays",
+"may to",
+"may + toza",
+"This may cause problems.",
+"Mumkin."
+],
+[
+"The data ___ to show a trend.",
+"appears",
+"appear",
+"is appear",
+"appear to",
+"The data appears to show a trend.",
+"Ko'rsatayotganga o'xshaydi."
+],
+[
+"It ___ that nobody knows.",
+"seems",
+"is seems",
+"seem",
+"It seems that",
+"It seems that nobody knows.",
+"Bilmaganga o'xshaydi."
+]
+],
+"bins": [
+[
+"b",
+"🤔",
+"seem / appear"
+],
+[
+"g",
+"🔁",
+"tend to"
+],
+[
+"y",
+"🎲",
+"likely / may"
+],
+[
+"r",
+"🪶",
+"yumshatish"
+]
+],
+"box": [
+[
+"He seems to be tired.",
+0,
+"tuyuladi",
+"seem"
+],
+[
+"People tend to forget.",
+1,
+"odatda",
+"tend to"
+],
+[
+"Prices are likely to rise.",
+2,
+"ehtimol",
+"likely"
+],
+[
+"To some extent, it's true.",
+3,
+"ma'lum darajada",
+"yumshatish"
+],
+[
+"She seems to have left.",
+0,
+"o'tmish",
+"seem to have"
+],
+[
+"I tend to wake up early.",
+1,
+"odatda",
+"tend to"
+],
+[
+"He is unlikely to win.",
+2,
+"dargumon",
+"unlikely"
+],
+[
+"It could be argued that…",
+3,
+"deyish mumkin",
+"yumshatish"
+],
+[
+"The data appears to show…",
+0,
+"rasmiy",
+"appear"
+],
+[
+"Men tend not to ask for help.",
+1,
+"inkor",
+"tend not to"
+],
+[
+"This may cause problems.",
+2,
+"mumkin",
+"may"
+],
+[
+"The results are somewhat unclear.",
+3,
+"biroz",
+"somewhat"
+],
+[
+"It seems that nobody knows.",
+0,
+"It seems",
+"seem"
+],
+[
+"Prices tend to rise in winter.",
+1,
+"odatda",
+"tend to"
+],
+[
+"It is likely that it'll rain.",
+2,
+"ehtimol",
+"It is likely"
+],
+[
+"It's rather expensive.",
+3,
+"ancha",
+"rather"
+],
+[
+"He doesn't seem to care.",
+0,
+"inkor",
+"seem"
+],
+[
+"Students tend to sleep late.",
+1,
+"odatda",
+"tend to"
+],
+[
+"There might be a delay.",
+2,
+"mumkin",
+"might"
+],
+[
+"It's not quite what we expected.",
+3,
+"muloyim",
+"yumshatish"
+]
+]
 }
 ]
 }
