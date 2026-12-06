@@ -13997,6 +13997,547 @@
 "nuqta"
 ]
 ]
+},
+{
+"id": "en-b1-4",
+"lv": "B1",
+"o": 4,
+"t": "Grammatika: just, already, yet",
+"s": "«Hozirgina keldim», «Allaqachon yeb bo'ldim», «Hali tugatmadim», «Tugatdingmi?»",
+"rule": [
+[
+"g",
+"hozirgina",
+"have just + V3",
+"I've just arrived."
+],
+[
+"b",
+"allaqachon (kutilgandan oldin)",
+"have already + V3",
+"I've already eaten."
+],
+[
+"r",
+"hali … -madi (inkor)",
+"haven't + V3 + yet",
+"I haven't finished yet."
+],
+[
+"y",
+"…dimi? (savol)",
+"Have you + V3 + yet?",
+"Have you finished yet?"
+]
+],
+"rnote": "just, already — have va V3 orasida. yet — gap OXIRIDA, faqat inkor va savolda",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "⏱️",
+"t": "Just! Already! Yet?"
+},
+"say": "Salom! Onasi Loladan so'rayapti: «Uy vazifani qildingmi?» Lola: «Allaqachon qildim! Hozirgina tugatdim. Faqat inglizchani hali boshlamadim». Uchta kichik so'z: **just, already, yet** — ular Present Perfect ning eng yaqin do'stlari."
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"I've [just] arrived.",
+"hozirgina keldim",
+"g"
+],
+"b": [
+"I've [already] eaten.",
+"allaqachon yeb bo'ldim",
+"b"
+]
+},
+"say": "**just** — hozirgina, endigina: **I've just arrived** — hozirgina keldim. **She's just left** — u hozirgina ketdi. **already** — allaqachon, kutilganidan tezroq: **I've already eaten** — allaqachon yeb bo'ldim. Ikkalasi **have** va fe'l orasida turadi.",
+"ask": {
+"q": "«U (ayol) hozirgina chiqib ketdi»?",
+"o": [
+"She has just left.",
+"She has left just.",
+"She just has leaved."
+],
+"ok": "Barakalla! has just left.",
+"no": "has + just + left."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"I haven't finished [yet].",
+"hali tugatmadim",
+"r"
+],
+"b": [
+"Have you finished [yet]?",
+"tugatdingmi?",
+"y"
+]
+},
+"say": "**yet** — faqat inkor va savolda, va doim gap **oxirida**: **I haven't finished yet** — hali tugatmadim. **Have you finished yet?** — tugatdingmi (axir)? **Has the bus come yet?** — avtobus keldimi?",
+"ask": {
+"q": "«Men uni hali ko'rmadim»?",
+"o": [
+"I haven't seen it yet.",
+"I haven't yet seen it yet.",
+"I didn't see it already."
+],
+"ok": "Zo'r! yet — oxirida.",
+"no": "yet — gap oxirida: I haven't seen it yet."
+}
+},
+{
+"v": {
+"k": "boxes",
+"b": [
+[
+"g",
+"🆕",
+"just",
+"hozirgina"
+],
+[
+"b",
+"✅",
+"already",
+"allaqachon"
+],
+[
+"r",
+"⏳",
+"yet",
+"hali / …mi?"
+]
+],
+"fly": [
+"Have you … ?",
+"r",
+"yet"
+]
+},
+"say": "Uchta quti: yangi, hozirgina — **just**. Ertaroq bo'ldi — **already**. Hali bo'lmadi yoki savol — **yet**. **Have you called mum yet? — Yes, I've already called her. I've just finished talking!**",
+"ask": {
+"q": "«Mehmonlar allaqachon kelishdi»?",
+"o": [
+"The guests have already arrived.",
+"The guests have arrived yet.",
+"The guests already have arrive."
+],
+"ok": "Ajoyib! have already arrived.",
+"no": "have + already + arrived."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"I've [just] had lunch.",
+"hozirgina tushlik qildim",
+"g"
+],
+[
+"Has the film started [yet]?",
+"film boshlandimi?",
+"y"
+],
+[
+"Not [yet].",
+"hali yo'q",
+"r"
+]
+]
+},
+"say": "Qisqa javob: **Not yet** — hali yo'q. **Has the film started yet? — Not yet**. Va mehmonga: **No, thanks, I've just had lunch** — yo'q, rahmat, hozirgina tushlik qildim. Bu iboralar har kuni kerak!",
+"ask": {
+"q": "«Film boshlandimi?» — «Hali yo'q»",
+"o": [
+"Not yet.",
+"Not already.",
+"Yet not."
+],
+"ok": "Qoyil! Not yet.",
+"no": "Hali yo'q — Not yet."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: **just** — hozirgina, **already** — allaqachon: ikkalasi have va V3 orasida. **yet** — hali / …mi?, faqat inkor va savolda, gap oxirida. **Not yet** — hali yo'q. Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+980401,
+"I've just arrived.",
+"Hozirgina keldim.",
+"🚪",
+"just → hozirgina",
+[
+"I've arrived just.",
+"I just have arrive."
+]
+],
+[
+980402,
+"I've already eaten.",
+"Allaqachon yeb bo'ldim.",
+"🍽️",
+"already → allaqachon",
+[
+"I've eaten already yet.",
+"I already have ate."
+]
+],
+[
+980403,
+"I haven't finished yet.",
+"Hali tugatmadim.",
+"⏳",
+"yet → oxirida",
+[
+"I haven't yet finished yet.",
+"I didn't finish already."
+]
+],
+[
+980404,
+"Have you finished yet?",
+"Tugatdingmi?",
+"❓",
+"savol + yet",
+[
+"Have you yet finished?",
+"Did you finished yet?"
+]
+],
+[
+980405,
+"She has just left.",
+"U hozirgina ketdi.",
+"🏃‍♀️",
+"has just left",
+[
+"She has left just.",
+"She just has leaved."
+]
+],
+[
+980406,
+"The guests have already arrived.",
+"Mehmonlar allaqachon keldi.",
+"🎉",
+"have already arrived",
+[
+"The guests have arrived yet.",
+"The guests already have arrive."
+]
+],
+[
+980407,
+"Not yet.",
+"Hali yo'q.",
+"🙅",
+"qisqa javob",
+[
+"Not already.",
+"Yet not."
+]
+],
+[
+980408,
+"Has the bus come yet?",
+"Avtobus keldimi?",
+"🚌",
+"Has + V3 + yet",
+[
+"Has the bus come already yet?",
+"Did the bus come yet?"
+]
+],
+[
+980409,
+"I've just had lunch.",
+"Hozirgina tushlik qildim.",
+"🥪",
+"just had",
+[
+"I've had just lunch.",
+"I just have had lunch yet."
+]
+],
+[
+980410,
+"We haven't decided yet.",
+"Hali qaror qilmadik.",
+"🤔",
+"haven't + yet",
+[
+"We haven't decided already.",
+"We didn't decide yet already."
+]
+],
+[
+980411,
+"He has already paid.",
+"U allaqachon to'lab bo'ldi.",
+"💳",
+"has already paid",
+[
+"He has paid yet.",
+"He already has pay."
+]
+],
+[
+980412,
+"Have you called mum yet?",
+"Onamga qo'ng'iroq qildingmi?",
+"📞",
+"savol + yet",
+[
+"Have you yet called mum?",
+"Did you called mum yet?"
+]
+]
+],
+"q": [
+[
+"I've ___ arrived. (hozirgina)",
+"just",
+"yet",
+"since",
+"hozirgina → just",
+"I've just arrived.",
+"Hozirgina keldim."
+],
+[
+"I've ___ eaten. (allaqachon)",
+"already",
+"yet",
+"just yet",
+"allaqachon → already",
+"I've already eaten.",
+"Yeb bo'ldim."
+],
+[
+"I haven't finished ___.",
+"yet",
+"already",
+"just",
+"inkor → yet",
+"I haven't finished yet.",
+"Hali tugatmadim."
+],
+[
+"Have you finished ___?",
+"yet",
+"already yet",
+"just",
+"savol → yet",
+"Have you finished yet?",
+"Tugatdingmi?"
+],
+[
+"She has just ___.",
+"left",
+"leave",
+"leaved",
+"V3 → left",
+"She has just left.",
+"Hozirgina ketdi."
+],
+[
+"The guests have ___ arrived.",
+"already",
+"yet",
+"since",
+"allaqachon",
+"The guests have already arrived.",
+"Mehmonlar keldi."
+],
+[
+"Not ___.",
+"yet",
+"already",
+"just",
+"hali yo'q",
+"Not yet.",
+"Hali yo'q."
+],
+[
+"Has the bus come ___?",
+"yet",
+"already yet",
+"just yet",
+"savol → yet",
+"Has the bus come yet?",
+"Avtobus keldimi?"
+],
+[
+"We haven't ___ yet.",
+"decided",
+"decide",
+"deciding",
+"V3",
+"We haven't decided yet.",
+"Qaror qilmadik."
+],
+[
+"He has ___ paid.",
+"already",
+"yet",
+"since",
+"allaqachon",
+"He has already paid.",
+"To'lab bo'ldi."
+]
+],
+"bins": [
+[
+"g",
+"🆕",
+"just"
+],
+[
+"b",
+"✅",
+"already"
+],
+[
+"r",
+"⏳",
+"yet"
+]
+],
+"box": [
+[
+"I've … arrived (hozirgina)",
+0,
+"hozirgina",
+"just"
+],
+[
+"I've … eaten (allaqachon)",
+1,
+"allaqachon",
+"already"
+],
+[
+"I haven't finished …",
+2,
+"hali",
+"yet"
+],
+[
+"Have you called …?",
+2,
+"savol",
+"yet"
+],
+[
+"She's … left (endigina)",
+0,
+"endigina",
+"just"
+],
+[
+"They've … paid (allaqachon)",
+1,
+"allaqachon",
+"already"
+],
+[
+"Not …",
+2,
+"hali yo'q",
+"yet"
+],
+[
+"The film has … started (hozirgina)",
+0,
+"hozirgina",
+"just"
+],
+[
+"We've … seen it (ko'rib bo'ldik)",
+1,
+"allaqachon",
+"already"
+],
+[
+"Has the bus come …?",
+2,
+"savol",
+"yet"
+],
+[
+"I've … woken up (hozirgina)",
+0,
+"hozirgina",
+"just"
+],
+[
+"He's … gone (ketib bo'ldi)",
+1,
+"allaqachon",
+"already"
+],
+[
+"She hasn't replied …",
+2,
+"hali",
+"yet"
+],
+[
+"I've … had lunch (hozirgina)",
+0,
+"hozirgina",
+"just"
+],
+[
+"The shop has … closed (yopilib bo'ldi)",
+1,
+"allaqachon",
+"already"
+],
+[
+"Have they decided …?",
+2,
+"savol",
+"yet"
+],
+[
+"We've … heard the news (hozirgina)",
+0,
+"hozirgina",
+"just"
+],
+[
+"I've … told you! (allaqachon)",
+1,
+"allaqachon",
+"already"
+],
+[
+"It hasn't stopped raining …",
+2,
+"hali",
+"yet"
+],
+[
+"Has he arrived …?",
+2,
+"savol",
+"yet"
+]
+]
 }
 ]
 }
