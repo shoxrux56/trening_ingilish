@@ -6686,6 +6686,544 @@
 "= we"
 ]
 ]
+},
+{
+"id": "en-a2-4",
+"lv": "A2",
+"o": 4,
+"t": "Grammatika: I worked, she played",
+"s": "O'tgan zamon -ed: «Kecha ishladim», «U futbol o'ynadi». Hamma shaxs uchun bir xil!",
+"rule": [
+[
+"b",
+"ko'p fe'llar: + ed",
+"worked · played",
+"I worked yesterday."
+],
+[
+"g",
+"-e bilan tugasa: + d",
+"lived · liked",
+"We lived in Bukhara."
+],
+[
+"y",
+"undosh + y: y → ied",
+"studied · tried",
+"She studied hard."
+],
+[
+"r",
+"qisqa so'z: undosh ikkilanadi",
+"stopped · planned",
+"The bus stopped."
+]
+],
+"rnote": "-ed hamma uchun bir xil: I worked, he worked, they worked (-s yo'q!)",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "⏪",
+"t": "Yesterday I…"
+},
+"say": "Salom! Lola kechagi kunini aytyapti: «Kecha ishladim, onamga qo'ng'iroq qildim, kechqurun film ko'rdim». O'zbekchada **-di** qo'shimchasi: ishladi, ko'rdi. Inglizchada ko'p fe'llar uchun bitta qo'shimcha bor: **-ed**."
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"ishla[dim]",
+"o'zbekcha: -di",
+"b"
+],
+"b": [
+"I work[ed]",
+"inglizcha: -ed",
+"r"
+]
+},
+"say": "**work — worked**: **I worked yesterday** — kecha ishladim. **play — played**, **watch — watched**, **call — called**. Eng yoqimli joyi: -ed hamma uchun bir xil! **I worked, she worked, they worked**. He bilan -s yo'q!",
+"ask": {
+"q": "«U (ayol) kecha ishladi»?",
+"o": [
+"She worked yesterday.",
+"She workeds yesterday.",
+"She works yesterday."
+],
+"ok": "Barakalla! Hamma uchun worked.",
+"no": "O'tgan zamonda -s yo'q: She worked."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"live → live[d]",
+"-e bilan: faqat d",
+"g"
+],
+[
+"study → stud[ied]",
+"undosh + y → ied",
+"y"
+],
+[
+"play → play[ed]",
+"unli + y → ed",
+"b"
+],
+[
+"stop → stop[p]ed",
+"undosh ikkilanadi",
+"r"
+]
+]
+},
+"say": "Imlo qoidalari — -ing dagidek: **-e** bilan tugasa — faqat **-d**: **live — lived**. Undosh + **y** — **-ied**: **study — studied**. Lekin unli + y — oddiy: **play — played**. Qisqa so'z — undosh ikkilanadi: **stop — stopped**.",
+"ask": {
+"q": "She ___ English last year. (study)",
+"o": [
+"studied",
+"studyed",
+"studed"
+],
+"ok": "Zo'r! y → ied: studied.",
+"no": "d + y → ied: studied."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"[yesterday]",
+"kecha",
+"b"
+],
+[
+"[last week] · [last year]",
+"o'tgan hafta · o'tgan yil",
+"b"
+],
+[
+"[two days ago]",
+"ikki kun oldin",
+"b"
+],
+[
+"[in 2020]",
+"2020-yilda",
+"b"
+]
+]
+},
+"say": "Signal so'zlar: **yesterday** — kecha, **last week** — o'tgan hafta, **last year** — o'tgan yil, **ago** — oldin: **two days ago** — ikki kun oldin. **In 2020** — 2020-yilda. Bular ko'rinsa — o'tgan zamon!",
+"ask": {
+"q": "We ___ in Bukhara two years ago. (live)",
+"o": [
+"lived",
+"liveed",
+"live"
+],
+"ok": "Ajoyib! e + d: lived.",
+"no": "live -e bilan tugaydi: lived."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"work[t]",
+"k, p, s, sh, ch dan keyin — «t»",
+"b"
+],
+"b": [
+"want[id]",
+"t, d dan keyin — «id»",
+"r"
+]
+},
+"say": "Talaffuz: -ed uch xil o'qiladi. **worked, stopped** — «t». **played, lived** — «d». **t** va **d** dan keyin esa — «id»: **wanted, needed, visited**. Eshiting va takrorlang!"
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: o'tgan zamon — **-ed**, hamma uchun bir xil: I worked, he worked. **-e → -d**: lived. **undosh + y → -ied**: studied. **stop → stopped**. Signal: yesterday, last week, ago. Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+970401,
+"I worked yesterday.",
+"Kecha ishladim.",
+"💼",
+"work → worked",
+[
+"I work yesterday.",
+"I workt yesterday."
+]
+],
+[
+970402,
+"She played tennis.",
+"U tennis o'ynadi.",
+"🎾",
+"play → played",
+[
+"She plaied tennis.",
+"She playd tennis."
+]
+],
+[
+970403,
+"We lived in Bukhara.",
+"Biz Buxoroda yashadik.",
+"🕌",
+"live → lived",
+[
+"We liveed in Bukhara.",
+"We live in Bukhara last year."
+]
+],
+[
+970404,
+"He studied English last year.",
+"U o'tgan yili ingliz tilini o'rgandi.",
+"📘",
+"study → studied",
+[
+"He studyed English last year.",
+"He studys English last year."
+]
+],
+[
+970405,
+"The bus stopped.",
+"Avtobus to'xtadi.",
+"🚌",
+"stop → stopped",
+[
+"The bus stoped.",
+"The bus stopt."
+]
+],
+[
+970406,
+"I called my mother.",
+"Onamga qo'ng'iroq qildim.",
+"📞",
+"call → called",
+[
+"I call my mother yesterday.",
+"I calld my mother."
+]
+],
+[
+970407,
+"They watched a film last night.",
+"Kecha kechqurun film ko'rishdi.",
+"🎬",
+"watch → watched",
+[
+"They watch a film last night.",
+"They watchd a film last night."
+]
+],
+[
+970408,
+"I wanted to sleep.",
+"Uxlashni xohladim.",
+"😴",
+"want → wanted (id)",
+[
+"I want to sleep yesterday.",
+"I wantd to sleep."
+]
+],
+[
+970409,
+"She visited her grandmother.",
+"U buvisini ziyorat qildi.",
+"👵",
+"visit → visited",
+[
+"She visit her grandmother yesterday.",
+"She visitted her grandmother."
+]
+],
+[
+970410,
+"It rained two days ago.",
+"Ikki kun oldin yomg'ir yog'di.",
+"🌧️",
+"rain → rained",
+[
+"It rain two days ago.",
+"It rainned two days ago."
+]
+],
+[
+970411,
+"I tried to help him.",
+"Unga yordam berishga harakat qildim.",
+"🤝",
+"try → tried",
+[
+"I tryed to help him.",
+"I try to help him yesterday."
+]
+],
+[
+970412,
+"We danced all night.",
+"Tun bo'yi raqs tushdik.",
+"💃",
+"dance → danced",
+[
+"We danceed all night.",
+"We dance all night yesterday."
+]
+]
+],
+"q": [
+[
+"I ___ yesterday. (work)",
+"worked",
+"work",
+"workt",
+"+ ed",
+"I worked yesterday.",
+"Kecha ishladim."
+],
+[
+"She ___ tennis. (play)",
+"played",
+"plaied",
+"playd",
+"unli + y → ed",
+"She played tennis.",
+"Tennis o'ynadi."
+],
+[
+"We ___ in Bukhara. (live)",
+"lived",
+"liveed",
+"lives",
+"-e → d",
+"We lived in Bukhara.",
+"Buxoroda yashadik."
+],
+[
+"He ___ English. (study)",
+"studied",
+"studyed",
+"studys",
+"y → ied",
+"He studied English.",
+"Ingliz tilini o'rgandi."
+],
+[
+"The bus ___. (stop)",
+"stopped",
+"stoped",
+"stops",
+"pp + ed",
+"The bus stopped.",
+"Avtobus to'xtadi."
+],
+[
+"They ___ a film last night. (watch)",
+"watched",
+"watch",
+"watchd",
+"+ ed",
+"They watched a film last night.",
+"Film ko'rishdi."
+],
+[
+"I ___ to sleep. (want)",
+"wanted",
+"want",
+"wantd",
+"+ ed",
+"I wanted to sleep.",
+"Uxlashni xohladim."
+],
+[
+"It ___ two days ago. (rain)",
+"rained",
+"rain",
+"rainned",
+"+ ed",
+"It rained two days ago.",
+"Yomg'ir yog'di."
+],
+[
+"I ___ to help him. (try)",
+"tried",
+"tryed",
+"try",
+"y → ied",
+"I tried to help him.",
+"Yordam berishga urindim."
+],
+[
+"We ___ all night. (dance)",
+"danced",
+"danceed",
+"dance",
+"-e → d",
+"We danced all night.",
+"Raqs tushdik."
+]
+],
+"bins": [
+[
+"b",
+"➕",
+"+ ed"
+],
+[
+"g",
+"🅴",
+"+ d"
+],
+[
+"y",
+"🔄",
+"y → ied"
+],
+[
+"r",
+"✌️",
+"ikkilanadi + ed"
+]
+],
+"box": [
+[
+"work",
+0,
+"ishlamoq",
+"worked"
+],
+[
+"live",
+1,
+"yashamoq",
+"lived"
+],
+[
+"study",
+2,
+"o'qimoq",
+"studied"
+],
+[
+"stop",
+3,
+"to'xtamoq",
+"stopped"
+],
+[
+"play",
+0,
+"o'ynamoq",
+"played (unli + y)"
+],
+[
+"like",
+1,
+"yoqtirmoq",
+"liked"
+],
+[
+"try",
+2,
+"urinmoq",
+"tried"
+],
+[
+"plan",
+3,
+"rejalashtirmoq",
+"planned"
+],
+[
+"watch",
+0,
+"ko'rmoq",
+"watched"
+],
+[
+"dance",
+1,
+"raqs tushmoq",
+"danced"
+],
+[
+"cry",
+2,
+"yig'lamoq",
+"cried"
+],
+[
+"shop",
+3,
+"xarid qilmoq",
+"shopped"
+],
+[
+"call",
+0,
+"qo'ng'iroq qilmoq",
+"called"
+],
+[
+"move",
+1,
+"ko'chmoq",
+"moved"
+],
+[
+"carry",
+2,
+"ko'tarmoq",
+"carried"
+],
+[
+"drop",
+3,
+"tushirib yubormoq",
+"dropped"
+],
+[
+"visit",
+0,
+"ziyorat qilmoq",
+"visited"
+],
+[
+"close",
+1,
+"yopmoq",
+"closed"
+],
+[
+"marry",
+2,
+"turmush qurmoq",
+"married"
+],
+[
+"stay",
+0,
+"qolmoq",
+"stayed (unli + y)"
+]
+]
 }
 ]
 }
