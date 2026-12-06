@@ -33274,6 +33274,620 @@
 ]
 ]
 ]
+},
+{
+"id": "en-c1-6",
+"lv": "C1",
+"o": 6,
+"t": "Grammatika: So do I, Neither can she — ellipsis",
+"s": "Takrorlamaslik: «Men ham», «U ham emas», «Menimcha, shunday», «Umid qilaman, yo'q»",
+"rule": [
+[
+"g",
+"ijobiy: men ham",
+"So + yordamchi + ega",
+"— I'm tired. — So am I."
+],
+[
+"r",
+"inkor: men ham … emas",
+"Neither / Nor + yordamchi + ega",
+"— I can't swim. — Neither can I."
+],
+[
+"b",
+"fikr: shunday / yo'q",
+"I think so · I hope not · I'm afraid not",
+"— Is it true? — I think so."
+],
+[
+"y",
+"fe'lni takrorlamaslik",
+"I'd like to · He did · I will",
+"— Come with us! — I'd love to."
+]
+],
+"rnote": "Yordamchi fe'lni gapdan olamiz: am → So am I, can't → Neither can I, like (oddiy) → So do I",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "🔁",
+"t": "So do I!"
+},
+"say": "Salom! Lola: «Men qahvani yaxshi ko'raman». Ali: «Men ham!» Lola: «Men ertalab tura olmayman». Ali: «Men ham!» O'zbekchada ikkalasi «men ham». Inglizchada esa ular har xil: **So do I** va **Neither can I**. Tabiiy suhbatning eng muhim qismi — ortiqcha so'zlarni tashlab yuborish!"
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"— I'm tired. — [So am I].",
+"ijobiy: men ham",
+"g"
+],
+"b": [
+"— I like coffee. — [So do I].",
+"oddiy zamon → do",
+"g"
+]
+},
+"say": "Ijobiy gapga «men ham» — **So + yordamchi + ega** (inversiya!): **— I'm tired. — So am I.** **— I can swim. — So can I.** Yordamchi ko'rinmasa — **do/does/did**: **— I like coffee. — So do I.** **— She went home. — So did I.**",
+"ask": {
+"q": "— I've been to London. — «Men ham»",
+"o": [
+"So have I.",
+"So do I.",
+"So I have."
+],
+"ok": "Barakalla! have → So have I.",
+"no": "Gapda have — So have I."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"— I can't swim. — [Neither can I].",
+"inkor: men ham … emas",
+"r"
+],
+"b": [
+"— I don't smoke. — [Neither do I].",
+"oddiy → do",
+"r"
+]
+},
+"say": "Inkor gapga «men ham … emas» — **Neither / Nor + yordamchi + ega**: **— I can't swim. — Neither can I.** — men ham suza olmayman. **— I don't smoke. — Neither do I.** Diqqat: **Neither** dan keyin yordamchi IJOBIY (can, do), chunki inkor neither ning o'zida!",
+"ask": {
+"q": "— I didn't sleep well. — «Men ham (uxlamadim)»",
+"o": [
+"Neither did I.",
+"Neither didn't I.",
+"So didn't I."
+],
+"ok": "Zo'r! Neither did I.",
+"no": "Inkor → Neither + did + I (ijobiy)."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"I think [so].",
+"menimcha, shunday",
+"b"
+],
+[
+"I hope [so] / I hope [not].",
+"umid qilaman, ha / yo'q",
+"b"
+],
+[
+"I'm afraid [not].",
+"afsuski, yo'q",
+"b"
+],
+[
+"I guess [so].",
+"shekilli",
+"b"
+]
+]
+},
+"say": "Butun gapni bitta so'z bilan: **— Is it going to rain? — I think so** — menimcha, shunday. **— Will he be late? — I hope not** — umid qilamanki, yo'q. **— Do you have a room? — I'm afraid not** — afsuski, yo'q. «I think yes», «I hope no» — xato!",
+"ask": {
+"q": "— Is the shop open? — «Afsuski, yo'q»",
+"o": [
+"I'm afraid not.",
+"I'm afraid no.",
+"I'm afraid don't."
+],
+"ok": "Ajoyib! I'm afraid not.",
+"no": "Afsuski yo'q — I'm afraid not."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"— Come with us! — I'd love [to].",
+"to bilan tugaydi",
+"y"
+],
+"b": [
+"— Did you call him? — Yes, I [did].",
+"yordamchi bilan tugaydi",
+"y"
+]
+},
+"say": "Fe'lni takrorlamaslik: **— Come to the party! — I'd love to** (I'd love to come emas). **— Did you lock the door? — Yes, I did.** **— Will you help? — Of course I will.** Ona tili egalari doim shunday gapiradi — qisqa va tabiiy!",
+"ask": {
+"q": "— Would you like to join us? — «Juda xohlardim!»",
+"o": [
+"I'd love to!",
+"I'd love!",
+"I'd love it to join!"
+],
+"ok": "Qoyil! I'd love to!",
+"no": "Fe'lsiz — I'd love to!"
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: ijobiy «men ham» — **So + yordamchi + ega**: So am I, So do I. Inkor «men ham emas» — **Neither + yordamchi + ega**: Neither can I. Fikr — **I think so, I hope not, I'm afraid not**. Takrorlamaslik — **I'd love to, Yes, I did**. Endi mashq va tanlov o'yini!"
+}
+],
+"i": [
+[
+921601,
+"— I'm tired. — So am I.",
+"— Charchadim. — Men ham.",
+"😴",
+"am → So am I",
+[
+"— I'm tired. — So do I.",
+"— I'm tired. — So I am."
+]
+],
+[
+921602,
+"— I like coffee. — So do I.",
+"— Qahvani yaxshi ko'raman. — Men ham.",
+"☕",
+"like → So do I",
+[
+"— I like coffee. — So am I.",
+"— I like coffee. — So like I."
+]
+],
+[
+921603,
+"— I can't swim. — Neither can I.",
+"— Suza olmayman. — Men ham.",
+"🏊",
+"can't → Neither can I",
+[
+"— I can't swim. — Neither can't I.",
+"— I can't swim. — So can't I."
+]
+],
+[
+921604,
+"— I don't smoke. — Neither do I.",
+"— Chekmayman. — Men ham.",
+"🚭",
+"don't → Neither do I",
+[
+"— I don't smoke. — Neither don't I.",
+"— I don't smoke. — So don't I."
+]
+],
+[
+921605,
+"— Is it going to rain? — I think so.",
+"— Yomg'ir yog'adimi? — Menimcha, ha.",
+"🌧️",
+"I think so",
+[
+"— Is it going to rain? — I think yes.",
+"— Is it going to rain? — I think it."
+]
+],
+[
+921606,
+"— Will he be late? — I hope not.",
+"— U kechikadimi? — Umid qilamanki, yo'q.",
+"🤞",
+"I hope not",
+[
+"— Will he be late? — I hope no.",
+"— Will he be late? — I don't hope."
+]
+],
+[
+921607,
+"— Do you have a room? — I'm afraid not.",
+"— Xona bormi? — Afsuski, yo'q.",
+"🏨",
+"I'm afraid not",
+[
+"— Do you have a room? — I'm afraid no.",
+"— Do you have a room? — I'm afraid don't."
+]
+],
+[
+921608,
+"— Come to the party! — I'd love to.",
+"— Ziyofatga kel! — Jon deb!",
+"🎉",
+"I'd love to",
+[
+"— Come to the party! — I'd love.",
+"— Come to the party! — I'd love it."
+]
+],
+[
+921609,
+"— I've been to London. — So have I.",
+"— Londonda bo'lganman. — Men ham.",
+"🇬🇧",
+"have → So have I",
+[
+"— I've been to London. — So do I.",
+"— I've been to London. — So I have."
+]
+],
+[
+921610,
+"— I didn't sleep well. — Neither did I.",
+"— Yaxshi uxlamadim. — Men ham.",
+"🛌",
+"didn't → Neither did I",
+[
+"— I didn't sleep well. — Neither didn't I.",
+"— I didn't sleep well. — So didn't I."
+]
+],
+[
+921611,
+"— Did you lock the door? — Yes, I did.",
+"— Eshikni qulfladingmi? — Ha, qulfladim.",
+"🔐",
+"Yes, I did",
+[
+"— Did you lock the door? — Yes, I locked.",
+"— Did you lock the door? — Yes, I did lock it did."
+]
+],
+[
+921612,
+"— She'll come. — So will her brother.",
+"— U keladi. — Akasi ham.",
+"👫",
+"will → So will",
+[
+"— She'll come. — So does her brother.",
+"— She'll come. — So her brother will."
+]
+]
+],
+"q": [
+[
+"— I'm tired. — So ___ I.",
+"am",
+"do",
+"have",
+"am → So am",
+"So am I.",
+"Men ham."
+],
+[
+"— I like coffee. — So ___ I.",
+"do",
+"am",
+"like",
+"like → do",
+"So do I.",
+"Men ham."
+],
+[
+"— I can't swim. — Neither ___ I.",
+"can",
+"can't",
+"do",
+"can't → Neither can",
+"Neither can I.",
+"Men ham suza olmayman."
+],
+[
+"— I don't smoke. — ___ do I.",
+"Neither",
+"So",
+"Either",
+"inkor → Neither",
+"Neither do I.",
+"Men ham chekmayman."
+],
+[
+"— Is it going to rain? — I think ___.",
+"so",
+"yes",
+"it",
+"I think so",
+"I think so.",
+"Menimcha, ha."
+],
+[
+"— Will he be late? — I hope ___.",
+"not",
+"no",
+"don't",
+"I hope not",
+"I hope not.",
+"Yo'q deb umid qilaman."
+],
+[
+"— Do you have a room? — I'm afraid ___.",
+"not",
+"no",
+"don't",
+"I'm afraid not",
+"I'm afraid not.",
+"Afsuski, yo'q."
+],
+[
+"— Come to the party! — I'd love ___.",
+"to",
+"it",
+"—",
+"I'd love to",
+"I'd love to.",
+"Jon deb!"
+],
+[
+"— I've been to London. — So ___ I.",
+"have",
+"do",
+"am",
+"have → So have",
+"So have I.",
+"Men ham."
+],
+[
+"— I didn't sleep well. — Neither ___ I.",
+"did",
+"didn't",
+"do",
+"didn't → Neither did",
+"Neither did I.",
+"Men ham."
+]
+],
+"box": [
+[
+"I'm tired. — … (men ham)",
+0,
+"am",
+"So am I",
+[
+"So am I",
+"So do I",
+"Neither am I"
+]
+],
+[
+"I like tea. — … (men ham)",
+0,
+"oddiy",
+"So do I",
+[
+"So do I",
+"So am I",
+"So like I"
+]
+],
+[
+"I can't swim. — … (men ham)",
+0,
+"can't",
+"Neither can I",
+[
+"Neither can I",
+"Neither can't I",
+"So can't I"
+]
+],
+[
+"I don't smoke. — …",
+0,
+"don't",
+"Neither do I",
+[
+"Neither do I",
+"Neither don't I",
+"So don't I"
+]
+],
+[
+"Will it rain? — … (menimcha, ha)",
+0,
+"fikr",
+"I think so",
+[
+"I think so",
+"I think yes",
+"I think it"
+]
+],
+[
+"Will he be late? — … (umid, yo'q)",
+0,
+"fikr",
+"I hope not",
+[
+"I hope not",
+"I hope no",
+"I don't hope"
+]
+],
+[
+"Any rooms? — … (afsuski yo'q)",
+0,
+"fikr",
+"I'm afraid not",
+[
+"I'm afraid not",
+"I'm afraid no",
+"I'm not afraid"
+]
+],
+[
+"Join us! — … (jon deb)",
+0,
+"takrorlamaslik",
+"I'd love to",
+[
+"I'd love to",
+"I'd love",
+"I'd love it"
+]
+],
+[
+"I've been there. — … (men ham)",
+0,
+"have",
+"So have I",
+[
+"So have I",
+"So do I",
+"So am I"
+]
+],
+[
+"I didn't sleep. — … (men ham)",
+0,
+"didn't",
+"Neither did I",
+[
+"Neither did I",
+"Neither didn't I",
+"So didn't I"
+]
+],
+[
+"Did you call? — Yes, I …",
+0,
+"takrorlamaslik",
+"did",
+[
+"did",
+"called",
+"do"
+]
+],
+[
+"She'll come. — … her brother",
+0,
+"will",
+"So will",
+[
+"So will",
+"So does",
+"So is"
+]
+],
+[
+"I was late. — … (men ham)",
+0,
+"was",
+"So was I",
+[
+"So was I",
+"So did I",
+"So were I"
+]
+],
+[
+"I haven't seen it. — …",
+0,
+"haven't",
+"Neither have I",
+[
+"Neither have I",
+"Neither haven't I",
+"So haven't I"
+]
+],
+[
+"Is he coming? — … (shekilli)",
+0,
+"fikr",
+"I guess so",
+[
+"I guess so",
+"I guess yes",
+"I guess it"
+]
+],
+[
+"Will you help? — Of course I …",
+0,
+"takrorlamaslik",
+"will",
+[
+"will",
+"help",
+"do"
+]
+],
+[
+"My sister loves cats. — … my brother",
+0,
+"oddiy",
+"So does",
+[
+"So does",
+"So do",
+"So is"
+]
+],
+[
+"We can't come. — … they",
+0,
+"can't",
+"Neither can",
+[
+"Neither can",
+"So can't",
+"Neither can't"
+]
+],
+[
+"I'm not hungry. — … (men ham)",
+0,
+"am not",
+"Neither am I",
+[
+"Neither am I",
+"Neither do I",
+"So am not I"
+]
+],
+[
+"Can you drive? — Yes, I …",
+0,
+"takrorlamaslik",
+"can",
+[
+"can",
+"drive",
+"do"
+]
+]
+]
 }
 ]
 }
