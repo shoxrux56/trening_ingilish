@@ -26447,6 +26447,610 @@
 "will have decided"
 ]
 ]
+},
+{
+"id": "en-b2-10",
+"lv": "B2",
+"o": 10,
+"t": "Grammatika: My brother, who lives in London, …",
+"s": "Qo'shimcha izohli gaplar: vergul bilan ajratilgan who/which. «Londonda yashaydigan akam (bitta akam bor)…»",
+"rule": [
+[
+"b",
+"aniqlovchi (qaysi biri?) — vergulsiz",
+"the man who helped me",
+"My brother who lives in London… (bir nechta aka)"
+],
+[
+"r",
+"qo'shimcha ma'lumot — vergul bilan",
+", who … ,",
+"My brother, who lives in London, … (bitta aka)"
+],
+[
+"y",
+"vergulli gapda that YO'Q",
+", which … (that ✗)",
+"Tashkent, which is big, …"
+],
+[
+"g",
+"butun gapga izoh",
+", which …",
+"He passed, which surprised everyone."
+]
+],
+"rnote": "Vergul = «aytgancha, qo'shimcha ma'lumot». Olib tashlasa ham gap tushunarli qoladi",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "📝",
+"t": ", who …,"
+},
+"say": "Salom! B1 da **who, which, that** ni o'rgandik. Endi nozik joy — vergul! Ikki gapni solishtiring: «Londonda yashaydigan akam» — bir nechta akam bor, men Londondagisi haqida. Va «Akam — aytgancha, u Londonda yashaydi — …» — akam bitta. Inglizchada bu farqni vergul ko'rsatadi!"
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"My brother who lives in London…",
+"vergulsiz: qaysi aka? (bir nechta)",
+"b"
+],
+"b": [
+"My brother, who lives in London, …",
+"vergul: aytgancha (bitta aka)",
+"r"
+]
+},
+"say": "Vergulsiz — aniqlovchi, qaysi birini ajratadi: **My brother who lives in London is a doctor** — (bir nechta akam bor) Londondagisi — shifokor. Vergul bilan — qo'shimcha ma'lumot: **My brother, who lives in London, is a doctor** — akam (bitta), aytgancha Londonda yashaydi, shifokor.",
+"ask": {
+"q": "Toshkent bitta: «Toshkent, aytgancha, juda katta shahar, — poytaxt»",
+"o": [
+"Tashkent, which is very big, is the capital.",
+"Tashkent which is very big is the capital.",
+"Tashkent, that is very big, is the capital."
+],
+"ok": "Barakalla! Bitta Toshkent — vergul bilan.",
+"no": "Toshkent bitta — qo'shimcha ma'lumot vergul bilan: , which …,"
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+", [which] is big,",
+"vergulli — which",
+"g"
+],
+"b": [
+", that is big, ✗",
+"vergulli gapda that ishlatilmaydi",
+"r"
+]
+},
+"say": "Muhim qoida: vergulli gapda **that** ishlatilmaydi! Faqat **who** (odam) va **which** (narsa): **My car, which I bought last year, is red**. **Ali, who is my best friend, lives here**. «Ali, that is my friend» — xato!",
+"ask": {
+"q": "«Mashinam, uni o'tgan yili olganman, qizil»",
+"o": [
+"My car, which I bought last year, is red.",
+"My car, that I bought last year, is red.",
+"My car, who I bought last year, is red."
+],
+"ok": "Zo'r! Vergul + which.",
+"no": "Vergulli gapda — which (that emas)."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"He passed the exam,",
+"u imtihondan o'tdi,",
+"b"
+],
+"b": [
+"[which] surprised everyone.",
+"bu esa hammani hayratga soldi",
+"y"
+]
+},
+"say": "Butun gapga izoh — **, which**: **He passed the exam, which surprised everyone** — u imtihondan o'tdi, bu esa hammani hayron qoldirdi. **It rained all day, which was annoying** — kun bo'yi yomg'ir yog'di, bu jonga tegdi. O'zbekchadagi **«bu esa…»**!",
+"ask": {
+"q": "«U kechikdi, bu esa boshliqni jahlini chiqardi»?",
+"o": [
+"He was late, which made the boss angry.",
+"He was late, that made the boss angry.",
+"He was late, who made the boss angry."
+],
+"ok": "Ajoyib! Butun gapga — , which.",
+"no": "Butun gapga izoh — , which."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"Mr Brown, [whose] son is a pilot, …",
+"o'g'li uchuvchi bo'lgan janob Braun",
+"g"
+],
+[
+"Samarkand, [where] I was born, …",
+"men tug'ilgan Samarqand",
+"g"
+]
+]
+},
+"say": "Yana ikkita: **whose** — kimning: **Mr Brown, whose son is a pilot, lives next door** — o'g'li uchuvchi bo'lgan janob Braun qo'shnimiz. **where** — joy: **Samarkand, where I was born, is beautiful** — men tug'ilgan Samarqand chiroyli.",
+"ask": {
+"q": "«Onasi shifokor bo'lgan Lola…»",
+"o": [
+"Lola, whose mother is a doctor, …",
+"Lola, who mother is a doctor, …",
+"Lola, which mother is a doctor, …"
+],
+"ok": "Qoyil! Kimning — whose.",
+"no": "Kimning — whose: Lola, whose mother…"
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: vergulsiz — qaysi biri (aniqlovchi). Vergul bilan — qo'shimcha ma'lumot: **, who …,** / **, which …,**. Vergulli gapda **that** yo'q! Butun gapga — **, which**. **whose** — kimning, **where** — joy. Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+991001,
+"My brother, who lives in London, is a doctor.",
+"Akam (u Londonda yashaydi) shifokor.",
+"👨‍⚕️",
+"bitta aka → vergul",
+[
+"My brother, that lives in London, is a doctor.",
+"My brother, which lives in London, is a doctor."
+]
+],
+[
+991002,
+"Tashkent, which is very big, is the capital.",
+"Toshkent, juda katta shahar, — poytaxt.",
+"🏙️",
+", which",
+[
+"Tashkent, that is very big, is the capital.",
+"Tashkent, who is very big, is the capital."
+]
+],
+[
+991003,
+"He passed the exam, which surprised everyone.",
+"U imtihondan o'tdi, bu esa hammani hayratga soldi.",
+"😲",
+"butun gapga → , which",
+[
+"He passed the exam, that surprised everyone.",
+"He passed the exam, what surprised everyone."
+]
+],
+[
+991004,
+"My car, which I bought last year, is red.",
+"Mashinam (o'tgan yili olganman) qizil.",
+"🚗",
+", which",
+[
+"My car, that I bought last year, is red.",
+"My car, who I bought last year, is red."
+]
+],
+[
+991005,
+"Ali, who is my best friend, lives here.",
+"Ali, mening eng yaqin do'stim, shu yerda yashaydi.",
+"🤝",
+", who",
+[
+"Ali, that is my best friend, lives here.",
+"Ali, which is my best friend, lives here."
+]
+],
+[
+991006,
+"Mr Brown, whose son is a pilot, lives next door.",
+"O'g'li uchuvchi bo'lgan janob Braun qo'shnimiz.",
+"✈️",
+", whose",
+[
+"Mr Brown, who son is a pilot, lives next door.",
+"Mr Brown, which son is a pilot, lives next door."
+]
+],
+[
+991007,
+"Samarkand, where I was born, is beautiful.",
+"Men tug'ilgan Samarqand chiroyli.",
+"🕌",
+", where",
+[
+"Samarkand, which I was born, is beautiful.",
+"Samarkand, that I was born, is beautiful."
+]
+],
+[
+991008,
+"It rained all day, which was annoying.",
+"Kun bo'yi yomg'ir yog'di, bu jonga tegdi.",
+"🌧️",
+"butun gapga",
+[
+"It rained all day, that was annoying.",
+"It rained all day, who was annoying."
+]
+],
+[
+991009,
+"He was late, which made the boss angry.",
+"U kechikdi, bu boshliqning jahlini chiqardi.",
+"😠",
+", which",
+[
+"He was late, that made the boss angry.",
+"He was late, what made the boss angry."
+]
+],
+[
+991010,
+"The film that we saw was boring.",
+"Biz ko'rgan film zerikarli edi.",
+"🎬",
+"aniqlovchi → vergulsiz",
+[
+"The film, that we saw, was boring.",
+"The film, who we saw, was boring."
+]
+],
+[
+991011,
+"Lola, whose mother is a doctor, wants to study medicine.",
+"Onasi shifokor bo'lgan Lola tibbiyotni o'qimoqchi.",
+"👩‍⚕️",
+", whose",
+[
+"Lola, who mother is a doctor, wants to study medicine.",
+"Lola, which mother is a doctor, wants to study medicine."
+]
+],
+[
+991012,
+"The Amazon, which is in South America, is huge.",
+"Janubiy Amerikadagi Amazonka ulkan.",
+"🌊",
+", which",
+[
+"The Amazon, that is in South America, is huge.",
+"The Amazon, where is in South America, is huge."
+]
+]
+],
+"q": [
+[
+"My brother, ___ lives in London, is a doctor.",
+"who",
+"that",
+"which",
+"odam, vergul → who",
+"My brother, who lives in London, is a doctor.",
+"Akam, Londonda yashaydi."
+],
+[
+"Tashkent, ___ is very big, is the capital.",
+"which",
+"that",
+"who",
+"narsa, vergul → which",
+"Tashkent, which is very big, is the capital.",
+"Toshkent, juda katta."
+],
+[
+"He passed the exam, ___ surprised everyone.",
+"which",
+"that",
+"what",
+"butun gap → which",
+"He passed the exam, which surprised everyone.",
+"Bu hammani hayratga soldi."
+],
+[
+"My car, ___ I bought last year, is red.",
+"which",
+"that",
+"who",
+"vergul → which",
+"My car, which I bought last year, is red.",
+"Mashinam qizil."
+],
+[
+"Mr Brown, ___ son is a pilot, lives next door.",
+"whose",
+"who",
+"which",
+"kimning → whose",
+"Mr Brown, whose son is a pilot, lives next door.",
+"O'g'li uchuvchi."
+],
+[
+"Samarkand, ___ I was born, is beautiful.",
+"where",
+"which",
+"that",
+"joy → where",
+"Samarkand, where I was born, is beautiful.",
+"Tug'ilgan joyim."
+],
+[
+"It rained all day, ___ was annoying.",
+"which",
+"that",
+"who",
+"butun gap → which",
+"It rained all day, which was annoying.",
+"Jonga tegdi."
+],
+[
+"Ali, ___ is my best friend, lives here.",
+"who",
+"that",
+"which",
+"odam, vergul → who",
+"Ali, who is my best friend, lives here.",
+"Ali, do'stim."
+],
+[
+"Lola, ___ mother is a doctor, …",
+"whose",
+"who",
+"which",
+"kimning → whose",
+"Lola, whose mother is a doctor, …",
+"Onasi shifokor."
+],
+[
+"He was late, ___ made the boss angry.",
+"which",
+"that",
+"what",
+"butun gap → which",
+"He was late, which made the boss angry.",
+"Jahlini chiqardi."
+]
+],
+"box": [
+[
+"My mother, … is a teacher, …",
+0,
+"odam, vergul",
+"who",
+[
+"who",
+"that",
+"which"
+]
+],
+[
+"Tashkent, … is big, …",
+0,
+"narsa, vergul",
+"which",
+[
+"which",
+"that",
+"who"
+]
+],
+[
+"He won, … surprised us.",
+0,
+"butun gap",
+"which",
+[
+"which",
+"that",
+"what"
+]
+],
+[
+"Mr Brown, … son is a pilot, …",
+0,
+"kimning",
+"whose",
+[
+"whose",
+"who",
+"which"
+]
+],
+[
+"Bukhara, … I grew up, …",
+0,
+"joy",
+"where",
+[
+"where",
+"which",
+"that"
+]
+],
+[
+"My phone, … is new, …",
+0,
+"narsa, vergul",
+"which",
+[
+"which",
+"that",
+"who"
+]
+],
+[
+"Ali, … I've known for years, …",
+0,
+"odam, vergul",
+"who",
+[
+"who",
+"that",
+"which"
+]
+],
+[
+"It snowed, … was lovely.",
+0,
+"butun gap",
+"which",
+[
+"which",
+"that",
+"who"
+]
+],
+[
+"Lola, … father is rich, …",
+0,
+"kimning",
+"whose",
+[
+"whose",
+"who",
+"which"
+]
+],
+[
+"The Nile, … is in Africa, …",
+0,
+"narsa, vergul",
+"which",
+[
+"which",
+"that",
+"where"
+]
+],
+[
+"My boss, … is very strict, …",
+0,
+"odam, vergul",
+"who",
+[
+"who",
+"that",
+"which"
+]
+],
+[
+"She smiled, … made me happy.",
+0,
+"butun gap",
+"which",
+[
+"which",
+"that",
+"what"
+]
+],
+[
+"London, … my brother lives, …",
+0,
+"joy",
+"where",
+[
+"where",
+"which",
+"that"
+]
+],
+[
+"Our teacher, … car is red, …",
+0,
+"kimning",
+"whose",
+[
+"whose",
+"who",
+"which"
+]
+],
+[
+"This book, … I love, …",
+0,
+"narsa, vergul",
+"which",
+[
+"which",
+"that",
+"who"
+]
+],
+[
+"My grandma, … is 90, …",
+0,
+"odam, vergul",
+"who",
+[
+"who",
+"that",
+"which"
+]
+],
+[
+"He lied, … was a big mistake.",
+0,
+"butun gap",
+"which",
+[
+"which",
+"that",
+"who"
+]
+],
+[
+"Paris, … we met, …",
+0,
+"joy",
+"where",
+[
+"where",
+"which",
+"that"
+]
+],
+[
+"Sardor, … sister I know, …",
+0,
+"kimning",
+"whose",
+[
+"whose",
+"who",
+"which"
+]
+],
+[
+"My dog, … is old, …",
+0,
+"hayvon, vergul",
+"which",
+[
+"which",
+"that",
+"whose"
+]
+]
+]
 }
 ]
 }
