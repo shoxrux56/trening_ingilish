@@ -32051,6 +32051,620 @@
 "Having met"
 ]
 ]
+},
+{
+"id": "en-c1-4",
+"lv": "C1",
+"o": 4,
+"t": "Grammatika: I suggest that he be… — subjunctive",
+"s": "Rasmiy talab va tavsiya: «U kelishi shart», «Uning dam olishini tavsiya qilaman», «Muhimi — hamma bo'lishi»",
+"rule": [
+[
+"b",
+"talab/tavsiya fe'llari + that + toza fe'l",
+"suggest · recommend · insist · demand + that he go",
+"I suggest that he go home."
+],
+[
+"r",
+"-s YO'Q, be — doim be",
+"that she be · that he come",
+"It's vital that he be on time."
+],
+[
+"y",
+"muhim/shart iboralari",
+"It is essential / important / vital that …",
+"It is essential that everyone attend."
+],
+[
+"g",
+"inkor: not + toza fe'l",
+"that he not be late",
+"I insist that he not leave."
+]
+],
+"rnote": "Bu rasmiy amerika va akademik ingliz tili. Britaniyada og'zaki: I suggest that he should go — ham to'g'ri",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "⚖️",
+"t": "I insist that he…"
+},
+"say": "Salom! Shifokor rasmiy xatda yozdi: «I recommend that the patient rest for a week» — bemorning bir hafta dam olishini tavsiya qilaman. Qarang: **the patient rests** emas, **the patient rest**! -s yo'q. Bu — **subjunctive**, rasmiy talab va tavsiyalarning maxsus shakli. C1 imtihonlarining sevimli mavzusi!"
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"He [goes] home.",
+"oddiy gap: -s bor",
+"b"
+],
+"b": [
+"I suggest that he [go] home.",
+"subjunctive: toza fe'l!",
+"r"
+]
+},
+"say": "Talab, tavsiya, taklif fe'llaridan keyin — **that + ega + toza fe'l** (hech qanday -s, hech qanday zamon): **I suggest that he go home** — uyga ketishini taklif qilaman. **The doctor recommended that she rest** — shifokor uning dam olishini tavsiya qildi. O'tgan zamonda ham — toza fe'l!",
+"ask": {
+"q": "«Men uning qayta tekshirishini talab qilaman»",
+"o": [
+"I demand that he check it again.",
+"I demand that he checks it again.",
+"I demand that he checked it again."
+],
+"ok": "Barakalla! demand that he check.",
+"no": "demand + that + toza fe'l: check."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"He [is] on time.",
+"oddiy",
+"b"
+],
+"b": [
+"It's vital that he [be] on time.",
+"be — o'zgarmaydi",
+"y"
+]
+},
+"say": "**be** — hamma shaxsda **be** bo'lib qoladi: **It's vital that he be on time** — uning vaqtida bo'lishi juda muhim. **The judge ordered that the prisoner be released** — sudya mahbusni ozod qilishni buyurdi. **is, are, was** emas — faqat **be**!",
+"ask": {
+"q": "«Hamma tayyor bo'lishi zarur»",
+"o": [
+"It's essential that everyone be ready.",
+"It's essential that everyone is being ready.",
+"It's essential that everyone are ready."
+],
+"ok": "Zo'r! that everyone be.",
+"no": "Subjunctive — be: that everyone be ready."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"It is [essential] that…",
+"zarur",
+"g"
+],
+[
+"It is [important] that…",
+"muhim",
+"g"
+],
+[
+"It is [vital] that…",
+"hayotiy muhim",
+"g"
+],
+[
+"It is [necessary] that…",
+"kerak",
+"g"
+]
+]
+},
+"say": "Iboralar: **It is essential / important / vital / necessary / crucial that + toza fe'l**: **It is important that every student attend the meeting** — har bir talabaning yig'ilishga kelishi muhim. Rasmiy xat, qoidalar, shartnomalar tili!",
+"ask": {
+"q": "«Bemorning yaxshi ovqatlanishi muhim»",
+"o": [
+"It is important that the patient eat well.",
+"It is important that the patient eats well.",
+"It is important that the patient ate well."
+],
+"ok": "Ajoyib! that the patient eat.",
+"no": "It is important that + toza: eat."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"I insist that he [not] leave.",
+"inkor: not + toza fe'l",
+"r"
+],
+"b": [
+"…he doesn't leave ✗",
+"subjunctive da do yo'q",
+"b"
+]
+},
+"say": "Inkor — oddiy **not**, **do/does** siz: **I insist that he not leave** — uning ketmasligini talab qilaman. **We recommend that you not drive at night** — kechasi haydamaslikni tavsiya qilamiz. Britaniyada og'zaki: **…that he should not leave** — ham to'g'ri.",
+"ask": {
+"q": "«Uning kechikmasligini so'rayman» (rasmiy)",
+"o": [
+"I request that he not be late.",
+"I request that he doesn't be late.",
+"I request that he isn't late."
+],
+"ok": "Qoyil! not be late.",
+"no": "Subjunctive inkori — not be."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: **suggest, recommend, insist, demand, request + that + toza fe'l** — -s yo'q, zamon yo'q: that he go. **be** — doim be: that she be. **It is essential/important/vital that + toza fe'l**. Inkor — **not + fe'l**. Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+921401,
+"I suggest that he go home.",
+"Uning uyga ketishini taklif qilaman.",
+"🏠",
+"suggest that + toza",
+[
+"I suggest that he goes home.",
+"I suggest that he went home."
+]
+],
+[
+921402,
+"The doctor recommended that she rest.",
+"Shifokor uning dam olishini tavsiya qildi.",
+"🩺",
+"recommended that + rest",
+[
+"The doctor recommended that she rests.",
+"The doctor recommended that she rested."
+]
+],
+[
+921403,
+"It's vital that he be on time.",
+"Uning vaqtida bo'lishi juda muhim.",
+"⏰",
+"be — o'zgarmaydi",
+[
+"It's vital that he is on time.",
+"It's vital that he was on time."
+]
+],
+[
+921404,
+"I insist that he not leave.",
+"Uning ketmasligini talab qilaman.",
+"✋",
+"not + toza",
+[
+"I insist that he doesn't leave.",
+"I insist that he not leaves."
+]
+],
+[
+921405,
+"It is essential that everyone attend.",
+"Hammaning qatnashishi zarur.",
+"👥",
+"essential that + toza",
+[
+"It is essential that everyone attends.",
+"It is essential that everyone attended."
+]
+],
+[
+921406,
+"The judge ordered that he be released.",
+"Sudya uni ozod qilishni buyurdi.",
+"⚖️",
+"be + V3",
+[
+"The judge ordered that he was released.",
+"The judge ordered that he is released."
+]
+],
+[
+921407,
+"I demand that he check it again.",
+"Uning qayta tekshirishini talab qilaman.",
+"🔍",
+"demand that + toza",
+[
+"I demand that he checks it again.",
+"I demand that he checked it again."
+]
+],
+[
+921408,
+"It is important that the patient eat well.",
+"Bemorning yaxshi ovqatlanishi muhim.",
+"🥗",
+"important that + toza",
+[
+"It is important that the patient eats well.",
+"It is important that the patient ate well."
+]
+],
+[
+921409,
+"We recommend that you not drive at night.",
+"Kechasi haydamasligingizni tavsiya qilamiz.",
+"🌙",
+"not + drive",
+[
+"We recommend that you don't drive at night.",
+"We recommend that you not drives at night."
+]
+],
+[
+921410,
+"She requested that the meeting be postponed.",
+"U yig'ilishni kechiktirishni so'radi.",
+"📅",
+"be + postponed",
+[
+"She requested that the meeting is postponed.",
+"She requested that the meeting was postponed."
+]
+],
+[
+921411,
+"It's necessary that he sign the contract.",
+"Uning shartnomaga imzo qo'yishi kerak.",
+"✍️",
+"necessary that + toza",
+[
+"It's necessary that he signs the contract.",
+"It's necessary that he signed the contract."
+]
+],
+[
+921412,
+"They proposed that the law be changed.",
+"Ular qonunni o'zgartirishni taklif qilishdi.",
+"📜",
+"be + changed",
+[
+"They proposed that the law is changed.",
+"They proposed that the law was changed."
+]
+]
+],
+"q": [
+[
+"I suggest that he ___ home.",
+"go",
+"goes",
+"went",
+"toza fe'l",
+"I suggest that he go home.",
+"Ketishini taklif qilaman."
+],
+[
+"The doctor recommended that she ___.",
+"rest",
+"rests",
+"rested",
+"toza fe'l",
+"The doctor recommended that she rest.",
+"Dam olishini."
+],
+[
+"It's vital that he ___ on time.",
+"be",
+"is",
+"was",
+"be o'zgarmaydi",
+"It's vital that he be on time.",
+"Vaqtida bo'lishi."
+],
+[
+"I insist that he ___ leave.",
+"not",
+"doesn't",
+"don't",
+"not + toza",
+"I insist that he not leave.",
+"Ketmasligini."
+],
+[
+"It is essential that everyone ___.",
+"attend",
+"attends",
+"attended",
+"toza fe'l",
+"It is essential that everyone attend.",
+"Qatnashishi zarur."
+],
+[
+"The judge ordered that he ___ released.",
+"be",
+"was",
+"is",
+"be + V3",
+"The judge ordered that he be released.",
+"Ozod qilishni."
+],
+[
+"I demand that he ___ it again.",
+"check",
+"checks",
+"checked",
+"toza fe'l",
+"I demand that he check it again.",
+"Tekshirishini."
+],
+[
+"It is important that the patient ___ well.",
+"eat",
+"eats",
+"ate",
+"toza fe'l",
+"It is important that the patient eat well.",
+"Ovqatlanishi."
+],
+[
+"She requested that the meeting ___ postponed.",
+"be",
+"is",
+"was",
+"be + V3",
+"She requested that the meeting be postponed.",
+"Kechiktirishni."
+],
+[
+"It's necessary that he ___ the contract.",
+"sign",
+"signs",
+"signed",
+"toza fe'l",
+"It's necessary that he sign the contract.",
+"Imzo qo'yishi."
+]
+],
+"box": [
+[
+"I suggest that he … (go)",
+0,
+"toza",
+"go",
+[
+"go",
+"goes",
+"went"
+]
+],
+[
+"recommended that she … (rest)",
+0,
+"toza",
+"rest",
+[
+"rest",
+"rests",
+"rested"
+]
+],
+[
+"It's vital that he … on time",
+0,
+"be",
+"be",
+[
+"be",
+"is",
+"was"
+]
+],
+[
+"I insist that he … leave",
+0,
+"inkor",
+"not",
+[
+"not",
+"doesn't",
+"don't"
+]
+],
+[
+"essential that everyone … (attend)",
+0,
+"toza",
+"attend",
+[
+"attend",
+"attends",
+"attended"
+]
+],
+[
+"ordered that he … released",
+0,
+"be",
+"be",
+[
+"be",
+"was",
+"is"
+]
+],
+[
+"I demand that he … (check)",
+0,
+"toza",
+"check",
+[
+"check",
+"checks",
+"checked"
+]
+],
+[
+"important that she … well (eat)",
+0,
+"toza",
+"eat",
+[
+"eat",
+"eats",
+"ate"
+]
+],
+[
+"recommend that you … drive at night",
+0,
+"inkor",
+"not",
+[
+"not",
+"don't",
+"won't"
+]
+],
+[
+"requested that the meeting … postponed",
+0,
+"be",
+"be",
+[
+"be",
+"is",
+"was"
+]
+],
+[
+"necessary that he … (sign)",
+0,
+"toza",
+"sign",
+[
+"sign",
+"signs",
+"signed"
+]
+],
+[
+"proposed that the law … changed",
+0,
+"be",
+"be",
+[
+"be",
+"is",
+"was"
+]
+],
+[
+"The teacher insisted that Ali … (apologise)",
+0,
+"toza",
+"apologise",
+[
+"apologise",
+"apologises",
+"apologised"
+]
+],
+[
+"crucial that she … informed",
+0,
+"be",
+"be",
+[
+"be",
+"is",
+"was"
+]
+],
+[
+"I propose that we … now (start)",
+0,
+"toza",
+"start",
+[
+"start",
+"starts",
+"started"
+]
+],
+[
+"It's vital that he … smoke",
+0,
+"inkor",
+"not",
+[
+"not",
+"doesn't",
+"won't"
+]
+],
+[
+"They demanded that the manager … (resign)",
+0,
+"toza",
+"resign",
+[
+"resign",
+"resigns",
+"resigned"
+]
+],
+[
+"essential that the room … cleaned",
+0,
+"be",
+"be",
+[
+"be",
+"is",
+"was"
+]
+],
+[
+"I suggest that she … a doctor (see)",
+0,
+"toza",
+"see",
+[
+"see",
+"sees",
+"saw"
+]
+],
+[
+"It's important that you … (listen)",
+0,
+"toza",
+"listen",
+[
+"listen",
+"listens",
+"listened"
+]
+]
+]
 }
 ]
 }
