@@ -15570,6 +15570,522 @@
 "opened"
 ]
 ]
+},
+{
+"id": "en-b1-7",
+"lv": "B1",
+"o": 7,
+"t": "Grammatika: If it rains, I will stay",
+"s": "1-shart gap (real): «Yomg'ir yog'sa, uyda qolaman», «Vaqting bo'lsa, qo'ng'iroq qil»",
+"rule": [
+[
+"b",
+"If + hozirgi zamon",
+"If it rains…",
+"If you study…"
+],
+[
+"r",
+"…, will + fe'l",
+"…I will stay home.",
+"…you will pass."
+],
+[
+"y",
+"If qismida will YO'Q!",
+"If it will rain ✗",
+"If it rains ✓"
+],
+[
+"g",
+"unless = if … not",
+"unless you hurry",
+"You'll be late unless you hurry."
+]
+],
+"rnote": "O'zbekcha -sa: «yog'sa» = If it rains. Ikkala qism joyini almashtirsa bo'ladi: I'll stay home if it rains",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "☔",
+"t": "If…"
+},
+"say": "Salom! Lola: «Ertaga yomg'ir yog'sa, uyda qolaman. Agar vaqtim bo'lsa, senga qo'ng'iroq qilaman». Real, bo'lishi mumkin bo'lgan shart. O'zbekchada **-sa** qo'shimchasi bor. Inglizchada — **If** va bitta oltin qoida."
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"yomg'ir yog'[sa]",
+"o'zbekcha: -sa",
+"b"
+],
+"b": [
+"[If] it [rains]",
+"inglizcha: If + hozirgi zamon",
+"r"
+]
+},
+"say": "Tuzilishi: **If + hozirgi zamon, will + fe'l**: **If it rains, I will stay home** — yomg'ir yog'sa, uyda qolaman. **If you study, you will pass** — o'qisang, o'tasan. Ma'no — kelajak, lekin **If** qismida hozirgi zamon!",
+"ask": {
+"q": "«Ertaga vaqtim bo'lsa, kelaman»?",
+"o": [
+"If I have time tomorrow, I will come.",
+"If I will have time tomorrow, I will come.",
+"If I have time tomorrow, I come will."
+],
+"ok": "Barakalla! If + have, will + come.",
+"no": "If qismida hozirgi: If I have time, I will come."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"If it [will rain] ✗",
+"eng ko'p xato!",
+"r"
+],
+"b": [
+"If it [rains] ✓",
+"to'g'ri",
+"g"
+]
+},
+"say": "Oltin qoida: **If** qismida **will** ishlatilmaydi! «If it will rain» — xato. **If it rains** — to'g'ri. **will** faqat natija qismida: **…, I will stay**. Bu qoidani buzish — eng mashhur xato. Endi siz uni qilmaysiz!",
+"ask": {
+"q": "If she ___ late, we will wait.",
+"o": [
+"is",
+"will be",
+"would be"
+],
+"ok": "Zo'r! If qismida — is.",
+"no": "If + hozirgi: If she is late."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"If you're tired, [go] to bed.",
+"charchagan bo'lsang, uxla — buyruq",
+"b"
+],
+[
+"If you heat ice, it [melts].",
+"muzni isitsang, eriydi — haqiqat",
+"b"
+]
+]
+},
+"say": "Ikkinchi qismda **will** dan tashqari buyruq ham bo'ladi: **If you're tired, go to bed** — charchagan bo'lsang, uxla. **If you see Ali, tell him to call me** — Alini ko'rsang, menga qo'ng'iroq qilsin de. Va doimiy haqiqat: **If you heat ice, it melts**.",
+"ask": {
+"q": "«Alini ko'rsang, salom ayt»?",
+"o": [
+"If you see Ali, say hello.",
+"If you will see Ali, say hello.",
+"If you saw Ali, say hello will."
+],
+"ok": "Ajoyib! If + see, buyruq.",
+"no": "If you see Ali, say hello."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"[unless] you hurry",
+"shoshilmasang (if … not)",
+"y"
+],
+"b": [
+"= [if] you [don't] hurry",
+"bir xil ma'no",
+"g"
+]
+},
+"say": "**unless** — **if … not** ning qisqasi: **You'll be late unless you hurry** — shoshilmasang, kechikasan. **I won't go unless you come with me** — sen men bilan bormasang, men bormayman. Chiroyli va ixcham!",
+"ask": {
+"q": "«Ko'proq o'qimasang, o'tolmaysan»?",
+"o": [
+"You won't pass unless you study more.",
+"You won't pass unless you don't study more.",
+"You don't pass unless you will study more."
+],
+"ok": "Qoyil! unless = if not.",
+"no": "unless o'zida inkor bor: unless you study."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: real shart — **If + hozirgi zamon, will + fe'l**: If it rains, I'll stay. **If** qismida **will** yo'q! Natijada buyruq ham bo'ladi. **unless** = if … not. Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+980701,
+"If it rains, I will stay home.",
+"Yomg'ir yog'sa, uyda qolaman.",
+"☔",
+"If + rains, will",
+[
+"If it will rain, I will stay home.",
+"If it rains, I stay will home."
+]
+],
+[
+980702,
+"If you study, you will pass.",
+"O'qisang, o'tasan.",
+"📚",
+"If + study",
+[
+"If you will study, you will pass.",
+"If you study, you passed."
+]
+],
+[
+980703,
+"If I have time, I'll call you.",
+"Vaqtim bo'lsa, qo'ng'iroq qilaman.",
+"📞",
+"If + have",
+[
+"If I will have time, I'll call you.",
+"If I had time, I'll call you."
+]
+],
+[
+980704,
+"If you're tired, go to bed.",
+"Charchagan bo'lsang, uxla.",
+"🛌",
+"buyruq",
+[
+"If you will be tired, go to bed.",
+"If you're tired, you go to bed will."
+]
+],
+[
+980705,
+"You'll be late unless you hurry.",
+"Shoshilmasang, kechikasan.",
+"⏰",
+"unless = if not",
+[
+"You'll be late unless you don't hurry.",
+"You're late unless you will hurry."
+]
+],
+[
+980706,
+"If she is late, we will wait.",
+"U kechiksa, kutamiz.",
+"⏳",
+"If + is",
+[
+"If she will be late, we will wait.",
+"If she late, we will wait."
+]
+],
+[
+980707,
+"What will you do if you lose your job?",
+"Ishingni yo'qotsang, nima qilasan?",
+"🤔",
+"if + lose",
+[
+"What will you do if you will lose your job?",
+"What you will do if you lose your job?"
+]
+],
+[
+980708,
+"If you heat ice, it melts.",
+"Muzni isitsang, eriydi.",
+"🧊",
+"haqiqat → hozirgi",
+[
+"If you will heat ice, it melts.",
+"If you heat ice, it will melted."
+]
+],
+[
+980709,
+"I won't go unless you come.",
+"Sen kelmasang, men bormayman.",
+"🙅",
+"unless + come",
+[
+"I won't go unless you don't come.",
+"I don't go unless you will come."
+]
+],
+[
+980710,
+"If you see Ali, say hello.",
+"Alini ko'rsang, salom ayt.",
+"👋",
+"If + see, buyruq",
+[
+"If you will see Ali, say hello.",
+"If you saw Ali, say hello."
+]
+],
+[
+980711,
+"We'll miss the bus if we don't leave now.",
+"Hozir chiqmasak, avtobusga ulgurmaymiz.",
+"🚌",
+"if + don't",
+[
+"We'll miss the bus if we won't leave now.",
+"We miss the bus if we don't will leave now."
+]
+],
+[
+980712,
+"If it's sunny, we'll go to the park.",
+"Quyoshli bo'lsa, parkka boramiz.",
+"☀️",
+"If + is",
+[
+"If it will be sunny, we'll go to the park.",
+"If it's sunny, we go will to the park."
+]
+]
+],
+"q": [
+[
+"If it ___, I will stay home.",
+"rains",
+"will rain",
+"rained",
+"If + hozirgi",
+"If it rains, I will stay home.",
+"Yog'sa, qolaman."
+],
+[
+"If you study, you ___ pass.",
+"will",
+"would",
+"are",
+"natija → will",
+"If you study, you will pass.",
+"O'tasan."
+],
+[
+"If I ___ time, I'll call you.",
+"have",
+"will have",
+"had",
+"If + hozirgi",
+"If I have time, I'll call you.",
+"Vaqtim bo'lsa."
+],
+[
+"If she ___ late, we will wait.",
+"is",
+"will be",
+"would be",
+"If + hozirgi",
+"If she is late, we will wait.",
+"Kechiksa."
+],
+[
+"You'll be late ___ you hurry.",
+"unless",
+"if",
+"when not",
+"if not → unless",
+"You'll be late unless you hurry.",
+"Shoshilmasang."
+],
+[
+"If you're tired, ___ to bed.",
+"go",
+"will go",
+"went",
+"buyruq",
+"If you're tired, go to bed.",
+"Uxla."
+],
+[
+"If you heat ice, it ___.",
+"melts",
+"will melted",
+"melted",
+"haqiqat",
+"If you heat ice, it melts.",
+"Eriydi."
+],
+[
+"What will you do if you ___ your job?",
+"lose",
+"will lose",
+"lost",
+"if + hozirgi",
+"What will you do if you lose your job?",
+"Yo'qotsang."
+],
+[
+"We'll miss the bus if we ___ leave now.",
+"don't",
+"won't",
+"didn't",
+"if + don't",
+"We'll miss the bus if we don't leave now.",
+"Chiqmasak."
+],
+[
+"If it's sunny, we ___ go to the park.",
+"'ll",
+"would",
+"are",
+"natija → will",
+"If it's sunny, we'll go to the park.",
+"Parkka boramiz."
+]
+],
+"bins": [
+[
+"b",
+"❓",
+"If qismi: hozirgi zamon"
+],
+[
+"r",
+"➡️",
+"natija: will"
+]
+],
+"box": [
+[
+"If it … (rain)",
+0,
+"yog'sa",
+"rains"
+],
+[
+"…, I … stay home",
+1,
+"qolaman",
+"will"
+],
+[
+"If you … (study)",
+0,
+"o'qisang",
+"study"
+],
+[
+"…, you … pass",
+1,
+"o'tasan",
+"will"
+],
+[
+"If she … late",
+0,
+"kechiksa",
+"is"
+],
+[
+"…, we … wait",
+1,
+"kutamiz",
+"will"
+],
+[
+"If I … time",
+0,
+"vaqtim bo'lsa",
+"have"
+],
+[
+"…, I … call you",
+1,
+"qo'ng'iroq qilaman",
+"'ll"
+],
+[
+"If we … the bus (miss)",
+0,
+"ulgurmasak",
+"miss"
+],
+[
+"…, we … be late",
+1,
+"kechikamiz",
+"'ll"
+],
+[
+"If he … (come)",
+0,
+"kelsa",
+"comes"
+],
+[
+"…, I … be happy",
+1,
+"xursand bo'laman",
+"'ll"
+],
+[
+"If you … hungry",
+0,
+"och bo'lsang",
+"are"
+],
+[
+"…, there … be food",
+1,
+"ovqat bo'ladi",
+"will"
+],
+[
+"If they … (win)",
+0,
+"yutsa",
+"win"
+],
+[
+"…, they … celebrate",
+1,
+"nishonlaydi",
+"will"
+],
+[
+"If it … sunny",
+0,
+"quyoshli bo'lsa",
+"is"
+],
+[
+"…, we … go out",
+1,
+"chiqamiz",
+"will"
+],
+[
+"If you … me (help)",
+0,
+"yordam bersang",
+"help"
+],
+[
+"…, I … help you too",
+1,
+"men ham yordam beraman",
+"'ll"
+]
+]
 }
 ]
 }
