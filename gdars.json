@@ -24253,6 +24253,527 @@
 "had got up"
 ]
 ]
+},
+{
+"id": "en-b2-6",
+"lv": "B2",
+"o": 6,
+"t": "Grammatika: I had my hair cut",
+"s": "Kauzativ: boshqaga qildirish. «Sochimni oldirdim», «Mashinamni ta'mirlatdim», «Uyimizni bo'yatamiz»",
+"rule": [
+[
+"b",
+"have + narsa + V3",
+"have my car repaired",
+"I had my car repaired."
+],
+[
+"r",
+"og'zaki: get + narsa + V3",
+"get my hair cut",
+"I got my hair cut."
+],
+[
+"y",
+"zamon have orqali",
+"had · will have · am having",
+"I'm having my house painted."
+],
+[
+"g",
+"o'zbekcha: -tir-, -dir-, -t-",
+"oldirdim, ta'mirlatdim",
+""
+]
+],
+"rnote": "I cut my hair = o'zim kesdim. I had my hair cut = sartaroshga kestirdim. Tartib muhim: had + NARSA + V3",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "💇",
+"t": "I had my hair cut"
+},
+"say": "Salom! Ali sartaroshdan chiqdi. Do'sti: «Sochingni oldingmi?» Ali: «Ha, oldirdim». O'zbekchada farq aniq: **oldim** (o'zim) va **oldirdim** (boshqaga). Inglizchada ham shunday maxsus tuzilma bor — **have something done**. U har kuni kerak: sartarosh, ustaxona, tikuvchi!"
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"I [cut] my hair.",
+"o'zim kesdim",
+"b"
+],
+"b": [
+"I [had] my hair [cut].",
+"kestirdim (sartarosh)",
+"r"
+]
+},
+"say": "**I cut my hair** — sochimni o'zim kesdim (ko'zguga qarab, qaychi bilan!). **I had my hair cut** — sochimni kestirdim (sartarosh kesdi). Tuzilishi: **have + narsa + V3**. O'zbekchadagi **-tir-, -dir-** ning o'zi!",
+"ask": {
+"q": "«Mashinamni ta'mirlatdim»?",
+"o": [
+"I had my car repaired.",
+"I had repaired my car.",
+"I repaired my car by master."
+],
+"ok": "Barakalla! had + my car + repaired.",
+"no": "Tartib: had + my car + repaired."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"had [my car] [repaired]",
+"to'g'ri: narsa o'rtada",
+"g"
+],
+"b": [
+"had repaired my car ✗",
+"bu Past Perfect — o'zim ta'mirlagan edim!",
+"r"
+]
+},
+"say": "Tartib juda muhim! **I had my car repaired** — mashinamni ta'mirlatdim. **I had repaired my car** — mashinamni (o'zim) ta'mirlagan edim — bu butunlay boshqa (Past Perfect)! Narsa doim **have** va **V3** orasida.",
+"ask": {
+"q": "«Uyimizni bo'yatdik»?",
+"o": [
+"We had our house painted.",
+"We had painted our house.",
+"We painted our house had."
+],
+"ok": "Zo'r! had + our house + painted.",
+"no": "Narsa o'rtada: had our house painted."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"I'm [having] my house painted.",
+"uyimni bo'yatyapman (hozir)",
+"y"
+],
+[
+"I'll [have] my eyes tested.",
+"ko'zimni tekshirtiraman",
+"y"
+],
+[
+"You should [have] your teeth checked.",
+"tishlaringni tekshirtirishing kerak",
+"y"
+]
+]
+},
+"say": "Zamonni **have** ko'rsatadi: **I'm having my house painted** — uyimni bo'yatyapman. **I'll have my eyes tested tomorrow** — ertaga ko'zimni tekshirtiraman. **You should have your teeth checked** — tishlaringni tekshirtirishing kerak.",
+"ask": {
+"q": "«Ertaga kostyumimni tozalatyapman»?",
+"o": [
+"I'm having my suit cleaned tomorrow.",
+"I'm cleaning my suit had tomorrow.",
+"I have cleaned my suit tomorrow."
+],
+"ok": "Ajoyib! having + my suit + cleaned.",
+"no": "I'm having my suit cleaned."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"I [got] my hair cut.",
+"og'zaki — get",
+"g"
+],
+"b": [
+"She [had] her bag stolen.",
+"noxush hodisa: sumkasini o'g'irlatdi",
+"r"
+]
+},
+"say": "Og'zaki nutqda **have** o'rniga ko'pincha **get**: **I got my hair cut**, **Get your phone fixed!** — telefoningni tuzattir! Qiziq: noxush hodisa uchun ham: **She had her bag stolen** — uning sumkasini o'g'irlashdi (o'zi xohlamagan!).",
+"ask": {
+"q": "«Uning (erkak) telefonini o'g'irlashdi»?",
+"o": [
+"He had his phone stolen.",
+"He stole his phone had.",
+"He had stolen his phone."
+],
+"ok": "Qoyil! had his phone stolen.",
+"no": "Noxush hodisa: He had his phone stolen."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: boshqaga qildirish — **have/get + narsa + V3**: I had my hair cut, I got my car repaired. Narsa doim o'rtada! Zamon — **have** orqali: I'm having, I'll have. Noxush hodisa: had my bag stolen. Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+990601,
+"I had my hair cut.",
+"Sochimni oldirdim.",
+"💇",
+"had + hair + cut",
+[
+"I had cut my hair by barber.",
+"I cut my hair had."
+]
+],
+[
+990602,
+"I had my car repaired.",
+"Mashinamni ta'mirlatdim.",
+"🔧",
+"had + car + repaired",
+[
+"I had repaired my car.",
+"I repaired my car by master."
+]
+],
+[
+990603,
+"We had our house painted.",
+"Uyimizni bo'yatdik.",
+"🎨",
+"had + house + painted",
+[
+"We had painted our house.",
+"We painted our house had."
+]
+],
+[
+990604,
+"I'm having my house painted.",
+"Uyimni bo'yatyapman.",
+"🏠",
+"am having + V3",
+[
+"I'm painting my house having.",
+"I have painted my house now."
+]
+],
+[
+990605,
+"I'll have my eyes tested tomorrow.",
+"Ertaga ko'zimni tekshirtiraman.",
+"👁️",
+"will have + V3",
+[
+"I'll test my eyes have tomorrow.",
+"I'll have tested my eyes tomorrow."
+]
+],
+[
+990606,
+"You should have your teeth checked.",
+"Tishlaringni tekshirtirishing kerak.",
+"🦷",
+"should have + V3",
+[
+"You should check your teeth had.",
+"You should have checked your teeth by doctor."
+]
+],
+[
+990607,
+"I got my phone fixed.",
+"Telefonimni tuzattirdim.",
+"📱",
+"got + phone + fixed",
+[
+"I got fixed my phone.",
+"I fixed my phone got."
+]
+],
+[
+990608,
+"She had her bag stolen.",
+"Uning sumkasini o'g'irlashdi.",
+"👜",
+"noxush hodisa",
+[
+"She stole her bag had.",
+"She had stolen her bag."
+]
+],
+[
+990609,
+"Where do you have your hair cut?",
+"Sochingni qayerda oldirasan?",
+"✂️",
+"savol → do you have",
+[
+"Where do you cut your hair have?",
+"Where have you your hair cut?"
+]
+],
+[
+990610,
+"We're having a new kitchen built.",
+"Yangi oshxona qurdiryapmiz.",
+"🍳",
+"having + built",
+[
+"We're building a new kitchen having.",
+"We have built a new kitchen now."
+]
+],
+[
+990611,
+"Get your phone fixed!",
+"Telefoningni tuzattir!",
+"🛠️",
+"buyruq → get + V3",
+[
+"Get fixed your phone!",
+"Fix your phone get!"
+]
+],
+[
+990612,
+"He had his suit cleaned.",
+"U kostyumini tozalatdi.",
+"👔",
+"had + suit + cleaned",
+[
+"He had cleaned his suit himself.",
+"He cleaned his suit had."
+]
+]
+],
+"q": [
+[
+"I had my hair ___.",
+"cut",
+"cutting",
+"to cut",
+"have + narsa + V3",
+"I had my hair cut.",
+"Sochimni oldirdim."
+],
+[
+"I had my car ___.",
+"repaired",
+"repair",
+"repairing",
+"have + narsa + V3",
+"I had my car repaired.",
+"Ta'mirlatdim."
+],
+[
+"We had our house ___.",
+"painted",
+"paint",
+"to paint",
+"have + narsa + V3",
+"We had our house painted.",
+"Bo'yatdik."
+],
+[
+"I'm ___ my house painted.",
+"having",
+"have",
+"had",
+"hozir → having",
+"I'm having my house painted.",
+"Bo'yatyapman."
+],
+[
+"I'll ___ my eyes tested.",
+"have",
+"having",
+"had",
+"kelasi → will have",
+"I'll have my eyes tested.",
+"Tekshirtiraman."
+],
+[
+"You should have your teeth ___.",
+"checked",
+"check",
+"checking",
+"have + narsa + V3",
+"You should have your teeth checked.",
+"Tekshirtir."
+],
+[
+"I got my phone ___.",
+"fixed",
+"fix",
+"fixing",
+"get + narsa + V3",
+"I got my phone fixed.",
+"Tuzattirdim."
+],
+[
+"She had her bag ___.",
+"stolen",
+"stole",
+"steal",
+"noxush → V3",
+"She had her bag stolen.",
+"Sumkasi o'g'irlandi."
+],
+[
+"Where do you ___ your hair cut?",
+"have",
+"having",
+"had",
+"savol → do you have",
+"Where do you have your hair cut?",
+"Qayerda oldirasan?"
+],
+[
+"___ your phone fixed!",
+"Get",
+"Got",
+"Getting",
+"buyruq → Get",
+"Get your phone fixed!",
+"Tuzattir!"
+]
+],
+"bins": [
+[
+"b",
+"🙋",
+"o'zim qildim (cut my hair)"
+],
+[
+"r",
+"👨‍🔧",
+"qildirdim (had my hair cut)"
+]
+],
+"box": [
+[
+"Sochimni o'zim kesdim",
+0,
+"o'zim",
+"cut my hair"
+],
+[
+"Sochimni oldirdim",
+1,
+"sartarosh",
+"had my hair cut"
+],
+[
+"Mashinamni o'zim tuzatdim",
+0,
+"o'zim",
+"repaired my car"
+],
+[
+"Mashinamni ta'mirlatdim",
+1,
+"usta",
+"had my car repaired"
+],
+[
+"Uyni o'zimiz bo'yadik",
+0,
+"o'zimiz",
+"painted"
+],
+[
+"Uyni bo'yatdik",
+1,
+"bo'yoqchi",
+"had painted"
+],
+[
+"Ko'ylakni o'zim tikdim",
+0,
+"o'zim",
+"made"
+],
+[
+"Ko'ylak tiktirdim",
+1,
+"tikuvchi",
+"had made"
+],
+[
+"Telefonni o'zim tuzatdim",
+0,
+"o'zim",
+"fixed"
+],
+[
+"Telefonni tuzattirdim",
+1,
+"usta",
+"got fixed"
+],
+[
+"Rasmni o'zim chizdim",
+0,
+"o'zim",
+"drew"
+],
+[
+"Portretimni chizdirdim",
+1,
+"rassom",
+"had painted"
+],
+[
+"Tishimni o'zim tozaladim",
+0,
+"o'zim",
+"cleaned"
+],
+[
+"Tishimni tekshirtirdim",
+1,
+"shifokor",
+"had checked"
+],
+[
+"Ovqatni o'zim pishirdim",
+0,
+"o'zim",
+"cooked"
+],
+[
+"Ovqat yetkazdirdim",
+1,
+"kuryer",
+"had delivered"
+],
+[
+"Kostyumni o'zim yuvdim",
+0,
+"o'zim",
+"washed"
+],
+[
+"Kostyumni tozalatdim",
+1,
+"kimyoviy tozalash",
+"had cleaned"
+],
+[
+"Devorni o'zim qurdim",
+0,
+"o'zim",
+"built"
+],
+[
+"Oshxona qurdiryapmiz",
+1,
+"quruvchilar",
+"having built"
+]
+]
 }
 ]
 }
