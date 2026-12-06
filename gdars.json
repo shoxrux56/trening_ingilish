@@ -18218,6 +18218,620 @@
 "to"
 ]
 ]
+},
+{
+"id": "en-b1-12",
+"lv": "B1",
+"o": 12,
+"t": "Grammatika: He said (that) he was tired",
+"s": "O'zlashtirma gap: «U charchaganini aytdi». Inglizchada zamon bir qadam orqaga suriladi!",
+"rule": [
+[
+"b",
+"am/is → was · are → were",
+"«I am tired» → he said he was tired",
+""
+],
+[
+"r",
+"hozirgi → o'tgan",
+"«I work» → she said she worked",
+""
+],
+[
+"y",
+"will → would · can → could",
+"«I will come» → he said he would come",
+""
+],
+[
+"g",
+"say vs tell: tell + kimga",
+"said (that) · told me (that)",
+"She told me she was busy."
+]
+],
+"rnote": "Ruschadan farqli! Ruschada zamon o'zgarmaydi, inglizchada esa bir qadam orqaga: is → was",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "💬",
+"t": "He said…"
+},
+"say": "Salom! Ali Lolaga dedi: «Men charchadim». Lola onasiga: «Ali charchaganini aytdi». Ruschada zamonni o'zgartirmagan edik. Inglizchada esa qiziq qoida bor: zamon bir qadam o'tmishga suriladi. Xuddi gap ham biroz «eskirgandek»!"
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"«I [am] tired.»",
+"Ali: «Charchadim»",
+"b"
+],
+"b": [
+"He said he [was] tired.",
+"charchaganini aytdi: am → was",
+"r"
+]
+},
+"say": "**said** (o'tgan zamon) dan keyin zamon orqaga suriladi: **am/is → was**: **«I am tired» → He said (that) he was tired**. **are → were**: **«We are ready» → They said they were ready**. **that** ni tushirib qoldirsa ham bo'ladi.",
+"ask": {
+"q": "Lola: «I am hungry». → Lola och ekanini aytdi.",
+"o": [
+"Lola said she was hungry.",
+"Lola said she is hungry yesterday.",
+"Lola said I was hungry."
+],
+"ok": "Barakalla! am → was, I → she.",
+"no": "am → was, I → she: Lola said she was hungry."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"«I [work] here.» → she said she [worked] there",
+"hozirgi → o'tgan",
+"r"
+],
+[
+"«I'm [working].» → he said he [was working]",
+"",
+"r"
+],
+[
+"«I [will] come.» → he said he [would] come",
+"will → would",
+"y"
+],
+[
+"«I [can] swim.» → she said she [could] swim",
+"can → could",
+"y"
+]
+]
+},
+"say": "Hammasi bir qadam orqaga: **work → worked**, **am working → was working**, **will → would**, **can → could**. **«I will call you» → He said he would call me** — qo'ng'iroq qilishini aytdi. Joy so'zlari ham: **here → there**.",
+"ask": {
+"q": "Ali: «I will help you». → Ali yordam berishini aytdi.",
+"o": [
+"Ali said he would help me.",
+"Ali said he will help you.",
+"Ali said I would help you."
+],
+"ok": "Zo'r! will → would, you → me.",
+"no": "will → would: Ali said he would help me."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"She [said] (that)…",
+"say — kimga deyilmaydi",
+"b"
+],
+"b": [
+"She [told me] (that)…",
+"tell — doim kimga",
+"g"
+]
+},
+"say": "**say** va **tell** farqi: **tell** dan keyin doim KIMGA kerak: **She told me she was busy** — u menga band ekanini aytdi. **say** — kimsiz: **She said she was busy**. «She said me» — xato! «She told that» — xato!",
+"ask": {
+"q": "«U menga kech qolishini aytdi»?",
+"o": [
+"He told me he would be late.",
+"He said me he would be late.",
+"He told he would be late."
+],
+"ok": "Ajoyib! told + me.",
+"no": "Kimga bo'lsa — told me: He told me…"
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"«Are you OK?»",
+"savol",
+"y"
+],
+"b": [
+"She asked [if] I was OK.",
+"asked + if + odatiy tartib",
+"y"
+]
+},
+"say": "Savollar: **asked if** (ha/yo'q savol) — ruschadagi **ли**, o'zbekchadagi **-mi** kabi: **«Are you OK?» → She asked if I was OK** — u yaxshimisan deb so'radi. So'roq so'zli: **«Where do you live?» → He asked where I lived**. Tartib oddiy gap kabi!",
+"ask": {
+"q": "«Do you like tea?» → U choy yoqadimi deb so'radi.",
+"o": [
+"She asked if I liked tea.",
+"She asked do I like tea.",
+"She asked if did I like tea."
+],
+"ok": "Qoyil! asked if + I liked.",
+"no": "asked if + oddiy tartib: if I liked tea."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: **said/told** dan keyin zamon orqaga: **is → was, work → worked, will → would, can → could**. **tell** + kimga: told me. Savol — **asked if…, asked where…** oddiy tartib bilan. Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+981201,
+"He said he was tired.",
+"U charchaganini aytdi.",
+"😩",
+"am → was",
+[
+"He said he is tired yesterday.",
+"He said I was tired."
+]
+],
+[
+981202,
+"She told me she was busy.",
+"U menga band ekanini aytdi.",
+"📵",
+"told + me",
+[
+"She said me she was busy.",
+"She told she was busy."
+]
+],
+[
+981203,
+"Ali said he would help me.",
+"Ali menga yordam berishini aytdi.",
+"🤝",
+"will → would",
+[
+"Ali said he will help me yesterday.",
+"Ali said me he would help."
+]
+],
+[
+981204,
+"She said she could swim.",
+"U suza olishini aytdi.",
+"🏊",
+"can → could",
+[
+"She said she can swims.",
+"She said she could swam."
+]
+],
+[
+981205,
+"They said they were ready.",
+"Ular tayyor ekanini aytdi.",
+"✅",
+"are → were",
+[
+"They said they are ready yesterday.",
+"They said we were ready."
+]
+],
+[
+981206,
+"She asked if I was OK.",
+"U yaxshimisan deb so'radi.",
+"🙋‍♀️",
+"asked if",
+[
+"She asked am I OK.",
+"She asked if was I OK."
+]
+],
+[
+981207,
+"He asked where I lived.",
+"U qayerda yashashimni so'radi.",
+"🏠",
+"asked where + oddiy tartib",
+[
+"He asked where did I live.",
+"He asked where do I live."
+]
+],
+[
+981208,
+"He told me he would be late.",
+"U kech qolishini aytdi.",
+"⏰",
+"told me + would",
+[
+"He said me he would be late.",
+"He told he will be late."
+]
+],
+[
+981209,
+"She said she worked in a bank.",
+"U bankda ishlashini aytdi.",
+"🏦",
+"work → worked",
+[
+"She said she works in a bank yesterday.",
+"She told she worked in a bank."
+]
+],
+[
+981210,
+"My mum asked if I had eaten.",
+"Onam ovqatlandingmi deb so'radi.",
+"🍲",
+"asked if",
+[
+"My mum asked did I eat.",
+"My mum asked have I eaten."
+]
+],
+[
+981211,
+"He said he was working.",
+"U ishlayotganini aytdi.",
+"💼",
+"am working → was working",
+[
+"He said he is working yesterday.",
+"He told he was working."
+]
+],
+[
+981212,
+"I told him I loved her.",
+"Unga uni sevishimni aytdim.",
+"❤️",
+"told + him",
+[
+"I said him I loved her.",
+"I told I loved her."
+]
+]
+],
+"q": [
+[
+"«I am tired» → He said he ___ tired.",
+"was",
+"is",
+"were",
+"am → was",
+"He said he was tired.",
+"Charchaganini aytdi."
+],
+[
+"She ___ me she was busy.",
+"told",
+"said",
+"talked",
+"kimga → told",
+"She told me she was busy.",
+"Menga aytdi."
+],
+[
+"«I will help» → Ali said he ___ help me.",
+"would",
+"will",
+"can",
+"will → would",
+"Ali said he would help me.",
+"Yordam berishini aytdi."
+],
+[
+"«I can swim» → She said she ___ swim.",
+"could",
+"can",
+"will",
+"can → could",
+"She said she could swim.",
+"Suza olishini aytdi."
+],
+[
+"«We are ready» → They said they ___ ready.",
+"were",
+"are",
+"was",
+"are → were",
+"They said they were ready.",
+"Tayyor ekanini."
+],
+[
+"She asked ___ I was OK.",
+"if",
+"that",
+"do",
+"ha/yo'q → if",
+"She asked if I was OK.",
+"Yaxshimisan deb so'radi."
+],
+[
+"He asked where I ___.",
+"lived",
+"did live",
+"do live",
+"oddiy tartib + o'tgan",
+"He asked where I lived.",
+"Qayerda yashashimni."
+],
+[
+"He ___ he would be late.",
+"said",
+"told",
+"talked",
+"kimsiz → said",
+"He said he would be late.",
+"Kech qolishini aytdi."
+],
+[
+"«I work in a bank» → She said she ___ in a bank.",
+"worked",
+"works",
+"working",
+"work → worked",
+"She said she worked in a bank.",
+"Bankda ishlashini."
+],
+[
+"I ___ him I loved her.",
+"told",
+"said",
+"talked",
+"kimga → told",
+"I told him I loved her.",
+"Unga aytdim."
+]
+],
+"box": [
+[
+"«I am tired» → he said he …",
+0,
+"am →",
+"was",
+[
+"was",
+"is",
+"were"
+]
+],
+[
+"«I work here» → she said she …",
+0,
+"work →",
+"worked",
+[
+"worked",
+"works",
+"working"
+]
+],
+[
+"«I will come» → he said he … come",
+0,
+"will →",
+"would",
+[
+"would",
+"will",
+"can"
+]
+],
+[
+"«I can drive» → she said she … drive",
+0,
+"can →",
+"could",
+[
+"could",
+"can",
+"would"
+]
+],
+[
+"«We are late» → they said they …",
+0,
+"are →",
+"were",
+[
+"were",
+"are",
+"was"
+]
+],
+[
+"She … me the truth",
+0,
+"kimga",
+"told",
+[
+"told",
+"said",
+"talked"
+]
+],
+[
+"He … that he was ill",
+0,
+"kimsiz",
+"said",
+[
+"said",
+"told",
+"spoke"
+]
+],
+[
+"«Are you OK?» → she asked … I was OK",
+0,
+"ha/yo'q",
+"if",
+[
+"if",
+"that",
+"are"
+]
+],
+[
+"«Where do you live?» → he asked where I …",
+0,
+"oddiy tartib",
+"lived",
+[
+"lived",
+"do live",
+"did live"
+]
+],
+[
+"«I'm working» → he said he … working",
+0,
+"am →",
+"was",
+[
+"was",
+"is",
+"were"
+]
+],
+[
+"«I love you» → he told me he … me",
+0,
+"love →",
+"loved",
+[
+"loved",
+"loves",
+"love"
+]
+],
+[
+"«I'm hungry» → Lola said … was hungry",
+0,
+"I →",
+"she",
+[
+"she",
+"I",
+"you"
+]
+],
+[
+"«It is cold» → he said it … cold",
+0,
+"is →",
+"was",
+[
+"was",
+"is",
+"were"
+]
+],
+[
+"«I will call» → she promised she … call",
+0,
+"will →",
+"would",
+[
+"would",
+"will",
+"shall"
+]
+],
+[
+"They … us they were leaving",
+0,
+"kimga",
+"told",
+[
+"told",
+"said",
+"spoke"
+]
+],
+[
+"«Do you like it?» → he asked if I … it",
+0,
+"like →",
+"liked",
+[
+"liked",
+"like",
+"do like"
+]
+],
+[
+"«I can't swim» → he said he … swim",
+0,
+"can't →",
+"couldn't",
+[
+"couldn't",
+"can't",
+"wouldn't"
+]
+],
+[
+"«What's your name?» → she asked what my name …",
+0,
+"is →",
+"was",
+[
+"was",
+"is",
+"were"
+]
+],
+[
+"«I live here» → he said he lived …",
+0,
+"here →",
+"there",
+[
+"there",
+"here",
+"that"
+]
+],
+[
+"She … goodbye",
+0,
+"kimsiz",
+"said",
+[
+"said",
+"told",
+"talked"
+]
+]
+]
 }
 ]
 }
