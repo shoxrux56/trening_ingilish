@@ -23732,6 +23732,527 @@
 "weren't / would have gone"
 ]
 ]
+},
+{
+"id": "en-b2-5",
+"lv": "B2",
+"o": 5,
+"t": "Grammatika: I wish I had… / If only…",
+"s": "Orzu va afsus: «Qaniydi mashinam bo'lsa», «Qaniydi o'shanda aytmagan bo'lsam», «Qaniydi u to'xtasa»",
+"rule": [
+[
+"b",
+"hozirgi orzu: qaniydi … bo'lsa",
+"wish + o'tgan zamon",
+"I wish I had a car."
+],
+[
+"r",
+"o'tmish afsus: qaniydi … bo'lgan bo'lsa",
+"wish + had + V3",
+"I wish I hadn't said that."
+],
+[
+"y",
+"boshqaning xatti-harakatidan norozilik",
+"wish + would",
+"I wish you would stop!"
+],
+[
+"g",
+"kuchliroq: If only…",
+"If only I knew!",
+"If only I had listened!"
+]
+],
+"rnote": "wish → zamon bir qadam orqaga: hozir → o'tgan, o'tgan → had + V3. be → were: I wish I were taller",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "🌠",
+"t": "I wish…"
+},
+"say": "Salom! Lola yulduzga qarab: «Qaniydi Parijda bo'lsam!» Ali esa afsuslanadi: «Qaniydi o'shanda unga yomon gap aytmagan bo'lsam». O'zbekchadagi **qaniydi** — inglizchada **I wish** yoki **If only**. Va 2-3-shart gaplardagi zamonlar bu yerda yana ishlaydi!"
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"[Qaniydi] mashinam [bo'lsa].",
+"hozirgi orzu",
+"b"
+],
+"b": [
+"I [wish] I [had] a car.",
+"wish + o'tgan zamon",
+"r"
+]
+},
+"say": "Hozirgi orzu — **wish + o'tgan zamon**: **I wish I had a car** — qaniydi mashinam bo'lsa (hozir yo'q). **I wish I knew the answer** — qaniydi javobni bilsam. **be** — doim **were**: **I wish I were taller** — qaniydi bo'yim balandroq bo'lsa.",
+"ask": {
+"q": "«Qaniydi rus tilida gapira olsam»?",
+"o": [
+"I wish I could speak Russian.",
+"I wish I can speak Russian.",
+"I wish I will speak Russian."
+],
+"ok": "Barakalla! can → could.",
+"no": "Hozirgi orzu — o'tgan shakl: could."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"[Qaniydi] aytma[gan bo'lsam].",
+"o'tmish afsus",
+"b"
+],
+"b": [
+"I wish I [hadn't said] that.",
+"wish + had + V3",
+"y"
+]
+},
+"say": "O'tmishdagi afsus — **wish + had + V3**: **I wish I hadn't said that** — qaniydi buni aytmagan bo'lsam. **I wish I had studied harder** — qaniydi ko'proq o'qigan bo'lsam. Endi o'zgartirib bo'lmaydi — faqat afsus.",
+"ask": {
+"q": "«Qaniydi o'sha mashinani sotib olmagan bo'lsam»?",
+"o": [
+"I wish I hadn't bought that car.",
+"I wish I didn't buy that car.",
+"I wish I haven't bought that car."
+],
+"ok": "Zo'r! O'tmish afsus — hadn't bought.",
+"no": "O'tmish — had + V3: hadn't bought."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"I wish you [would] stop!",
+"to'xtasang-chi! (norozilik)",
+"g"
+],
+"b": [
+"I wish it [would] stop raining.",
+"qaniydi yomg'ir to'xtasa",
+"g"
+]
+},
+"say": "Boshqa odam yoki narsadan norozilik, o'zgarish istagi — **wish + would**: **I wish you would stop talking!** — gapirishni to'xtatsang-chi! **I wish it would stop raining** — qaniydi yomg'ir to'xtasa. Ota-onalarning sevimli iborasi: **I wish you would listen to me!**",
+"ask": {
+"q": "«Qaniydi akam xonasini yig'ishtirsa!» (jahl bilan)",
+"o": [
+"I wish my brother would tidy his room!",
+"I wish my brother tidies his room!",
+"I wish my brother had tidy his room!"
+],
+"ok": "Ajoyib! Norozilik — would tidy.",
+"no": "Boshqaning xatti-harakati — wish + would."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"[If only] I knew!",
+"qaniydi bilsam edi!",
+"b"
+],
+[
+"[If only] I had listened!",
+"qaniydi tinglagan bo'lsam!",
+"y"
+]
+]
+},
+"say": "**If only** — **wish** ning yanada kuchli, hissiyotli shakli: **If only I knew where she is!** — qaniydi uning qayerdaligini bilsam! **If only I had listened to my mother!** — qaniydi onamni tinglagan bo'lsam! Zamonlar xuddi **wish** dagidek.",
+"ask": {
+"q": "«Qaniydi u shu yerda bo'lsa!»",
+"o": [
+"If only she were here!",
+"If only she is here!",
+"If only she will be here!"
+],
+"ok": "Qoyil! If only + were.",
+"no": "Hozirgi orzu — were: If only she were here!"
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: hozirgi orzu — **wish + o'tgan**: I wish I had, I wish I were. O'tmish afsus — **wish + had V3**: I wish I hadn't said. Norozilik — **wish + would**: I wish you would stop. Kuchli — **If only**. Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+990501,
+"I wish I had a car.",
+"Qaniydi mashinam bo'lsa.",
+"🚗",
+"hozir → had",
+[
+"I wish I have a car.",
+"I wish I will have a car."
+]
+],
+[
+990502,
+"I wish I hadn't said that.",
+"Qaniydi buni aytmagan bo'lsam.",
+"🤦",
+"o'tmish → hadn't said",
+[
+"I wish I didn't say that yesterday.",
+"I wish I haven't said that."
+]
+],
+[
+990503,
+"I wish I were taller.",
+"Qaniydi bo'yim balandroq bo'lsa.",
+"📏",
+"be → were",
+[
+"I wish I am taller.",
+"I wish I will be taller."
+]
+],
+[
+990504,
+"I wish you would stop talking!",
+"Gapirishni to'xtatsang-chi!",
+"🤫",
+"norozilik → would",
+[
+"I wish you stop talking!",
+"I wish you had stop talking!"
+]
+],
+[
+990505,
+"If only I knew the answer!",
+"Qaniydi javobni bilsam!",
+"❓",
+"If only + knew",
+[
+"If only I know the answer!",
+"If only I will know the answer!"
+]
+],
+[
+990506,
+"I wish I could speak Russian.",
+"Qaniydi rus tilida gapira olsam.",
+"🇷🇺",
+"can → could",
+[
+"I wish I can speak Russian.",
+"I wish I will speak Russian."
+]
+],
+[
+990507,
+"I wish I had studied harder.",
+"Qaniydi ko'proq o'qigan bo'lsam.",
+"📚",
+"o'tmish → had studied",
+[
+"I wish I studied harder last year then.",
+"I wish I have studied harder."
+]
+],
+[
+990508,
+"I wish it would stop raining.",
+"Qaniydi yomg'ir to'xtasa.",
+"🌧️",
+"would stop",
+[
+"I wish it stops raining.",
+"I wish it had stop raining."
+]
+],
+[
+990509,
+"If only I had listened to my mother!",
+"Qaniydi onamni tinglagan bo'lsam!",
+"👩",
+"If only + had listened",
+[
+"If only I listened to my mother then!",
+"If only I have listened to my mother!"
+]
+],
+[
+990510,
+"I wish I lived by the sea.",
+"Qaniydi dengiz bo'yida yashasam.",
+"🏖️",
+"hozir → lived",
+[
+"I wish I live by the sea.",
+"I wish I will live by the sea."
+]
+],
+[
+990511,
+"She wishes she hadn't sold her house.",
+"U uyini sotmagan bo'lsa edi deb afsuslanadi.",
+"🏠",
+"o'tmish → hadn't sold",
+[
+"She wishes she didn't sell her house then.",
+"She wish she hadn't sold her house."
+]
+],
+[
+990512,
+"If only she were here!",
+"Qaniydi u shu yerda bo'lsa!",
+"💭",
+"If only + were",
+[
+"If only she is here!",
+"If only she will be here!"
+]
+]
+],
+"q": [
+[
+"I wish I ___ a car.",
+"had",
+"have",
+"will have",
+"hozir → o'tgan",
+"I wish I had a car.",
+"Mashinam bo'lsa."
+],
+[
+"I wish I ___ said that.",
+"hadn't",
+"didn't",
+"haven't",
+"o'tmish → hadn't",
+"I wish I hadn't said that.",
+"Aytmagan bo'lsam."
+],
+[
+"I wish I ___ taller.",
+"were",
+"am",
+"will be",
+"be → were",
+"I wish I were taller.",
+"Baland bo'lsam."
+],
+[
+"I wish you ___ stop talking!",
+"would",
+"will",
+"had",
+"norozilik → would",
+"I wish you would stop talking!",
+"To'xtatsang-chi!"
+],
+[
+"If only I ___ the answer!",
+"knew",
+"know",
+"will know",
+"hozir → o'tgan",
+"If only I knew the answer!",
+"Bilsam edi!"
+],
+[
+"I wish I ___ speak Russian.",
+"could",
+"can",
+"will",
+"can → could",
+"I wish I could speak Russian.",
+"Gapira olsam."
+],
+[
+"I wish I had ___ harder.",
+"studied",
+"study",
+"studying",
+"had + V3",
+"I wish I had studied harder.",
+"O'qigan bo'lsam."
+],
+[
+"I wish it would ___ raining.",
+"stop",
+"stops",
+"stopped",
+"would + toza",
+"I wish it would stop raining.",
+"Yomg'ir to'xtasa."
+],
+[
+"If only I had ___ to my mother!",
+"listened",
+"listen",
+"listening",
+"had + V3",
+"If only I had listened to my mother!",
+"Tinglagan bo'lsam!"
+],
+[
+"If only she ___ here!",
+"were",
+"is",
+"will be",
+"be → were",
+"If only she were here!",
+"Shu yerda bo'lsa!"
+]
+],
+"bins": [
+[
+"b",
+"🌠",
+"wish + o'tgan (hozir orzu)"
+],
+[
+"r",
+"😔",
+"wish + had V3 (o'tmish afsus)"
+],
+[
+"g",
+"😤",
+"wish + would (norozilik)"
+]
+],
+"box": [
+[
+"Qaniydi mashinam bo'lsa",
+0,
+"hozir",
+"had"
+],
+[
+"Qaniydi aytmagan bo'lsam",
+1,
+"o'tmish",
+"hadn't said"
+],
+[
+"To'xtasang-chi!",
+2,
+"norozilik",
+"would stop"
+],
+[
+"Qaniydi bo'yim baland bo'lsa",
+0,
+"hozir",
+"were"
+],
+[
+"Qaniydi ko'proq o'qigan bo'lsam",
+1,
+"o'tmish",
+"had studied"
+],
+[
+"Qaniydi yomg'ir to'xtasa",
+2,
+"o'zgarish istagi",
+"would stop"
+],
+[
+"Qaniydi javobni bilsam",
+0,
+"hozir",
+"knew"
+],
+[
+"Qaniydi onamni tinglagan bo'lsam",
+1,
+"o'tmish",
+"had listened"
+],
+[
+"Qaniydi akam xonasini yig'ishtirsa",
+2,
+"norozilik",
+"would tidy"
+],
+[
+"Qaniydi rus tilini bilsam",
+0,
+"hozir",
+"could speak"
+],
+[
+"Qaniydi uyni sotmagan bo'lsam",
+1,
+"o'tmish",
+"hadn't sold"
+],
+[
+"Qaniydi qo'shnilar shovqin qilmasa",
+2,
+"norozilik",
+"wouldn't make"
+],
+[
+"Qaniydi dengiz bo'yida yashasam",
+0,
+"hozir",
+"lived"
+],
+[
+"Qaniydi o'shanda borgan bo'lsam",
+1,
+"o'tmish",
+"had gone"
+],
+[
+"Qaniydi sen kechikmasang!",
+2,
+"norozilik",
+"wouldn't be late"
+],
+[
+"Qaniydi vaqtim ko'p bo'lsa",
+0,
+"hozir",
+"had"
+],
+[
+"Qaniydi uni uchratmagan bo'lsam",
+1,
+"o'tmish",
+"hadn't met"
+],
+[
+"Qaniydi u menga qo'ng'iroq qilsa",
+2,
+"o'zgarish istagi",
+"would call"
+],
+[
+"Qaniydi u shu yerda bo'lsa",
+0,
+"hozir",
+"were"
+],
+[
+"Qaniydi erta turgan bo'lsam",
+1,
+"o'tmish",
+"had got up"
+]
+]
 }
 ]
 }
