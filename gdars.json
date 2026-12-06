@@ -27051,6 +27051,544 @@
 ]
 ]
 ]
+},
+{
+"id": "en-b2-11",
+"lv": "B2",
+"o": 11,
+"t": "Grammatika: a, the yoki hech narsa?",
+"s": "Artikllar chuqurroq: «bir mushuk» va «o'sha mushuk», «Hayot go'zal», «Quyosh», «Toshkentda»",
+"rule": [
+[
+"b",
+"birinchi marta, bittasi, kasb",
+"a / an",
+"I saw a cat. · She's a doctor."
+],
+[
+"r",
+"ma'lum, ikkinchi marta, yagona",
+"the",
+"The cat was black. · the sun"
+],
+[
+"g",
+"umuman (ko'plik, sanalmaydigan)",
+"— (artiklsiz)",
+"Cats are clever. · Life is beautiful."
+],
+[
+"y",
+"nomlar",
+"— shahar, mamlakat · the daryo, dengiz",
+"in Tashkent · the Amu Darya"
+]
+],
+"rnote": "O'zbekchada artikl yo'q, shuning uchun his qilish qiyin. Savol bering: «qaysi biri ekanini ikkalamiz bilamizmi?» Ha → the",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "🐈",
+"t": "A cat? The cat?"
+},
+"say": "Salom! Artikllar — o'zbeklar uchun inglizchaning eng qiyin qismi, chunki tilimizda ular yo'q. Lekin bitta sehrli savol bor: «Gap qaysi narsa haqida ekanini men ham, suhbatdoshim ham bilamizmi?» Bugun shu savol bilan uchta holatni ajratamiz."
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"I saw [a] cat.",
+"birinchi marta: qandaydir mushuk",
+"b"
+],
+"b": [
+"[The] cat was black.",
+"ikkinchi marta: o'sha mushuk",
+"r"
+]
+},
+"say": "Birinchi eslatish — **a/an** (qandaydir, biror): **I saw a cat in the garden** — bog'da bir mushukni ko'rdim. Ikkinchi marta — endi ikkalamiz bilamiz — **the**: **The cat was black** — o'sha mushuk qora edi. O'zbekchada: «bir mushuk» → «o'sha mushuk».",
+"ask": {
+"q": "«Men kitob sotib oldim. Kitob juda qiziq.»",
+"o": [
+"I bought a book. The book is very interesting.",
+"I bought the book. A book is very interesting.",
+"I bought book. Book is very interesting."
+],
+"ok": "Barakalla! a book → the book.",
+"no": "Birinchi — a, ikkinchi — the."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"[the] sun · [the] moon",
+"yagona narsa",
+"r"
+],
+[
+"[the] best · [the] first",
+"eng, birinchi",
+"r"
+],
+[
+"Close [the] door.",
+"xonadagi eshik — aniq",
+"r"
+]
+]
+},
+"say": "**the** yana qachon? Dunyoda bitta bo'lsa: **the sun, the moon, the world**. Orttirma darajada: **the best, the biggest**. Tartibda: **the first, the last**. Vaziyatdan aniq: **Close the door** — eshikni yop (xonadagi bitta eshik).",
+"ask": {
+"q": "«Quyosh charaqlayapti»?",
+"o": [
+"The sun is shining.",
+"A sun is shining.",
+"Sun is shining."
+],
+"ok": "Zo'r! Yagona — the sun.",
+"no": "Quyosh bitta — the sun."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"[—] Cats are clever.",
+"umuman mushuklar — artiklsiz",
+"g"
+],
+"b": [
+"[The] cats in my house are lazy.",
+"aniq mushuklar — the",
+"r"
+]
+},
+"say": "Umuman gapirsak — artikl yo'q: **Cats are clever** — mushuklar aqlli (hamma mushuklar). **Life is beautiful** — hayot go'zal. **Money isn't everything** — pul hammasi emas. Lekin aniq guruh — **the**: **The cats in my house are lazy** — uyimdagi mushuklar dangasa.",
+"ask": {
+"q": "«Sevgi — eng muhim narsa» (umuman)?",
+"o": [
+"Love is the most important thing.",
+"The love is the most important thing.",
+"A love is the most important thing."
+],
+"ok": "Ajoyib! Umuman — artiklsiz: Love.",
+"no": "Umuman gapda — artiklsiz: Love is…"
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"in [—] Tashkent · [—] Uzbekistan",
+"shahar, mamlakat — yo'q",
+"g"
+],
+[
+"[the] USA · [the] UK",
+"qisqartma — the",
+"r"
+],
+[
+"[the] Amu Darya · [the] Pacific",
+"daryo, okean — the",
+"r"
+],
+[
+"She's [a] doctor.",
+"kasb — a",
+"b"
+]
+]
+},
+"say": "Nomlar: shahar va mamlakat — artiklsiz: **in Tashkent, in Uzbekistan**. Lekin: **the USA, the UK** (qisqartmalar), daryo, dengiz, okean — **the**: **the Amu Darya, the Black Sea**. Kasb — doim **a**: **She's a doctor** («She's doctor» — xato!).",
+"ask": {
+"q": "«Akam — muhandis»?",
+"o": [
+"My brother is an engineer.",
+"My brother is engineer.",
+"My brother is the engineer."
+],
+"ok": "Qoyil! Kasb — an engineer.",
+"no": "Kasb — a/an: an engineer."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: birinchi marta, bittasi, kasb — **a/an**. Ma'lum, ikkinchi marta, yagona, eng — **the**. Umuman (ko'plik, sanalmaydigan) — **artiklsiz**. Shahar, mamlakat — yo'q; daryo, dengiz, USA — **the**. Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+991101,
+"I saw a cat. The cat was black.",
+"Bir mushukni ko'rdim. U mushuk qora edi.",
+"🐈‍⬛",
+"a → the",
+[
+"I saw the cat. A cat was black.",
+"I saw cat. Cat was black."
+]
+],
+[
+991102,
+"The sun is shining.",
+"Quyosh charaqlayapti.",
+"☀️",
+"yagona → the",
+[
+"A sun is shining.",
+"Sun is shining."
+]
+],
+[
+991103,
+"Cats are clever.",
+"Mushuklar aqlli.",
+"🐾",
+"umuman → artiklsiz",
+[
+"The cats are clever in general.",
+"A cats are clever."
+]
+],
+[
+991104,
+"Life is beautiful.",
+"Hayot go'zal.",
+"🌸",
+"umuman → artiklsiz",
+[
+"The life is beautiful.",
+"A life is beautiful."
+]
+],
+[
+991105,
+"She's a doctor.",
+"U shifokor.",
+"👩‍⚕️",
+"kasb → a",
+[
+"She's doctor.",
+"She's the doctor."
+]
+],
+[
+991106,
+"I live in Tashkent.",
+"Toshkentda yashayman.",
+"🏙️",
+"shahar → artiklsiz",
+[
+"I live in the Tashkent.",
+"I live in a Tashkent."
+]
+],
+[
+991107,
+"He studied in the USA.",
+"U AQShda o'qigan.",
+"🇺🇸",
+"qisqartma → the",
+[
+"He studied in USA.",
+"He studied in a USA."
+]
+],
+[
+991108,
+"Close the door, please.",
+"Eshikni yop, iltimos.",
+"🚪",
+"aniq → the",
+[
+"Close a door, please.",
+"Close door, please."
+]
+],
+[
+991109,
+"It's the best day of my life.",
+"Bu hayotimdagi eng yaxshi kun.",
+"🥳",
+"eng → the",
+[
+"It's a best day of my life.",
+"It's best day of my life."
+]
+],
+[
+991110,
+"Money isn't everything.",
+"Pul hammasi emas.",
+"💵",
+"umuman → artiklsiz",
+[
+"The money isn't everything.",
+"A money isn't everything."
+]
+],
+[
+991111,
+"The Amu Darya is a long river.",
+"Amudaryo uzun daryo.",
+"🌊",
+"daryo → the",
+[
+"Amu Darya is long river.",
+"A Amu Darya is the long river."
+]
+],
+[
+991112,
+"My brother is an engineer.",
+"Akam muhandis.",
+"👷",
+"kasb → an",
+[
+"My brother is engineer.",
+"My brother is the engineer."
+]
+]
+],
+"q": [
+[
+"I saw ___ cat in the garden. (birinchi marta)",
+"a",
+"the",
+"—",
+"birinchi → a",
+"I saw a cat in the garden.",
+"Bir mushuk ko'rdim."
+],
+[
+"___ cat was black. (o'sha mushuk)",
+"The",
+"A",
+"—",
+"ikkinchi → the",
+"The cat was black.",
+"Mushuk qora edi."
+],
+[
+"___ sun is shining.",
+"The",
+"A",
+"—",
+"yagona → the",
+"The sun is shining.",
+"Quyosh charaqlayapti."
+],
+[
+"___ cats are clever. (umuman)",
+"—",
+"The",
+"A",
+"umuman → artiklsiz",
+"Cats are clever.",
+"Mushuklar aqlli."
+],
+[
+"She's ___ doctor.",
+"a",
+"the",
+"—",
+"kasb → a",
+"She's a doctor.",
+"U shifokor."
+],
+[
+"I live in ___ Tashkent.",
+"—",
+"the",
+"a",
+"shahar → artiklsiz",
+"I live in Tashkent.",
+"Toshkentda yashayman."
+],
+[
+"He studied in ___ USA.",
+"the",
+"—",
+"a",
+"qisqartma → the",
+"He studied in the USA.",
+"AQShda o'qigan."
+],
+[
+"It's ___ best day of my life.",
+"the",
+"a",
+"—",
+"eng → the",
+"It's the best day of my life.",
+"Eng yaxshi kun."
+],
+[
+"___ money isn't everything.",
+"—",
+"The",
+"A",
+"umuman → artiklsiz",
+"Money isn't everything.",
+"Pul hammasi emas."
+],
+[
+"My brother is ___ engineer.",
+"an",
+"a",
+"the",
+"kasb, unli → an",
+"My brother is an engineer.",
+"Akam muhandis."
+]
+],
+"bins": [
+[
+"b",
+"1️⃣",
+"a / an"
+],
+[
+"r",
+"👉",
+"the"
+],
+[
+"g",
+"∅",
+"— (artiklsiz)"
+]
+],
+"box": [
+[
+"I saw … dog (birinchi marta)",
+0,
+"qandaydir",
+"a"
+],
+[
+"… dog barked (o'sha it)",
+1,
+"ma'lum",
+"the"
+],
+[
+"… dogs are loyal (umuman)",
+2,
+"umuman",
+"—"
+],
+[
+"She is … teacher",
+0,
+"kasb",
+"a"
+],
+[
+"… moon is bright",
+1,
+"yagona",
+"the"
+],
+[
+"I live in … Samarkand",
+2,
+"shahar",
+"—"
+],
+[
+"I bought … car",
+0,
+"birinchi",
+"a"
+],
+[
+"… car is red (o'sha)",
+1,
+"ma'lum",
+"the"
+],
+[
+"… life is short",
+2,
+"umuman",
+"—"
+],
+[
+"He's … engineer",
+0,
+"kasb",
+"an"
+],
+[
+"… best film ever",
+1,
+"eng",
+"the"
+],
+[
+"… water is important (umuman)",
+2,
+"umuman",
+"—"
+],
+[
+"I need … umbrella",
+0,
+"bittasi",
+"an"
+],
+[
+"Close … window (xonadagi)",
+1,
+"aniq",
+"the"
+],
+[
+"We visited … Uzbekistan",
+2,
+"mamlakat",
+"—"
+],
+[
+"… Black Sea",
+1,
+"dengiz",
+"the"
+],
+[
+"… UK",
+1,
+"qisqartma",
+"the"
+],
+[
+"… music makes me happy (umuman)",
+2,
+"umuman",
+"—"
+],
+[
+"What … beautiful day!",
+0,
+"bittasi",
+"a"
+],
+[
+"… first time",
+1,
+"tartib",
+"the"
+]
+]
 }
 ]
 }
