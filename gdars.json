@@ -23207,6 +23207,531 @@
 "would have"
 ]
 ]
+},
+{
+"id": "en-b2-4",
+"lv": "B2",
+"o": 4,
+"t": "Grammatika: Mixed conditionals",
+"s": "Aralash shart gaplar: «Kecha uxlaganimda, hozir charchamagan bo'lardim», «Ingliz tilini bilganimda, o'sha ishni olgan bo'lardim»",
+"rule": [
+[
+"r",
+"o'tmish sabab → hozirgi natija",
+"If + had + V3, would + fe'l",
+"If I had slept, I wouldn't be tired now."
+],
+[
+"b",
+"hozirgi holat → o'tmish natija",
+"If + o'tgan, would have + V3",
+"If I spoke English, I would have got the job."
+],
+[
+"y",
+"signal: now, today / yesterday, last year",
+"vaqt so'zlariga qarang",
+""
+],
+[
+"g",
+"3-shart + 2-shart aralashmasi",
+"had + V3 … would …",
+""
+]
+],
+"rnote": "Har qismning o'z vaqti bor: o'tmish qismi — had + V3 / would have; hozir qismi — o'tgan shakl / would",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "🔀",
+"t": "Mixed"
+},
+"say": "Salom! Ali esnayapti: «Kecha erta uxlaganimda, hozir bunchalik charchamagan bo'lardim». Sabab — o'tmishda (kecha), natija — hozir! Bu ikki shartning aralashmasi. Hayotda biz ko'pincha aynan shunday gapiramiz. Bu B2 ning eng «aqlli» mavzularidan biri."
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"[Kecha] uxla[ganimda]…",
+"o'tmish sabab: had + V3",
+"r"
+],
+"b": [
+"…[hozir] charchamas [edim].",
+"hozirgi natija: would + fe'l",
+"b"
+]
+},
+"say": "Birinchi tur: o'tmish → hozir. **If I had slept well, I wouldn't be tired now** — yaxshi uxlaganimda, hozir charchamagan bo'lardim. Sabab qismi — 3-shartdan (**had slept**), natija qismi — 2-shartdan (**wouldn't be**). Natijada **now** so'zi — kalit!",
+"ask": {
+"q": "«O'sha ishni olganimda, hozir boy bo'lardim»?",
+"o": [
+"If I had taken that job, I would be rich now.",
+"If I took that job, I would have been rich now.",
+"If I had taken that job, I will be rich now."
+],
+"ok": "Barakalla! had taken (o'tmish), would be (hozir).",
+"no": "O'tmish sabab — had taken, hozir natija — would be."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"Ingliz tilini bil[ganimda] (umuman)…",
+"hozirgi holat: o'tgan shakl",
+"b"
+],
+"b": [
+"…o'sha ishni olgan bo'lardim (o'tgan oy).",
+"o'tmish natija: would have + V3",
+"r"
+]
+},
+"say": "Ikkinchi tur: doimiy holat → o'tmish natija. **If I spoke English, I would have got that job** — ingliz tilini bilganimda (umuman bilmayman), o'sha ishni olgan bo'lardim. **If she weren't so shy, she would have said something** — u bunchalik uyatchan bo'lmaganida, nimadir degan bo'lardi.",
+"ask": {
+"q": "«Men qo'rqoq bo'lmaganimda, o'shanda unga aytgan bo'lardim»?",
+"o": [
+"If I weren't a coward, I would have told her.",
+"If I hadn't been a coward, I would tell her now.",
+"If I weren't a coward, I will have told her."
+],
+"ok": "Zo'r! Doimiy holat — weren't, o'tmish — would have told.",
+"no": "Doimiy xususiyat — weren't, o'tmishdagi natija — would have told."
+}
+},
+{
+"v": {
+"k": "boxes",
+"b": [
+[
+"r",
+"⏪➡️🕐",
+"had V3 → would",
+"o'tmish → hozir"
+],
+[
+"b",
+"🕐➡️⏪",
+"o'tgan → would have V3",
+"hozir → o'tmish"
+]
+],
+"fly": [
+"…now",
+"r",
+"would"
+]
+},
+"say": "Kalit — vaqt so'zlari: natijada **now, today, still** bo'lsa — **would + fe'l**. Natija o'tmishda (**yesterday, last year, then**) — **would have + V3**. Har qismga alohida qarang: u qachon haqida?",
+"ask": {
+"q": "«Kecha dorini ichganimda, hozir sog' bo'lardim»?",
+"o": [
+"If I had taken the medicine yesterday, I would be fine now.",
+"If I took the medicine yesterday, I would have been fine now.",
+"If I had taken the medicine yesterday, I would have be fine now."
+],
+"ok": "Ajoyib! Kecha → had taken, hozir → would be.",
+"no": "Sabab kecha — had taken, natija hozir — would be."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"If I [hadn't met] you, I [wouldn't be] so happy now.",
+"o'tmish → hozir",
+"r"
+],
+[
+"If he [were] taller, he [would have become] a player.",
+"hozir → o'tmish",
+"b"
+]
+]
+},
+"say": "Romantik misol: **If I hadn't met you, I wouldn't be so happy now** — seni uchratmaganimda, hozir bunchalik baxtli bo'lmasdim. Sport: **If he were taller, he would have become a basketball player** — bo'yi balandroq bo'lganida, basketbolchi bo'lgan bo'lardi.",
+"ask": {
+"q": "«Seni uchratmaganimda, hozir boshqa shaharda yashardim»?",
+"o": [
+"If I hadn't met you, I would live in another city now.",
+"If I didn't meet you, I would have lived in another city now.",
+"If I hadn't met you, I will live in another city now."
+],
+"ok": "Qoyil! hadn't met → would live now.",
+"no": "O'tmish → hozir: hadn't met, would live now."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: o'tmish sabab → hozirgi natija: **If + had V3, would + fe'l (now)**. Doimiy holat → o'tmish natija: **If + o'tgan, would have + V3**. Har qismning vaqtiga qarang! Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+990401,
+"If I had slept well, I wouldn't be tired now.",
+"Yaxshi uxlaganimda, hozir charchamagan bo'lardim.",
+"😴",
+"had slept → wouldn't be now",
+[
+"If I slept well, I wouldn't have been tired now.",
+"If I had slept well, I won't be tired now."
+]
+],
+[
+990402,
+"If I spoke English, I would have got that job.",
+"Ingliz tilini bilganimda, o'sha ishni olgan bo'lardim.",
+"💼",
+"spoke → would have got",
+[
+"If I had spoken English, I would get that job last month.",
+"If I spoke English, I will have got that job."
+]
+],
+[
+990403,
+"If I had taken that job, I would be rich now.",
+"O'sha ishni olganimda, hozir boy bo'lardim.",
+"💰",
+"had taken → would be",
+[
+"If I took that job, I would have been rich now.",
+"If I had taken that job, I will be rich now."
+]
+],
+[
+990404,
+"If she weren't so shy, she would have said something.",
+"Uyatchan bo'lmaganida, nimadir degan bo'lardi.",
+"🙈",
+"weren't → would have said",
+[
+"If she hadn't been shy, she would say something then.",
+"If she weren't so shy, she will have said something."
+]
+],
+[
+990405,
+"If I hadn't met you, I wouldn't be so happy now.",
+"Seni uchratmaganimda, hozir bunchalik baxtli bo'lmasdim.",
+"❤️",
+"hadn't met → wouldn't be",
+[
+"If I didn't meet you, I wouldn't have been happy now.",
+"If I hadn't met you, I won't be so happy now."
+]
+],
+[
+990406,
+"If he were taller, he would have become a player.",
+"Bo'yi balandroq bo'lganida, o'yinchi bo'lgan bo'lardi.",
+"🏀",
+"were → would have become",
+[
+"If he had been taller, he would become a player then.",
+"If he were taller, he will have become a player."
+]
+],
+[
+990407,
+"If I had studied medicine, I would be a doctor now.",
+"Tibbiyotni o'qiganimda, hozir shifokor bo'lardim.",
+"🩺",
+"had studied → would be now",
+[
+"If I studied medicine, I would have been a doctor now.",
+"If I had studied medicine, I will be a doctor now."
+]
+],
+[
+990408,
+"If I weren't afraid of flying, I would have visited you.",
+"Uchishdan qo'rqmaganimda, oldingga borgan bo'lardim.",
+"✈️",
+"weren't → would have visited",
+[
+"If I hadn't been afraid, I would visit you then.",
+"If I weren't afraid of flying, I will have visited you."
+]
+],
+[
+990409,
+"If we had left earlier, we would be there now.",
+"Ertaroq chiqqanimizda, hozir u yerda bo'lardik.",
+"🚗",
+"had left → would be now",
+[
+"If we left earlier, we would have been there now.",
+"If we had left earlier, we will be there now."
+]
+],
+[
+990410,
+"If she had saved money, she wouldn't have problems now.",
+"Pul yiqqanida, hozir muammolari bo'lmasdi.",
+"🏦",
+"had saved → wouldn't have now",
+[
+"If she saved money, she wouldn't have had problems now.",
+"If she had saved money, she won't have problems now."
+]
+],
+[
+990411,
+"If you knew him, you wouldn't have trusted him.",
+"Uni bilganingda, unga ishonmagan bo'larding.",
+"🤨",
+"knew → wouldn't have trusted",
+[
+"If you had known him, you wouldn't trust him then.",
+"If you knew him, you won't have trusted him."
+]
+],
+[
+990412,
+"If it hadn't rained, the ground wouldn't be wet now.",
+"Yomg'ir yog'maganida, hozir yer ho'l bo'lmasdi.",
+"💧",
+"hadn't rained → wouldn't be now",
+[
+"If it didn't rain, the ground wouldn't have been wet now.",
+"If it hadn't rained, the ground won't be wet now."
+]
+]
+],
+"q": [
+[
+"If I had slept well, I ___ be tired now.",
+"wouldn't",
+"wouldn't have",
+"won't",
+"hozir → would",
+"If I had slept well, I wouldn't be tired now.",
+"Charchamasdim."
+],
+[
+"If I ___ English, I would have got that job.",
+"spoke",
+"had spoke",
+"speak",
+"doimiy → o'tgan",
+"If I spoke English, I would have got that job.",
+"Bilganimda."
+],
+[
+"If I had taken that job, I would ___ rich now.",
+"be",
+"have been",
+"being",
+"now → would be",
+"If I had taken that job, I would be rich now.",
+"Boy bo'lardim."
+],
+[
+"If she ___ so shy, she would have said something.",
+"weren't",
+"hadn't been then",
+"isn't",
+"doimiy → weren't",
+"If she weren't so shy, she would have said something.",
+"Uyatchan bo'lmaganida."
+],
+[
+"If I ___ met you, I wouldn't be so happy now.",
+"hadn't",
+"didn't",
+"haven't",
+"o'tmish → hadn't",
+"If I hadn't met you, I wouldn't be so happy now.",
+"Uchratmaganimda."
+],
+[
+"If he were taller, he would ___ become a player.",
+"have",
+"had",
+"be",
+"o'tmish natija → would have",
+"If he were taller, he would have become a player.",
+"O'yinchi bo'lgan bo'lardi."
+],
+[
+"If I had studied medicine, I would ___ a doctor now.",
+"be",
+"have been",
+"been",
+"now → would be",
+"If I had studied medicine, I would be a doctor now.",
+"Shifokor bo'lardim."
+],
+[
+"If we ___ left earlier, we would be there now.",
+"had",
+"have",
+"would",
+"o'tmish → had",
+"If we had left earlier, we would be there now.",
+"Ertaroq chiqqanimizda."
+],
+[
+"If you knew him, you wouldn't have ___ him.",
+"trusted",
+"trust",
+"trusting",
+"would have + V3",
+"If you knew him, you wouldn't have trusted him.",
+"Ishonmagan bo'larding."
+],
+[
+"If it hadn't rained, the ground wouldn't ___ wet now.",
+"be",
+"have been",
+"being",
+"now → be",
+"If it hadn't rained, the ground wouldn't be wet now.",
+"Yer ho'l bo'lmasdi."
+]
+],
+"bins": [
+[
+"r",
+"⏪➡️🕐",
+"had V3 … would (now)"
+],
+[
+"b",
+"🕐➡️⏪",
+"o'tgan … would have V3"
+]
+],
+"box": [
+[
+"Kecha uxlaganimda → hozir charchamasdim",
+0,
+"o'tmish → hozir",
+"had slept / wouldn't be"
+],
+[
+"Ingliz tilini bilganimda → o'tgan oy ishni olardim",
+1,
+"hozir → o'tmish",
+"spoke / would have got"
+],
+[
+"Ishni olganimda → hozir boy bo'lardim",
+0,
+"o'tmish → hozir",
+"had taken / would be"
+],
+[
+"Uyatchan bo'lmaganida → o'shanda aytgan bo'lardi",
+1,
+"hozir → o'tmish",
+"weren't / would have said"
+],
+[
+"Seni uchratmaganimda → hozir baxtli bo'lmasdim",
+0,
+"o'tmish → hozir",
+"hadn't met / wouldn't be"
+],
+[
+"Bo'yi baland bo'lganida → o'yinchi bo'lgan bo'lardi",
+1,
+"hozir → o'tmish",
+"were / would have become"
+],
+[
+"Tibbiyotni o'qiganimda → hozir shifokor bo'lardim",
+0,
+"o'tmish → hozir",
+"had studied / would be"
+],
+[
+"Qo'rqmaganimda → borgan bo'lardim",
+1,
+"hozir → o'tmish",
+"weren't / would have visited"
+],
+[
+"Erta chiqqanimizda → hozir u yerda bo'lardik",
+0,
+"o'tmish → hozir",
+"had left / would be"
+],
+[
+"Uni bilganingda → ishonmagan bo'larding",
+1,
+"hozir → o'tmish",
+"knew / wouldn't have trusted"
+],
+[
+"Pul yiqqanida → hozir muammo bo'lmasdi",
+0,
+"o'tmish → hozir",
+"had saved / wouldn't have"
+],
+[
+"Aqlliroq bo'lganimda → o'sha xatoni qilmasdim",
+1,
+"hozir → o'tmish",
+"were / wouldn't have made"
+],
+[
+"Yomg'ir yog'maganida → hozir yer quruq bo'lardi",
+0,
+"o'tmish → hozir",
+"hadn't rained / would be"
+],
+[
+"Haydashni bilganimda → seni olib ketgan bo'lardim",
+1,
+"hozir → o'tmish",
+"could drive / would have picked"
+],
+[
+"Nonushta qilganimda → hozir och bo'lmasdim",
+0,
+"o'tmish → hozir",
+"had eaten / wouldn't be"
+],
+[
+"Dangasa bo'lmaganida → imtihondan o'tgan bo'lardi",
+1,
+"hozir → o'tmish",
+"weren't / would have passed"
+],
+[
+"Dori ichganimda → hozir sog' bo'lardim",
+0,
+"o'tmish → hozir",
+"had taken / would be"
+],
+[
+"Rus tilini bilganimda → kinoni tushungan bo'lardim",
+1,
+"hozir → o'tmish",
+"knew / would have understood"
+],
+[
+"O'sha uyni sotib olganimizda → hozir boy bo'lardik",
+0,
+"o'tmish → hozir",
+"had bought / would be"
+],
+[
+"Band bo'lmaganimda → ziyofatga borgan bo'lardim",
+1,
+"hozir → o'tmish",
+"weren't / would have gone"
+]
+]
 }
 ]
 }
