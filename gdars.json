@@ -12392,6 +12392,548 @@
 "+ to"
 ]
 ]
+},
+{
+"id": "en-b1-1",
+"lv": "B1",
+"o": 1,
+"t": "Grammatika: I have been, have you ever…?",
+"s": "Present Perfect: hayot tajribasi. «Men Londonda bo'lganman», «Hech palov yeganmisan?»",
+"rule": [
+[
+"b",
+"I · you · we · they + have + V3",
+"have seen",
+"I have seen it."
+],
+[
+"r",
+"he · she · it + has + V3",
+"has been",
+"She has been to Paris."
+],
+[
+"y",
+"tajriba savoli: ever — hech",
+"Have you ever…?",
+"Have you ever tried plov?"
+],
+[
+"g",
+"hech qachon: never",
+"have never + V3",
+"I've never been there."
+]
+],
+"rnote": "V3 — fe'lning 3-shakli: work → worked, go → gone, see → seen, be → been. Qachonligi aytilmaydi!",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "🌍",
+"t": "Have you ever…?"
+},
+"say": "Salom! B1 ga xush kelibsiz! Lola yangi do'stidan so'rayapti: «Hech Londonda bo'lganmisan? Men hali hech qachon samolyotda uchmaganman». Hayotdagi tajriba haqida gapirish — qachonligi muhim emas, muhimi bor yoki yo'q. Buning uchun **Present Perfect** bor."
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"Londonda bo'l[ganman]",
+"o'zbekcha: -gan tajriba",
+"b"
+],
+"b": [
+"I [have been] to London.",
+"have + V3",
+"r"
+]
+},
+"say": "O'zbekchadagi **-ganman** ga juda o'xshaydi: ko'rganman, bo'lganman. Inglizchada: **have + fe'lning 3-shakli**: **I have been to London** — Londonda bo'lganman. **I have seen this film** — bu filmni ko'rganman. Qisqasi: **I've been**.",
+"ask": {
+"q": "«Men bu kitobni o'qiganman»?",
+"o": [
+"I have read this book.",
+"I have readed this book.",
+"I has read this book."
+],
+"ok": "Barakalla! have + read (3-shakl).",
+"no": "have + V3: I have read this book."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"work → work[ed]",
+"-ed fe'llar: 2 = 3",
+"b"
+],
+[
+"go → went → [gone]",
+"noto'g'ri: alohida 3-shakl",
+"r"
+],
+[
+"see → saw → [seen]",
+"",
+"r"
+],
+[
+"be → was → [been]",
+"",
+"r"
+]
+]
+},
+"say": "3-shakl: oddiy fe'llarda o'tgan zamon bilan bir xil: **worked, played, visited**. Noto'g'rilarda — alohida, yodlanadi: **go — gone**, **see — seen**, **be — been**, **eat — eaten**, **do — done**, **write — written**. Bosib eshiting!",
+"ask": {
+"q": "«Men palov yeganman»? (eat)",
+"o": [
+"I have eaten plov.",
+"I have ate plov.",
+"I have eat plov."
+],
+"ok": "Zo'r! eat → eaten.",
+"no": "eat ning 3-shakli — eaten."
+}
+},
+{
+"v": {
+"k": "boxes",
+"b": [
+[
+"b",
+"👥",
+"have",
+"I, you, we, they"
+],
+[
+"r",
+"👤",
+"has",
+"he, she, it"
+]
+],
+"fly": [
+"[she]",
+"r",
+"has"
+]
+},
+"say": "**he, she, it** — **has**: **She has been to Paris** — u Parijda bo'lgan. **My father has visited Japan**. Qolganlar — **have**. A1 dagi **have/has** bilan bir xil! Qisqasi: **she's been**, **he's seen**.",
+"ask": {
+"q": "My brother ___ never seen the sea.",
+"o": [
+"has",
+"have",
+"is"
+],
+"ok": "Ajoyib! brother = he → has.",
+"no": "Akam = he → has."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"Have you [ever] been to Samarkand?",
+"hech Samarqandda bo'lganmisan?",
+"y"
+],
+[
+"I've [never] flown.",
+"hech qachon uchmaganman",
+"g"
+],
+[
+"Yes, I [have]. · No, I [haven't].",
+"qisqa javob",
+"b"
+]
+]
+},
+"say": "Tajriba savoli — **ever** (hech): **Have you ever been to Samarkand?** — hech Samarqandda bo'lganmisan? Hech qachon — **never**: **I've never flown** — hech qachon uchmaganman. Javob: **Yes, I have** / **No, I haven't**.",
+"ask": {
+"q": "«Hech sushi yeganmisan?»",
+"o": [
+"Have you ever eaten sushi?",
+"Did you ever eaten sushi?",
+"Have you ever ate sushi?"
+],
+"ok": "Qoyil! Have you ever + eaten.",
+"no": "Have you ever + V3: eaten."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: tajriba (qachonligi muhim emas) — **have/has + V3**: I've been, she's seen. Savol — **Have you ever…?**, hech qachon — **never**. 3-shakllar: been, gone, seen, eaten, done. Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+980101,
+"I have been to London.",
+"Londonda bo'lganman.",
+"🇬🇧",
+"have + been",
+[
+"I have was to London.",
+"I has been to London."
+]
+],
+[
+980102,
+"She has seen this film.",
+"U bu filmni ko'rgan.",
+"🎬",
+"she → has + seen",
+[
+"She have seen this film.",
+"She has saw this film."
+]
+],
+[
+980103,
+"Have you ever tried plov?",
+"Hech palov tatib ko'rganmisan?",
+"🍚",
+"Have you ever…?",
+[
+"Did you ever tried plov?",
+"Have you ever try plov?"
+]
+],
+[
+980104,
+"I've never flown.",
+"Hech qachon uchmaganman.",
+"✈️",
+"never + flown",
+[
+"I've never flew.",
+"I haven't never flown."
+]
+],
+[
+980105,
+"We have visited Samarkand.",
+"Biz Samarqandda bo'lganmiz.",
+"🕌",
+"we → have",
+[
+"We has visited Samarkand.",
+"We have visit Samarkand."
+]
+],
+[
+980106,
+"He has written a book.",
+"U kitob yozgan.",
+"📖",
+"write → written",
+[
+"He has wrote a book.",
+"He have written a book."
+]
+],
+[
+980107,
+"Have you ever been to Moscow?",
+"Hech Moskvada bo'lganmisan?",
+"🏙️",
+"ever + been",
+[
+"Have you ever went to Moscow?",
+"Did you ever been to Moscow?"
+]
+],
+[
+980108,
+"No, I haven't.",
+"Yo'q, bo'lmaganman.",
+"❌",
+"qisqa javob",
+[
+"No, I didn't have.",
+"No, I hasn't."
+]
+],
+[
+980109,
+"My father has never smoked.",
+"Otam hech qachon chekmagan.",
+"🚭",
+"he → has never",
+[
+"My father have never smoked.",
+"My father has never smoke."
+]
+],
+[
+980110,
+"I have eaten sushi.",
+"Sushi yeganman.",
+"🍣",
+"eat → eaten",
+[
+"I have ate sushi.",
+"I have eat sushi."
+]
+],
+[
+980111,
+"They have done it before.",
+"Ular buni ilgari qilgan.",
+"✅",
+"do → done",
+[
+"They have did it before.",
+"They has done it before."
+]
+],
+[
+980112,
+"Has she ever met a famous person?",
+"U hech mashhur odamni uchratganmi?",
+"⭐",
+"Has she ever + met",
+[
+"Have she ever met a famous person?",
+"Has she ever meet a famous person?"
+]
+]
+],
+"q": [
+[
+"I have ___ to London.",
+"been",
+"was",
+"be",
+"be → been",
+"I have been to London.",
+"Londonda bo'lganman."
+],
+[
+"She ___ seen this film.",
+"has",
+"have",
+"is",
+"she → has",
+"She has seen this film.",
+"Filmni ko'rgan."
+],
+[
+"Have you ___ tried plov?",
+"ever",
+"never",
+"yet",
+"tajriba savoli → ever",
+"Have you ever tried plov?",
+"Hech tatib ko'rganmisan?"
+],
+[
+"I've ___ flown.",
+"never",
+"ever",
+"not never",
+"hech qachon → never",
+"I've never flown.",
+"Hech uchmaganman."
+],
+[
+"He has ___ a book.",
+"written",
+"wrote",
+"write",
+"write → written",
+"He has written a book.",
+"Kitob yozgan."
+],
+[
+"I have ___ sushi.",
+"eaten",
+"ate",
+"eat",
+"eat → eaten",
+"I have eaten sushi.",
+"Sushi yeganman."
+],
+[
+"They have ___ it before.",
+"done",
+"did",
+"do",
+"do → done",
+"They have done it before.",
+"Ilgari qilgan."
+],
+[
+"My father ___ never smoked.",
+"has",
+"have",
+"is",
+"he → has",
+"My father has never smoked.",
+"Hech chekmagan."
+],
+[
+"No, I ___.",
+"haven't",
+"didn't",
+"hasn't",
+"I → haven't",
+"No, I haven't.",
+"Yo'q."
+],
+[
+"___ she ever met a famous person?",
+"Has",
+"Have",
+"Did",
+"she → Has",
+"Has she ever met a famous person?",
+"Uchratganmi?"
+]
+],
+"bins": [
+[
+"b",
+"👥",
+"have"
+],
+[
+"r",
+"👤",
+"has"
+]
+],
+"box": [
+[
+"I … been",
+0,
+"men",
+"I → have"
+],
+[
+"she … seen",
+1,
+"u",
+"she → has"
+],
+[
+"we … visited",
+0,
+"biz",
+"we → have"
+],
+[
+"he … written",
+1,
+"u",
+"he → has"
+],
+[
+"they … done",
+0,
+"ular",
+"they → have"
+],
+[
+"it … rained",
+1,
+"u",
+"it → has"
+],
+[
+"you … eaten",
+0,
+"sen",
+"you → have"
+],
+[
+"my father … smoked",
+1,
+"otam",
+"= he"
+],
+[
+"my parents … travelled",
+0,
+"ota-onam",
+"= they"
+],
+[
+"Lola … met",
+1,
+"Lola",
+"= she"
+],
+[
+"Ali and I … tried",
+0,
+"Ali va men",
+"= we"
+],
+[
+"the shop … opened",
+1,
+"do'kon",
+"= it"
+],
+[
+"my friends … gone",
+0,
+"do'stlarim",
+"= they"
+],
+[
+"my sister … flown",
+1,
+"opam",
+"= she"
+],
+[
+"I … never seen",
+0,
+"men",
+"I → have"
+],
+[
+"the teacher … read",
+1,
+"o'qituvchi",
+"= he/she"
+],
+[
+"the children … eaten",
+0,
+"bolalar",
+"= they"
+],
+[
+"the cat … slept",
+1,
+"mushuk",
+"= it"
+],
+[
+"you and Ali … been",
+0,
+"sen va Ali",
+"= you"
+],
+[
+"he … never lied",
+1,
+"u",
+"he → has"
+]
+]
 }
 ]
 }
