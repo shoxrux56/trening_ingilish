@@ -17149,6 +17149,540 @@
 "were caught"
 ]
 ]
+},
+{
+"id": "en-b1-10",
+"lv": "B1",
+"o": 10,
+"t": "Grammatika: who, which, that, where",
+"s": "Aniqlovchi gaplar: «Menga yordam bergan odam», «Men olgan telefon», «Men tug'ilgan shahar»",
+"rule": [
+[
+"b",
+"odam uchun",
+"who",
+"the man who helped me"
+],
+[
+"r",
+"narsa, hayvon uchun",
+"which",
+"the phone which I bought"
+],
+[
+"g",
+"odam ham, narsa ham (og'zaki)",
+"that",
+"the book that I read"
+],
+[
+"y",
+"joy uchun",
+"where",
+"the city where I was born"
+]
+],
+"rnote": "O'zbekcha «-gan», «-digan» = inglizcha who/which/that. Tartib teskari: ot + who + izoh",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "🔗",
+"t": "The man who…"
+},
+"say": "Salom! O'zbekchada «Menga yordam bergan odam», «Men olgan telefon» deymiz. Ruschada buning uchun **который** ni o'rgangan edik. Inglizchada ham shunday bog'lovchilar bor, faqat ular to'rtta: odam, narsa, joyga qarab tanlanadi."
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"menga yordam ber[gan] odam",
+"o'zbekcha: izoh oldinda",
+"b"
+],
+"b": [
+"the man [who] helped me",
+"inglizcha: ot + who + izoh",
+"r"
+]
+},
+"say": "Tartib teskari: avval ot, keyin **who/which** va izoh: **the man who helped me** — menga yordam bergan odam. **The girl who lives next door** — qo'shnimizda yashaydigan qiz. Odam haqida — **who**.",
+"ask": {
+"q": "«Ingliz tilini o'rgatadigan o'qituvchi»?",
+"o": [
+"the teacher who teaches English",
+"the teacher which teaches English",
+"the teacher where teaches English"
+],
+"ok": "Barakalla! Odam — who.",
+"no": "O'qituvchi — odam: who."
+}
+},
+{
+"v": {
+"k": "boxes",
+"b": [
+[
+"b",
+"🧑",
+"who",
+"odam"
+],
+[
+"r",
+"📦",
+"which",
+"narsa, hayvon"
+],
+[
+"y",
+"📍",
+"where",
+"joy"
+]
+],
+"fly": [
+"the phone",
+"r",
+"which"
+]
+},
+"say": "Uchta quti: odam — **who**: **the woman who called**. Narsa yoki hayvon — **which**: **the phone which I bought** — men olgan telefon, **the dog which bit me** — meni tishlagan it. Joy — **where**: **the city where I was born** — men tug'ilgan shahar.",
+"ask": {
+"q": "«Biz uchrashgan kafe»?",
+"o": [
+"the cafe where we met",
+"the cafe who we met",
+"the cafe which we met"
+],
+"ok": "Zo'r! Joy — where.",
+"no": "Kafe — joy: where we met."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"the book [that] I read",
+"og'zaki: that — hammaga",
+"g"
+],
+"b": [
+"the book [which] I read",
+"rasmiyroq",
+"r"
+]
+},
+"say": "**that** — universal: odam uchun ham, narsa uchun ham, ayniqsa og'zaki nutqda: **the book that I read**, **the man that I saw**. Shubha bo'lsa — **that** deng, deyarli doim to'g'ri bo'ladi! Faqat joy uchun **where** yaxshiroq.",
+"ask": {
+"q": "«Sen menga bergan sovg'a»?",
+"o": [
+"the present that you gave me",
+"the present who you gave me",
+"the present where you gave me"
+],
+"ok": "Ajoyib! that — narsa uchun ham.",
+"no": "Narsa — that/which: the present that you gave me."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"the film [that] I watched",
+"that tushib qolishi mumkin",
+"b"
+],
+"b": [
+"the film I watched",
+"xuddi o'sha ma'no",
+"g"
+]
+},
+"say": "Yengillik: agar keyin yangi egasi bo'lsa (**I, you, she**…), **that/which/who** ni tushirib qoldirish mumkin: **the film I watched yesterday** — kecha ko'rgan filmim. **the girl I love** — men sevgan qiz. Inglizlar shunday gapirishni yaxshi ko'radi!",
+"ask": {
+"q": "Qaysi biri to'g'ri va tabiiy?",
+"o": [
+"This is the car I bought.",
+"This is the car I bought it.",
+"This is the car who I bought."
+],
+"ok": "Qoyil! which tushib qoldi.",
+"no": "the car I bought — «it» qo'shilmaydi."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: o'zbekcha «-gan» = ot + **who** (odam), **which** (narsa), **where** (joy), **that** (universal). Yangi ega bo'lsa — tushirib qoldirish mumkin: the film I watched. Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+981001,
+"The man who helped me is a doctor.",
+"Menga yordam bergan odam shifokor.",
+"👨‍⚕️",
+"odam → who",
+[
+"The man which helped me is a doctor.",
+"The man where helped me is a doctor."
+]
+],
+[
+981002,
+"This is the phone which I bought.",
+"Bu men olgan telefon.",
+"📱",
+"narsa → which",
+[
+"This is the phone who I bought.",
+"This is the phone which I bought it."
+]
+],
+[
+981003,
+"This is the city where I was born.",
+"Bu men tug'ilgan shahar.",
+"🏙️",
+"joy → where",
+[
+"This is the city who I was born.",
+"This is the city which I was born."
+]
+],
+[
+981004,
+"The book that I read was great.",
+"Men o'qigan kitob ajoyib edi.",
+"📖",
+"that → universal",
+[
+"The book who I read was great.",
+"The book where I read was great."
+]
+],
+[
+981005,
+"The girl who lives next door is a singer.",
+"Qo'shnimizda yashaydigan qiz — qo'shiqchi.",
+"🎤",
+"odam → who",
+[
+"The girl which lives next door is a singer.",
+"The girl who she lives next door is a singer."
+]
+],
+[
+981006,
+"That's the cafe where we met.",
+"Bu biz uchrashgan kafe.",
+"☕",
+"joy → where",
+[
+"That's the cafe who we met.",
+"That's the cafe which we met."
+]
+],
+[
+981007,
+"The film I watched yesterday was boring.",
+"Kecha ko'rgan filmim zerikarli edi.",
+"🎬",
+"that tushib qoldi",
+[
+"The film I watched it yesterday was boring.",
+"The film who I watched yesterday was boring."
+]
+],
+[
+981008,
+"The dog which bit me was big.",
+"Meni tishlagan it katta edi.",
+"🐕",
+"hayvon → which",
+[
+"The dog who bit me it was big.",
+"The dog where bit me was big."
+]
+],
+[
+981009,
+"I have a friend who speaks Chinese.",
+"Xitoycha gapiradigan do'stim bor.",
+"🗣️",
+"odam → who",
+[
+"I have a friend which speaks Chinese.",
+"I have a friend who speak Chinese."
+]
+],
+[
+981010,
+"Thank you for the present you gave me.",
+"Menga bergan sovg'ang uchun rahmat.",
+"🎁",
+"that tushib qoldi",
+[
+"Thank you for the present who you gave me.",
+"Thank you for the present you gave me it."
+]
+],
+[
+981011,
+"Is this the bus that goes to the airport?",
+"Bu aeroportga boradigan avtobusmi?",
+"🚌",
+"that → narsa",
+[
+"Is this the bus who goes to the airport?",
+"Is this the bus where goes to the airport?"
+]
+],
+[
+981012,
+"The hotel where we stayed was cheap.",
+"Biz to'xtagan mehmonxona arzon edi.",
+"🏨",
+"joy → where",
+[
+"The hotel who we stayed was cheap.",
+"The hotel which we stayed was cheap."
+]
+]
+],
+"q": [
+[
+"The man ___ helped me is a doctor.",
+"who",
+"which",
+"where",
+"odam → who",
+"The man who helped me is a doctor.",
+"Yordam bergan odam."
+],
+[
+"This is the phone ___ I bought.",
+"which",
+"who",
+"where",
+"narsa → which",
+"This is the phone which I bought.",
+"Men olgan telefon."
+],
+[
+"This is the city ___ I was born.",
+"where",
+"which",
+"who",
+"joy → where",
+"This is the city where I was born.",
+"Tug'ilgan shahrim."
+],
+[
+"The girl ___ lives next door is a singer.",
+"who",
+"which",
+"where",
+"odam → who",
+"The girl who lives next door is a singer.",
+"Qo'shni qiz."
+],
+[
+"That's the cafe ___ we met.",
+"where",
+"who",
+"which",
+"joy → where",
+"That's the cafe where we met.",
+"Uchrashgan kafe."
+],
+[
+"The dog ___ bit me was big.",
+"which",
+"who",
+"where",
+"hayvon → which",
+"The dog which bit me was big.",
+"Tishlagan it."
+],
+[
+"I have a friend ___ speaks Chinese.",
+"who",
+"which",
+"where",
+"odam → who",
+"I have a friend who speaks Chinese.",
+"Xitoycha gapiradigan do'st."
+],
+[
+"Is this the bus ___ goes to the airport?",
+"that",
+"who",
+"where",
+"narsa → that",
+"Is this the bus that goes to the airport?",
+"Aeroportga boradigan avtobus."
+],
+[
+"The hotel ___ we stayed was cheap.",
+"where",
+"who",
+"which",
+"joy → where",
+"The hotel where we stayed was cheap.",
+"To'xtagan mehmonxona."
+],
+[
+"The film I watched ___ boring.",
+"was",
+"it was",
+"which was it",
+"that tushdi",
+"The film I watched was boring.",
+"Ko'rgan filmim zerikarli."
+]
+],
+"bins": [
+[
+"b",
+"🧑",
+"who"
+],
+[
+"r",
+"📦",
+"which"
+],
+[
+"y",
+"📍",
+"where"
+]
+],
+"box": [
+[
+"the man … helped me",
+0,
+"odam",
+"who"
+],
+[
+"the phone … I bought",
+1,
+"narsa",
+"which"
+],
+[
+"the city … I was born",
+2,
+"joy",
+"where"
+],
+[
+"the girl … sings",
+0,
+"odam",
+"who"
+],
+[
+"the dog … bit me",
+1,
+"hayvon",
+"which"
+],
+[
+"the cafe … we met",
+2,
+"joy",
+"where"
+],
+[
+"the teacher … taught me",
+0,
+"odam",
+"who"
+],
+[
+"the car … broke down",
+1,
+"narsa",
+"which"
+],
+[
+"the school … I studied",
+2,
+"joy",
+"where"
+],
+[
+"the doctor … cured me",
+0,
+"odam",
+"who"
+],
+[
+"the book … changed my life",
+1,
+"narsa",
+"which"
+],
+[
+"the hotel … we stayed",
+2,
+"joy",
+"where"
+],
+[
+"the friend … called",
+0,
+"odam",
+"who"
+],
+[
+"the cat … sleeps here",
+1,
+"hayvon",
+"which"
+],
+[
+"the village … my grandma lives",
+2,
+"joy",
+"where"
+],
+[
+"the people … live here",
+0,
+"odam",
+"who"
+],
+[
+"the bus … goes to the airport",
+1,
+"narsa",
+"which"
+],
+[
+"the park … we played",
+2,
+"joy",
+"where"
+],
+[
+"the boy … won",
+0,
+"odam",
+"who"
+],
+[
+"the song … I love",
+1,
+"narsa",
+"which"
+]
+]
 }
 ]
 }
