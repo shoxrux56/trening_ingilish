@@ -10709,6 +10709,541 @@
 "the highest"
 ]
 ]
+},
+{
+"id": "en-a2-11",
+"lv": "A2",
+"o": 11,
+"t": "Grammatika: some, any, much, many",
+"s": "Miqdor: «biroz non», «hech qanday savol yo'q», «ko'p pul», «ko'p do'st», «qancha?»",
+"rule": [
+[
+"g",
+"biroz, bir nechta (+ gap)",
+"some",
+"I have some money."
+],
+[
+"r",
+"inkor va savolda",
+"any",
+"Do you have any questions?"
+],
+[
+"b",
+"ko'p — sanaladigan",
+"many · How many?",
+"many friends"
+],
+[
+"y",
+"ko'p — sanalmaydigan",
+"much · How much?",
+"much time"
+]
+],
+"rnote": "Sanaladigan: apple, friend, book (-s oladi). Sanalmaydigan: water, money, time, sugar (-s olmaydi)",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "🧺",
+"t": "How much? How many?"
+},
+"say": "Salom! Lola do'konda: «Menga biroz guruch kerak. Tuxum bormi? Sut qancha turadi? Nechta olma?» Miqdor haqida gapirish uchun inglizchada to'rtta muhim so'z bor. Kalit — narsa sanaladimi, yo'qmi?"
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"one apple, two [apples]",
+"sanaladi — -s oladi",
+"b"
+],
+"b": [
+"water, money, [time]",
+"sanalmaydi — -s yo'q",
+"y"
+]
+},
+"say": "Avval asosiy sir: olma, kitob, do'st — sanaladi: **one apple, two apples**. Suv, pul, vaqt, shakar — sanalmaydi: «ikki suv» demaymiz. O'zbekchada ham xuddi shunday sezasiz: «uchta pul» demaymiz, «ko'p pul» deymiz.",
+"ask": {
+"q": "Qaysi biri SANALMAYDI?",
+"o": [
+"money",
+"book",
+"friend"
+],
+"ok": "Barakalla! money — sanalmaydi.",
+"no": "Pul sanalmaydi: «uchta pul» demaymiz — money."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"I have [some] money.",
+"biroz pulim bor (+)",
+"g"
+],
+"b": [
+"I don't have [any] money.",
+"hech pulim yo'q (−)",
+"r"
+]
+},
+"say": "**some** — biroz, bir nechta, oddiy gapda: **I have some money**, **There are some apples**. **any** — inkor va savolda: **I don't have any money** — hech pulim yo'q. **Do you have any questions?** — savollaringiz bormi?",
+"ask": {
+"q": "«Savollaringiz bormi?»",
+"o": [
+"Do you have any questions?",
+"Do you have some questions?",
+"Do you have many question?"
+],
+"ok": "Zo'r! Savolda — any.",
+"no": "Savolda — any: Do you have any questions?"
+}
+},
+{
+"v": {
+"k": "boxes",
+"b": [
+[
+"b",
+"🍎",
+"many",
+"sanaladi"
+],
+[
+"y",
+"💧",
+"much",
+"sanalmaydi"
+]
+],
+"fly": [
+"friends",
+"b",
+"many"
+]
+},
+"say": "Ko'p: sanaladigan — **many**: **many friends, many books**. Sanalmaydigan — **much**: **much time, much money**. Savollar: **How many apples?** — nechta olma? **How much water?** — qancha suv? Va narx: **How much is it?** — bu qancha turadi?",
+"ask": {
+"q": "«Nechta akang bor?» How ___ brothers do you have?",
+"o": [
+"many",
+"much",
+"some"
+],
+"ok": "Ajoyib! brothers — sanaladi: many.",
+"no": "Akalar sanaladi — How many."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"[a lot of] friends",
+"ko'p do'st",
+"g"
+],
+[
+"[a lot of] money",
+"ko'p pul",
+"g"
+]
+]
+},
+"say": "Hayotni osonlashtiradigan sir: **a lot of** — ikkalasiga ham mos! **a lot of friends**, **a lot of money**. Oddiy gapda **much** o'rniga deyarli doim **a lot of** ishlatiladi: **I have a lot of work**. **much** ko'proq inkor va savolda: **I don't have much time**.",
+"ask": {
+"q": "«Ko'p vaqtim yo'q»?",
+"o": [
+"I don't have much time.",
+"I don't have many time.",
+"I don't have many times money."
+],
+"ok": "Qoyil! time — sanalmaydi: much.",
+"no": "time sanalmaydi — much: I don't have much time."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: biroz — **some** (oddiy gap), **any** (inkor, savol). Ko'p: sanaladi — **many**, sanalmaydi — **much**. **How many? How much?** Ikkalasiga — **a lot of**. Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+971101,
+"I have some money.",
+"Biroz pulim bor.",
+"💵",
+"+ gap → some",
+[
+"I have any money.",
+"I have many money."
+]
+],
+[
+971102,
+"Do you have any questions?",
+"Savollaringiz bormi?",
+"❓",
+"savol → any",
+[
+"Do you have some question?",
+"Do you have much questions?"
+]
+],
+[
+971103,
+"I don't have much time.",
+"Ko'p vaqtim yo'q.",
+"⏳",
+"time → much",
+[
+"I don't have many time.",
+"I don't have some time."
+]
+],
+[
+971104,
+"She has many friends.",
+"Uning do'stlari ko'p.",
+"👫",
+"friends → many",
+[
+"She has much friends.",
+"She has many friend."
+]
+],
+[
+971105,
+"How much is it?",
+"Bu qancha turadi?",
+"💰",
+"narx → How much",
+[
+"How many is it?",
+"How much it is?"
+]
+],
+[
+971106,
+"How many brothers do you have?",
+"Nechta akang bor?",
+"👬",
+"sanaladi → How many",
+[
+"How much brothers do you have?",
+"How many brother do you have?"
+]
+],
+[
+971107,
+"There isn't any milk.",
+"Sut yo'q.",
+"🥛",
+"inkor → any",
+[
+"There isn't some milk.",
+"There isn't many milk."
+]
+],
+[
+971108,
+"I have a lot of work.",
+"Ishim ko'p.",
+"💼",
+"a lot of — ikkalasiga",
+[
+"I have a lot work.",
+"I have many work."
+]
+],
+[
+971109,
+"There are some apples on the table.",
+"Stolda bir nechta olma bor.",
+"🍎",
+"+ gap → some",
+[
+"There are any apples on the table.",
+"There are much apples on the table."
+]
+],
+[
+971110,
+"How much water do you drink?",
+"Qancha suv ichasan?",
+"💧",
+"water → How much",
+[
+"How many water do you drink?",
+"How much waters do you drink?"
+]
+],
+[
+971111,
+"We don't have many books.",
+"Kitoblarimiz ko'p emas.",
+"📚",
+"books → many",
+[
+"We don't have much books.",
+"We don't have many book."
+]
+],
+[
+971112,
+"Would you like some tea?",
+"Choy ichasizmi?",
+"🍵",
+"taklif → some",
+[
+"Would you like any tea?",
+"Would you like many tea?"
+]
+]
+],
+"q": [
+[
+"I have ___ money.",
+"some",
+"any",
+"many",
+"+ gap → some",
+"I have some money.",
+"Biroz pulim bor."
+],
+[
+"Do you have ___ questions?",
+"any",
+"some",
+"much",
+"savol → any",
+"Do you have any questions?",
+"Savollar bormi?"
+],
+[
+"I don't have ___ time.",
+"much",
+"many",
+"some",
+"time → much",
+"I don't have much time.",
+"Ko'p vaqtim yo'q."
+],
+[
+"She has ___ friends.",
+"many",
+"much",
+"any",
+"friends → many",
+"She has many friends.",
+"Do'stlari ko'p."
+],
+[
+"How ___ is it? (narx)",
+"much",
+"many",
+"some",
+"narx → much",
+"How much is it?",
+"Qancha turadi?"
+],
+[
+"How ___ brothers do you have?",
+"many",
+"much",
+"any",
+"sanaladi → many",
+"How many brothers do you have?",
+"Nechta akang bor?"
+],
+[
+"There isn't ___ milk.",
+"any",
+"some",
+"many",
+"inkor → any",
+"There isn't any milk.",
+"Sut yo'q."
+],
+[
+"I have a lot ___ work.",
+"of",
+"—",
+"to",
+"a lot of",
+"I have a lot of work.",
+"Ishim ko'p."
+],
+[
+"How ___ water do you drink?",
+"much",
+"many",
+"some",
+"water → much",
+"How much water do you drink?",
+"Qancha suv?"
+],
+[
+"Would you like ___ tea?",
+"some",
+"any",
+"many",
+"taklif → some",
+"Would you like some tea?",
+"Choy ichasizmi?"
+]
+],
+"bins": [
+[
+"g",
+"➕",
+"some"
+],
+[
+"r",
+"❓",
+"any"
+],
+[
+"b",
+"🍎",
+"many"
+],
+[
+"y",
+"💧",
+"much"
+]
+],
+"box": [
+[
+"I have … money (biroz)",
+0,
+"biroz",
+"+ gap → some"
+],
+[
+"Do you have … questions?",
+1,
+"savol",
+"any"
+],
+[
+"… friends (ko'p)",
+2,
+"sanaladi",
+"many"
+],
+[
+"… time (ko'p, inkor)",
+3,
+"sanalmaydi",
+"much"
+],
+[
+"There are … apples (bir nechta)",
+0,
+"+ gap",
+"some"
+],
+[
+"I don't have … sugar",
+1,
+"inkor",
+"any"
+],
+[
+"How … brothers?",
+2,
+"sanaladi",
+"many"
+],
+[
+"How … money?",
+3,
+"sanalmaydi",
+"much"
+],
+[
+"Would you like … tea?",
+0,
+"taklif",
+"some"
+],
+[
+"Is there … milk?",
+1,
+"savol",
+"any"
+],
+[
+"… books (ko'p)",
+2,
+"sanaladi",
+"many"
+],
+[
+"How … is it? (narx)",
+3,
+"narx",
+"much"
+],
+[
+"I bought … bread (biroz)",
+0,
+"+ gap",
+"some"
+],
+[
+"There aren't … cars",
+1,
+"inkor",
+"any"
+],
+[
+"… people (ko'p)",
+2,
+"sanaladi",
+"many"
+],
+[
+"not … water",
+3,
+"sanalmaydi",
+"much"
+],
+[
+"She has … ideas (bir nechta)",
+0,
+"+ gap",
+"some"
+],
+[
+"Have you got … children?",
+1,
+"savol",
+"any"
+],
+[
+"How … days?",
+2,
+"sanaladi",
+"many"
+],
+[
+"How … sugar?",
+3,
+"sanalmaydi",
+"much"
+]
+]
 }
 ]
 }
