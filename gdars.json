@@ -16616,6 +16616,539 @@
 "would"
 ]
 ]
+},
+{
+"id": "en-b1-9",
+"lv": "B1",
+"o": 9,
+"t": "Grammatika: It is made in… — majhul nisbat",
+"s": "Passive: «Uzbekistonda ishlab chiqariladi», «Uy 1990-yilda qurilgan», «Xat yuborildi»",
+"rule": [
+[
+"b",
+"hozir: am/is/are + V3",
+"is made · are sold",
+"Cotton is grown here."
+],
+[
+"r",
+"o'tgan: was/were + V3",
+"was built · were sent",
+"The house was built in 1990."
+],
+[
+"y",
+"kim qilgani: by",
+"by + kim",
+"written by Navoi"
+],
+[
+"g",
+"qachon: kim qilgani muhim emas",
+"Passive",
+"My phone was stolen!"
+]
+],
+"rnote": "O'zbekcha -il-/-in- (qurildi, yozildi) = be + V3. Ish bajaruvchi noma'lum yoki muhim emas",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "🏭",
+"t": "Made in Uzbekistan"
+},
+"say": "Salom! Lola futbolkasiga qaradi: «Made in Uzbekistan» — O'zbekistonda ishlab chiqarilgan. Kim tikkan — muhim emas, muhimi qayerda. O'zbekchada **-il-** qo'shimchasi bor: qurildi, yozildi, sotildi. Inglizchada buning uchun **be + V3** — **Passive**."
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"qur[il]di",
+"o'zbekcha: -il-",
+"b"
+],
+"b": [
+"[was built]",
+"inglizcha: be + V3",
+"r"
+]
+},
+"say": "**The house was built in 1990** — uy 1990-yilda qurilgan. **The letter was sent yesterday** — xat kecha yuborildi. Tuzilishi: **be** ning kerakli shakli + fe'lning 3-shakli (V3). Kim qurgani aytilmaydi — u muhim emas!",
+"ask": {
+"q": "«Ko'prik 2010-yilda qurilgan»?",
+"o": [
+"The bridge was built in 2010.",
+"The bridge built in 2010.",
+"The bridge was build in 2010."
+],
+"ok": "Barakalla! was + built.",
+"no": "be + V3: was built."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"Cotton [is grown] here.",
+"paxta bu yerda yetishtiriladi — hozir",
+"b"
+],
+[
+"These phones [are made] in China.",
+"Xitoyda ishlab chiqariladi",
+"b"
+],
+[
+"The car [was stolen].",
+"mashina o'g'irlandi — o'tgan",
+"r"
+],
+[
+"The letters [were sent].",
+"xatlar yuborildi",
+"r"
+]
+]
+},
+"say": "Zamonni **be** ko'rsatadi: hozir — **is/are**: **Cotton is grown in Uzbekistan**. O'tgan — **was/were**: **My phone was stolen!** — telefonim o'g'irlandi! Bitta narsa — **is/was**, ko'p — **are/were**.",
+"ask": {
+"q": "English ___ all over the world.",
+"o": [
+"is spoken",
+"speaks",
+"is speak"
+],
+"ok": "Zo'r! is + spoken.",
+"no": "Ingliz tilida gapiriladi — is spoken."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"«Hamlet» was written…",
+"yozilgan…",
+"b"
+],
+"b": [
+"…[by] Shakespeare.",
+"…Shekspir tomonidan",
+"y"
+]
+},
+"say": "Kim qilganini aytmoqchi bo'lsak — **by**: **«Hamlet» was written by Shakespeare** — Shekspir tomonidan yozilgan. **This photo was taken by my brother** — bu suratni akam olgan. **by** — «tomonidan».",
+"ask": {
+"q": "«Bu rasmni Lola chizgan» (Passive)?",
+"o": [
+"This picture was painted by Lola.",
+"This picture was painted from Lola.",
+"This picture painted by Lola."
+],
+"ok": "Ajoyib! was painted by.",
+"no": "Kim tomonidan — by: was painted by Lola."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"Is breakfast [included]?",
+"nonushta kiradimi?",
+"g"
+],
+[
+"I [was born] in 2000.",
+"2000-yilda tug'ilganman",
+"g"
+],
+[
+"The shop [is closed].",
+"do'kon yopiq",
+"g"
+]
+]
+},
+"say": "Kundalik iboralar: **I was born in 2000** — 2000-yilda tug'ilganman (bu ham Passive!). **Is breakfast included?** — nonushta narxga kiradimi? **The meeting was cancelled** — yig'ilish bekor qilindi. Mehmonxonada, aeroportda doim eshitasiz.",
+"ask": {
+"q": "«Men Samarqandda tug'ilganman»?",
+"o": [
+"I was born in Samarkand.",
+"I born in Samarkand.",
+"I am born in Samarkand."
+],
+"ok": "Qoyil! was born.",
+"no": "Tug'ilganman — I was born."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: Passive — **be + V3**. Hozir — **is/are made**, o'tgan — **was/were built**. Kim tomonidan — **by**. Kim qilgani muhim bo'lmasa yoki noma'lum bo'lsa — Passive. Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+980901,
+"The house was built in 1990.",
+"Uy 1990-yilda qurilgan.",
+"🏠",
+"was + built",
+[
+"The house built in 1990.",
+"The house was build in 1990."
+]
+],
+[
+980902,
+"Cotton is grown in Uzbekistan.",
+"O'zbekistonda paxta yetishtiriladi.",
+"🌱",
+"is + grown",
+[
+"Cotton grows by Uzbekistan.",
+"Cotton is grow in Uzbekistan."
+]
+],
+[
+980903,
+"My phone was stolen!",
+"Telefonim o'g'irlandi!",
+"📱",
+"was + stolen",
+[
+"My phone was stole!",
+"My phone stolen!"
+]
+],
+[
+980904,
+"English is spoken all over the world.",
+"Ingliz tilida butun dunyoda gapiriladi.",
+"🌍",
+"is + spoken",
+[
+"English speaks all over the world.",
+"English is speak all over the world."
+]
+],
+[
+980905,
+"Hamlet was written by Shakespeare.",
+"Hamlet Shekspir tomonidan yozilgan.",
+"📜",
+"by + kim",
+[
+"Hamlet was wrote by Shakespeare.",
+"Hamlet written from Shakespeare."
+]
+],
+[
+980906,
+"I was born in Samarkand.",
+"Samarqandda tug'ilganman.",
+"👶",
+"was born",
+[
+"I born in Samarkand.",
+"I am born in Samarkand."
+]
+],
+[
+980907,
+"These phones are made in China.",
+"Bu telefonlar Xitoyda ishlab chiqariladi.",
+"🏭",
+"are + made",
+[
+"These phones is made in China.",
+"These phones are make in China."
+]
+],
+[
+980908,
+"The letters were sent yesterday.",
+"Xatlar kecha yuborildi.",
+"✉️",
+"were + sent",
+[
+"The letters was sent yesterday.",
+"The letters were send yesterday."
+]
+],
+[
+980909,
+"Is breakfast included?",
+"Nonushta narxga kiradimi?",
+"🍳",
+"is + included",
+[
+"Is breakfast include?",
+"Does breakfast included?"
+]
+],
+[
+980910,
+"The meeting was cancelled.",
+"Yig'ilish bekor qilindi.",
+"❌",
+"was + cancelled",
+[
+"The meeting cancelled was.",
+"The meeting was cancel."
+]
+],
+[
+980911,
+"This photo was taken by my brother.",
+"Bu suratni akam olgan.",
+"📷",
+"was taken by",
+[
+"This photo was took by my brother.",
+"This photo taken from my brother."
+]
+],
+[
+980912,
+"The windows are cleaned every week.",
+"Derazalar har hafta tozalanadi.",
+"🪟",
+"are + cleaned",
+[
+"The windows is cleaned every week.",
+"The windows clean every week."
+]
+]
+],
+"q": [
+[
+"The house ___ built in 1990.",
+"was",
+"is",
+"were",
+"o'tgan, bitta → was",
+"The house was built in 1990.",
+"Uy qurilgan."
+],
+[
+"Cotton is ___ in Uzbekistan.",
+"grown",
+"grow",
+"grew",
+"is + V3",
+"Cotton is grown in Uzbekistan.",
+"Paxta yetishtiriladi."
+],
+[
+"My phone was ___!",
+"stolen",
+"stole",
+"steal",
+"was + V3",
+"My phone was stolen!",
+"Telefonim o'g'irlandi."
+],
+[
+"English ___ spoken all over the world.",
+"is",
+"was being",
+"are",
+"hozir, bitta → is",
+"English is spoken all over the world.",
+"Gapiriladi."
+],
+[
+"Hamlet was written ___ Shakespeare.",
+"by",
+"from",
+"with",
+"kim tomonidan → by",
+"Hamlet was written by Shakespeare.",
+"Shekspir tomonidan."
+],
+[
+"I was ___ in Samarkand.",
+"born",
+"borned",
+"bear",
+"was born",
+"I was born in Samarkand.",
+"Tug'ilganman."
+],
+[
+"These phones ___ made in China.",
+"are",
+"is",
+"was",
+"hozir, ko'p → are",
+"These phones are made in China.",
+"Ishlab chiqariladi."
+],
+[
+"The letters ___ sent yesterday.",
+"were",
+"was",
+"are",
+"o'tgan, ko'p → were",
+"The letters were sent yesterday.",
+"Xatlar yuborildi."
+],
+[
+"The meeting was ___.",
+"cancelled",
+"cancel",
+"cancelling",
+"was + V3",
+"The meeting was cancelled.",
+"Bekor qilindi."
+],
+[
+"This photo was ___ by my brother.",
+"taken",
+"took",
+"take",
+"was + V3",
+"This photo was taken by my brother.",
+"Akam olgan."
+]
+],
+"bins": [
+[
+"b",
+"🕐",
+"is / are + V3 (hozir)"
+],
+[
+"r",
+"⏪",
+"was / were + V3 (o'tgan)"
+]
+],
+"box": [
+[
+"Paxta bu yerda yetishtiriladi",
+0,
+"hozir",
+"is grown"
+],
+[
+"Uy 1990-yilda qurilgan",
+1,
+"o'tgan",
+"was built"
+],
+[
+"Ingliz tilida gapiriladi",
+0,
+"hozir",
+"is spoken"
+],
+[
+"Telefonim o'g'irlandi",
+1,
+"o'tgan",
+"was stolen"
+],
+[
+"Telefonlar Xitoyda yasaladi",
+0,
+"hozir",
+"are made"
+],
+[
+"Xatlar kecha yuborildi",
+1,
+"o'tgan",
+"were sent"
+],
+[
+"Nonushta narxga kiradi",
+0,
+"hozir",
+"is included"
+],
+[
+"Men 2000-yilda tug'ilganman",
+1,
+"o'tgan",
+"was born"
+],
+[
+"Derazalar har hafta yuviladi",
+0,
+"hozir",
+"are cleaned"
+],
+[
+"Yig'ilish bekor qilindi",
+1,
+"o'tgan",
+"was cancelled"
+],
+[
+"Do'kon soat 9 da ochiladi",
+0,
+"hozir",
+"is opened"
+],
+[
+"Kitob 1900-yilda yozilgan",
+1,
+"o'tgan",
+"was written"
+],
+[
+"Non har kuni pishiriladi",
+0,
+"hozir",
+"is baked"
+],
+[
+"Mehmonlar taklif qilindi",
+1,
+"o'tgan",
+"were invited"
+],
+[
+"Bu yerda chekish taqiqlanadi",
+0,
+"hozir",
+"is forbidden"
+],
+[
+"Surat akam tomonidan olingan",
+1,
+"o'tgan",
+"was taken"
+],
+[
+"Mashinalar Germaniyada yasaladi",
+0,
+"hozir",
+"are made"
+],
+[
+"Oyna sindirildi",
+1,
+"o'tgan",
+"was broken"
+],
+[
+"Pochta har kuni yetkaziladi",
+0,
+"hozir",
+"is delivered"
+],
+[
+"O'g'rilar ushlandi",
+1,
+"o'tgan",
+"were caught"
+]
+]
 }
 ]
 }
