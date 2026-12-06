@@ -28117,6 +28117,542 @@
 "Despite"
 ]
 ]
+},
+{
+"id": "en-b2-13",
+"lv": "B2",
+"o": 13,
+"t": "Grammatika: each, every, either, neither, both",
+"s": "«Har bir», «ikkalasidan biri», «ikkalasi ham emas», «ikkalasi ham»",
+"rule": [
+[
+"b",
+"har bir (birma-bir / hammasi)",
+"each · every + birlik",
+"Every student has a book."
+],
+[
+"g",
+"ikkalasi ham",
+"both + ko'plik",
+"Both sisters are doctors."
+],
+[
+"y",
+"ikkalasidan biri (farqi yo'q)",
+"either",
+"You can take either bus."
+],
+[
+"r",
+"ikkalasi ham emas",
+"neither (+ ijobiy fe'l!)",
+"Neither answer is correct."
+]
+],
+"rnote": "each/every/either/neither + BIRLIK fe'l: Every child IS… Neither of them KNOWS… (inkor ikki marta emas!)",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "✌️",
+"t": "Both? Either? Neither?"
+},
+"say": "Salom! Lola do'konda ikkita ko'ylakni ushlab turibdi: «Ikkalasi ham chiroyli! Qaysi birini olay? Farqi yo'q, istalganini». Sotuvchi: «Afsus, ikkalasi ham sizga katta». Ikkita narsa haqida gapirishning maxsus so'zlari bor: **both, either, neither**. Va «har bir» uchun — **each, every**."
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"[Every] student has a book.",
+"har bir (hammasi)",
+"b"
+],
+"b": [
+"[Each] student got a gift.",
+"har biri (birma-bir)",
+"b"
+]
+},
+"say": "**every** — har bir, umumiy, hammasi: **Every student has a book** — har bir talabaning kitobi bor. **each** — har biri alohida, birma-bir: **Each student got a different gift** — har bir talaba alohida sovg'a oldi. Ikkalasidan keyin — BIRLIK: **every student IS**, **each child HAS**.",
+"ask": {
+"q": "«Har bir bola sovg'a oldi»?",
+"o": [
+"Every child got a present.",
+"Every children got a present.",
+"Every child got presents they."
+],
+"ok": "Barakalla! every + birlik: child.",
+"no": "every + birlik: Every child."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"[Both] sisters are doctors.",
+"ikkalasi ham ✓✓",
+"g"
+],
+"b": [
+"[Neither] sister is a doctor.",
+"ikkalasi ham emas ✗✗",
+"r"
+]
+},
+"say": "Ikkita narsa: **both** — ikkalasi ham (ko'plik fe'l): **Both sisters are doctors** — ikkala opa ham shifokor. **neither** — ikkalasi ham emas (birlik fe'l, inkor so'zsiz!): **Neither sister is a doctor** — ikkala opa ham shifokor emas. «Neither isn't» — xato, inkor ikki marta bo'lmaydi!",
+"ask": {
+"q": "«Ikkala javob ham to'g'ri emas»?",
+"o": [
+"Neither answer is correct.",
+"Neither answer isn't correct.",
+"Both answer isn't correct."
+],
+"ok": "Zo'r! neither + is (inkorsiz).",
+"no": "neither o'zida inkor bor: Neither answer is correct."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"You can take [either] bus.",
+"istalgan biri (farqi yo'q)",
+"y"
+],
+"b": [
+"[Either] Monday [or] Tuesday",
+"yo …, yo …",
+"y"
+]
+},
+"say": "**either** — ikkalasidan istalgan biri: **You can take either bus** — istalgan avtobusga chiqishingiz mumkin (ikkalasi ham boradi). **either … or** — yo …, yo …: **We can meet either on Monday or on Tuesday** — yo dushanba, yo seshanba uchrashamiz.",
+"ask": {
+"q": "«Yo choy, yo qahva ichishingiz mumkin»?",
+"o": [
+"You can have either tea or coffee.",
+"You can have neither tea or coffee.",
+"You can have both tea or coffee."
+],
+"ok": "Ajoyib! either … or.",
+"no": "Yo …, yo … — either … or."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"[both of] them",
+"ikkalasi ham",
+"g"
+],
+[
+"[neither of] us",
+"ikkalamiz ham … emas",
+"r"
+],
+[
+"[either of] you",
+"ikkalangizdan biri",
+"y"
+],
+[
+"[each of] the students",
+"talabalarning har biri",
+"b"
+]
+]
+},
+"say": "Olmosh bilan — **of**: **both of them** — ikkalasi ham, **neither of us** — ikkalamiz ham emas, **either of you** — ikkalangizdan biri, **each of the students** — talabalarning har biri. **Neither of us knows the answer** — ikkalamiz ham javobni bilmaymiz.",
+"ask": {
+"q": "«Ikkalamiz ham bilmaymiz»?",
+"o": [
+"Neither of us knows.",
+"Neither of us doesn't know.",
+"Both of us don't knows."
+],
+"ok": "Qoyil! Neither of us knows.",
+"no": "neither + ijobiy fe'l: Neither of us knows."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: **every / each** + birlik — har bir. **both** — ikkalasi ham (ko'plik). **either** — istalgan biri; **either … or** — yo…yo. **neither** — ikkalasi ham emas (fe'l ijobiy!). Olmosh bilan — **of**: both of them. Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+991301,
+"Every student has a book.",
+"Har bir talabaning kitobi bor.",
+"📚",
+"every + birlik",
+[
+"Every students have a book.",
+"Every student have a book."
+]
+],
+[
+991302,
+"Both sisters are doctors.",
+"Ikkala opa ham shifokor.",
+"👩‍⚕️",
+"both + ko'plik",
+[
+"Both sister is doctor.",
+"Both sisters is doctors."
+]
+],
+[
+991303,
+"Neither answer is correct.",
+"Ikkala javob ham to'g'ri emas.",
+"❌",
+"neither + ijobiy",
+[
+"Neither answer isn't correct.",
+"Neither answers are not correct."
+]
+],
+[
+991304,
+"You can take either bus.",
+"Istalgan avtobusga chiqishingiz mumkin.",
+"🚌",
+"either → istalgan biri",
+[
+"You can take neither bus both.",
+"You can take either buses."
+]
+],
+[
+991305,
+"We can meet either on Monday or on Tuesday.",
+"Yo dushanba, yo seshanba uchrashamiz.",
+"📅",
+"either … or",
+[
+"We can meet neither on Monday or on Tuesday.",
+"We can meet both on Monday or on Tuesday."
+]
+],
+[
+991306,
+"Neither of us knows the answer.",
+"Ikkalamiz ham javobni bilmaymiz.",
+"🤷",
+"neither of + ijobiy",
+[
+"Neither of us doesn't know the answer.",
+"Both of us don't knows the answer."
+]
+],
+[
+991307,
+"Each student got a different gift.",
+"Har bir talaba alohida sovg'a oldi.",
+"🎁",
+"each → birma-bir",
+[
+"Each students got a different gift.",
+"Each student got different gifts they."
+]
+],
+[
+991308,
+"Both of them are my friends.",
+"Ikkalasi ham mening do'stim.",
+"👫",
+"both of them",
+[
+"Both of them is my friends.",
+"Both them are my friends of."
+]
+],
+[
+991309,
+"Every day is a new chance.",
+"Har bir kun — yangi imkoniyat.",
+"🌅",
+"every + birlik",
+[
+"Every days are a new chance.",
+"Every day are a new chance."
+]
+],
+[
+991310,
+"I don't like either of them.",
+"Ikkalasini ham yoqtirmayman.",
+"😒",
+"not … either",
+[
+"I don't like neither of them.",
+"I don't like both of them either."
+]
+],
+[
+991311,
+"Neither my brother nor my sister came.",
+"Akam ham, opam ham kelmadi.",
+"🚫",
+"neither … nor",
+[
+"Neither my brother or my sister didn't come.",
+"Either my brother nor my sister came."
+]
+],
+[
+991312,
+"Each of the rooms has a balcony.",
+"Xonalarning har birida balkon bor.",
+"🏨",
+"each of + birlik",
+[
+"Each of the rooms have a balcony.",
+"Each the rooms has a balcony."
+]
+]
+],
+"q": [
+[
+"___ student has a book.",
+"Every",
+"Both",
+"All of",
+"har bir + birlik",
+"Every student has a book.",
+"Har bir talaba."
+],
+[
+"___ sisters are doctors.",
+"Both",
+"Either",
+"Every",
+"ikkalasi ham",
+"Both sisters are doctors.",
+"Ikkala opa ham."
+],
+[
+"Neither answer ___ correct.",
+"is",
+"isn't",
+"are not",
+"neither + ijobiy",
+"Neither answer is correct.",
+"Ikkalasi ham to'g'ri emas."
+],
+[
+"You can take ___ bus. (istalgani)",
+"either",
+"neither",
+"both",
+"istalgan biri",
+"You can take either bus.",
+"Istalgan avtobus."
+],
+[
+"We can meet either on Monday ___ on Tuesday.",
+"or",
+"nor",
+"and",
+"either … or",
+"We can meet either on Monday or on Tuesday.",
+"Yo …, yo …"
+],
+[
+"Neither of us ___ the answer.",
+"knows",
+"doesn't know",
+"know not",
+"neither + ijobiy birlik",
+"Neither of us knows the answer.",
+"Ikkalamiz bilmaymiz."
+],
+[
+"___ student got a different gift. (birma-bir)",
+"Each",
+"Both",
+"Either",
+"har biri alohida",
+"Each student got a different gift.",
+"Har biri alohida."
+],
+[
+"Both of them ___ my friends.",
+"are",
+"is",
+"be",
+"both + ko'plik",
+"Both of them are my friends.",
+"Ikkalasi ham do'stim."
+],
+[
+"Neither my brother ___ my sister came.",
+"nor",
+"or",
+"and",
+"neither … nor",
+"Neither my brother nor my sister came.",
+"Ikkalasi ham kelmadi."
+],
+[
+"Each of the rooms ___ a balcony.",
+"has",
+"have",
+"having",
+"each + birlik",
+"Each of the rooms has a balcony.",
+"Har birida balkon."
+]
+],
+"bins": [
+[
+"b",
+"🔁",
+"every / each (har bir)"
+],
+[
+"g",
+"✌️",
+"both (ikkalasi ham)"
+],
+[
+"y",
+"🎲",
+"either (istalgan biri)"
+],
+[
+"r",
+"🚫",
+"neither (ikkalasi ham emas)"
+]
+],
+"box": [
+[
+"har bir talaba",
+0,
+"har bir",
+"every"
+],
+[
+"ikkala opa ham",
+1,
+"ikkalasi",
+"both"
+],
+[
+"istalgan avtobus (ikkalasi boradi)",
+2,
+"istalgan",
+"either"
+],
+[
+"ikkala javob ham noto'g'ri",
+3,
+"ikkalasi emas",
+"neither"
+],
+[
+"har kuni",
+0,
+"har bir",
+"every"
+],
+[
+"ikkalasi ham chiroyli",
+1,
+"ikkalasi",
+"both"
+],
+[
+"yo choy, yo qahva",
+2,
+"yo…yo",
+"either…or"
+],
+[
+"akam ham, opam ham kelmadi",
+3,
+"ikkalasi emas",
+"neither…nor"
+],
+[
+"har bir bola alohida sovg'a oldi",
+0,
+"har biri",
+"each"
+],
+[
+"ikkala qo'lim ham",
+1,
+"ikkalasi",
+"both"
+],
+[
+"ikkalangizdan biri yordam bersin",
+2,
+"istalgan",
+"either of you"
+],
+[
+"ikkalamiz ham bilmaymiz",
+3,
+"ikkalasi emas",
+"neither of us"
+],
+[
+"har bir xonada balkon",
+0,
+"har bir",
+"each"
+],
+[
+"ikkala ota-onam ham o'qituvchi",
+1,
+"ikkalasi",
+"both"
+],
+[
+"istalgan tomonga burilsang bo'ladi",
+2,
+"istalgan",
+"either side"
+],
+[
+"ikkala variant ham yaramaydi",
+3,
+"ikkalasi emas",
+"neither option"
+],
+[
+"har bir odamning orzusi bor",
+0,
+"har bir",
+"every"
+],
+[
+"ikkalasini ham yoqtiraman",
+1,
+"ikkalasi",
+"both"
+],
+[
+"ikkala jamoa ham yutmadi",
+3,
+"ikkalasi emas",
+"neither team"
+],
+[
+"ikkalasidan birini tanla",
+2,
+"istalgan",
+"either"
+]
+]
 }
 ]
 }
