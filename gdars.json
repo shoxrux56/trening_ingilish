@@ -31532,6 +31532,525 @@
 ]
 ]
 ]
+},
+{
+"id": "en-c1-3",
+"lv": "C1",
+"o": 3,
+"t": "Grammatika: Walking home, I saw… — participle clauses",
+"s": "Sifatdosh/ravishdosh oborotlari: «Uyga ketayotib…», «Ishni tugatib…», «Xitoyda yasalgan…»",
+"rule": [
+[
+"b",
+"bir vaqtda / sabab: -ing",
+"Walking home, I…",
+"Feeling tired, she slept."
+],
+[
+"r",
+"avval tugadi: Having + V3",
+"Having finished, he left.",
+""
+],
+[
+"y",
+"majhul: V3",
+"Made in China, …",
+"Written in 1900, the book…"
+],
+[
+"g",
+"ega bitta bo'lishi shart!",
+"Walking home, I saw… ✓",
+"Walking home, the rain started ✗"
+]
+],
+"rnote": "Ruschadagi деепричастие (читая, прочитав) va o'zbekcha -ib, -a turib bilan bir xil mantiq!",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "🚶",
+"t": "Walking home…"
+},
+"say": "Salom! Rus tilida **читая, прочитав** ni o'rganganmiz — inglizchada ham xuddi shunday narsa bor! «Uyga ketayotib, eski do'stimni ko'rdim» — **Walking home, I saw an old friend**. Bu ikki gapni bitta nafis gapga aylantiradi. Kitoblar va maqolalar bunga to'la!"
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"When I was walking home, I saw…",
+"uzun",
+"b"
+],
+"b": [
+"[Walking] home, I saw…",
+"qisqa: -ing",
+"b"
+]
+},
+"say": "**-ing** oboroti — bir vaqtda yoki sabab: **Walking home, I saw an old friend** — uyga ketayotib, eski do'stimni ko'rdim. **Feeling tired, she went to bed** — charchaganini his qilib, u yotdi (sabab). **Not knowing what to do, I called my mum** — nima qilishni bilmay, onamga qo'ng'iroq qildim.",
+"ask": {
+"q": "«Pulim yo'qligini bilib, men uyda qoldim» (sabab)",
+"o": [
+"Knowing I had no money, I stayed home.",
+"Known I had no money, I stayed home.",
+"Having know I had no money, I stayed home."
+],
+"ok": "Barakalla! Knowing — sabab.",
+"no": "Sabab — -ing: Knowing…"
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"After he had finished, he left.",
+"uzun",
+"b"
+],
+"b": [
+"[Having finished], he left.",
+"Having + V3: avval tugab",
+"r"
+]
+},
+"say": "Avval tugagan harakat — **Having + V3**: **Having finished his work, he went home** — ishini tugatib, u uyga ketdi. **Having lived in London, she speaks perfect English** — Londonda yashagani uchun u mukammal inglizcha gapiradi. Ruschadagi **закончив** ning o'zi!",
+"ask": {
+"q": "«Xatni o'qib bo'lib, u yig'lab yubordi»",
+"o": [
+"Having read the letter, she cried.",
+"Having reading the letter, she cried.",
+"Read the letter having, she cried."
+],
+"ok": "Zo'r! Having + read.",
+"no": "Avval tugab — Having + V3: Having read."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"The book, which was written in 1900, …",
+"uzun",
+"b"
+],
+"b": [
+"[Written] in 1900, the book…",
+"majhul: V3",
+"y"
+]
+},
+"say": "Majhul ma'no — **V3** bilan: **Written in 1900, the book is still popular** — 1900-yilda yozilgan kitob hali ham mashhur. **Made in Uzbekistan, this carpet is very valuable** — O'zbekistonda to'qilgan bu gilam juda qimmatli. **Asked about the problem, he said nothing** — muammo haqida so'ralganda, u hech narsa demadi.",
+"ask": {
+"q": "«Ehtiyotkorlik bilan tayyorlangan bu taom ajoyib»",
+"o": [
+"Prepared carefully, the dish was excellent.",
+"Preparing carefully, the dish was excellent.",
+"Having prepare carefully, the dish was excellent."
+],
+"ok": "Ajoyib! Majhul — Prepared.",
+"no": "Taom tayyorlandi (majhul) — V3: Prepared."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"Walking home, [I] saw a cat. ✓",
+"men yurdim, men ko'rdim",
+"g"
+],
+"b": [
+"Walking home, [the rain] started. ✗",
+"yomg'ir uyga yurdimi?!",
+"r"
+]
+},
+"say": "Oltin qoida — ruschadagidek: oborot va asosiy gapning egasi bitta bo'lishi shart! **Walking home, I saw a cat** ✓. **Walking home, it started to rain** ✗ — yomg'ir uyga yurdimi?! To'g'risi: **As I was walking home, it started to rain**. Bu xato hatto ona tili egalarida ham uchraydi!",
+"ask": {
+"q": "Qaysi biri to'g'ri?",
+"o": [
+"Opening the door, I saw a strange man.",
+"Opening the door, a strange man was there.",
+"Opening the door, the light came in me."
+],
+"ok": "Qoyil! Ega bitta — I.",
+"no": "Eshikni kim ochdi? — I. Ega bitta bo'lsin."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: bir vaqtda/sabab — **-ing**: Walking home, I… Avval tugab — **Having + V3**: Having finished, he left. Majhul — **V3**: Written in 1900, the book… Ega bitta bo'lishi shart! Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+921301,
+"Walking home, I saw an old friend.",
+"Uyga ketayotib eski do'stimni ko'rdim.",
+"🚶",
+"bir vaqtda → -ing",
+[
+"Walked home, I saw an old friend.",
+"Having walk home, I saw an old friend."
+]
+],
+[
+921302,
+"Having finished his work, he went home.",
+"Ishini tugatib, u uyga ketdi.",
+"🏠",
+"Having + V3",
+[
+"Having finishing his work, he went home.",
+"Finished his work having, he went home."
+]
+],
+[
+921303,
+"Written in 1900, the book is still popular.",
+"1900-yilda yozilgan kitob hali ham mashhur.",
+"📖",
+"majhul → V3",
+[
+"Writing in 1900, the book is still popular.",
+"Having write in 1900, the book is still popular."
+]
+],
+[
+921304,
+"Feeling tired, she went to bed.",
+"Charchaganini his qilib, u yotdi.",
+"😴",
+"sabab → -ing",
+[
+"Felt tired, she went to bed.",
+"Having feel tired, she went to bed."
+]
+],
+[
+921305,
+"Not knowing what to do, I called my mum.",
+"Nima qilishni bilmay, onamga qo'ng'iroq qildim.",
+"🤷",
+"inkor → Not + -ing",
+[
+"Not known what to do, I called my mum.",
+"Knowing not what to do, I called my mum."
+]
+],
+[
+921306,
+"Made in Uzbekistan, this carpet is valuable.",
+"O'zbekistonda to'qilgan bu gilam qimmatli.",
+"🧶",
+"majhul → Made",
+[
+"Making in Uzbekistan, this carpet is valuable.",
+"Having make in Uzbekistan, this carpet is valuable."
+]
+],
+[
+921307,
+"Having lived in London, she speaks perfect English.",
+"Londonda yashagani uchun mukammal inglizcha gapiradi.",
+"🇬🇧",
+"Having + lived",
+[
+"Having living in London, she speaks perfect English.",
+"Lived in London having, she speaks perfect English."
+]
+],
+[
+921308,
+"Asked about the problem, he said nothing.",
+"Muammo haqida so'ralganda, hech narsa demadi.",
+"🤐",
+"majhul → Asked",
+[
+"Asking about the problem, he said nothing.",
+"Having ask about the problem, he said nothing."
+]
+],
+[
+921309,
+"Opening the door, I saw a strange man.",
+"Eshikni ochib, notanish odamni ko'rdim.",
+"🚪",
+"ega bitta → I",
+[
+"Opening the door, a strange man was there.",
+"Opened the door, I saw a strange man."
+]
+],
+[
+921310,
+"Having read the letter, she cried.",
+"Xatni o'qib bo'lib, u yig'lab yubordi.",
+"✉️",
+"Having + read",
+[
+"Having reading the letter, she cried.",
+"Read the letter having, she cried."
+]
+],
+[
+921311,
+"Born in Bukhara, he loves old cities.",
+"Buxoroda tug'ilgani uchun u qadimiy shaharlarni sevadi.",
+"🕌",
+"majhul → Born",
+[
+"Bearing in Bukhara, he loves old cities.",
+"Having born in Bukhara, he loves old cities."
+]
+],
+[
+921312,
+"Smiling, she opened the present.",
+"U jilmayib sovg'ani ochdi.",
+"🎁",
+"bir vaqtda → Smiling",
+[
+"Smiled, she opened the present.",
+"Having smile, she opened the present."
+]
+]
+],
+"q": [
+[
+"___ home, I saw an old friend. (ketayotib)",
+"Walking",
+"Walked",
+"Having walk",
+"bir vaqtda → -ing",
+"Walking home, I saw an old friend.",
+"Ketayotib."
+],
+[
+"Having ___ his work, he went home.",
+"finished",
+"finishing",
+"finish",
+"Having + V3",
+"Having finished his work, he went home.",
+"Tugatib."
+],
+[
+"___ in 1900, the book is still popular. (yozilgan)",
+"Written",
+"Writing",
+"Having write",
+"majhul → V3",
+"Written in 1900, the book is still popular.",
+"Yozilgan."
+],
+[
+"___ tired, she went to bed. (his qilib)",
+"Feeling",
+"Felt",
+"Having feel",
+"sabab → -ing",
+"Feeling tired, she went to bed.",
+"Charchab."
+],
+[
+"Not ___ what to do, I called my mum.",
+"knowing",
+"known",
+"know",
+"Not + -ing",
+"Not knowing what to do, I called my mum.",
+"Bilmay."
+],
+[
+"___ in Uzbekistan, this carpet is valuable. (to'qilgan)",
+"Made",
+"Making",
+"Having make",
+"majhul → V3",
+"Made in Uzbekistan, this carpet is valuable.",
+"To'qilgan."
+],
+[
+"___ lived in London, she speaks perfect English.",
+"Having",
+"Have",
+"Had",
+"Having + V3",
+"Having lived in London, she speaks perfect English.",
+"Yashagani uchun."
+],
+[
+"___ about the problem, he said nothing. (so'ralganda)",
+"Asked",
+"Asking",
+"Having ask",
+"majhul → V3",
+"Asked about the problem, he said nothing.",
+"So'ralganda."
+],
+[
+"Having ___ the letter, she cried.",
+"read",
+"reading",
+"reads",
+"Having + V3",
+"Having read the letter, she cried.",
+"O'qib bo'lib."
+],
+[
+"___, she opened the present. (jilmayib)",
+"Smiling",
+"Smiled",
+"Having smile",
+"bir vaqtda → -ing",
+"Smiling, she opened the present.",
+"Jilmayib."
+]
+],
+"bins": [
+[
+"b",
+"🔄",
+"-ing (bir vaqtda/sabab)"
+],
+[
+"r",
+"✅",
+"Having + V3 (avval)"
+],
+[
+"y",
+"📦",
+"V3 (majhul)"
+]
+],
+"box": [
+[
+"uyga ketayotib",
+0,
+"bir vaqtda",
+"Walking"
+],
+[
+"ishni tugatib bo'lib",
+1,
+"avval",
+"Having finished"
+],
+[
+"1900-yilda yozilgan",
+2,
+"majhul",
+"Written"
+],
+[
+"charchaganini his qilib",
+0,
+"sabab",
+"Feeling"
+],
+[
+"Londonda yashab bo'lgani uchun",
+1,
+"avval",
+"Having lived"
+],
+[
+"O'zbekistonda yasalgan",
+2,
+"majhul",
+"Made"
+],
+[
+"nima qilishni bilmay",
+0,
+"sabab",
+"Not knowing"
+],
+[
+"xatni o'qib bo'lib",
+1,
+"avval",
+"Having read"
+],
+[
+"muammo haqida so'ralganda",
+2,
+"majhul",
+"Asked"
+],
+[
+"jilmayib",
+0,
+"bir vaqtda",
+"Smiling"
+],
+[
+"kechki ovqatni yeb bo'lib",
+1,
+"avval",
+"Having eaten"
+],
+[
+"Buxoroda tug'ilgan",
+2,
+"majhul",
+"Born"
+],
+[
+"eshikni ochib (shu payt)",
+0,
+"bir vaqtda",
+"Opening"
+],
+[
+"imtihondan o'tib bo'lib",
+1,
+"avval",
+"Having passed"
+],
+[
+"ehtiyotkorlik bilan tayyorlangan",
+2,
+"majhul",
+"Prepared"
+],
+[
+"musiqa tinglab",
+0,
+"bir vaqtda",
+"Listening"
+],
+[
+"hamma narsani ko'rib bo'lib",
+1,
+"avval",
+"Having seen"
+],
+[
+"inglizchaga tarjima qilingan",
+2,
+"majhul",
+"Translated"
+],
+[
+"yomg'irdan qo'rqib",
+0,
+"sabab",
+"Fearing"
+],
+[
+"u bilan uchrashib bo'lib",
+1,
+"avval",
+"Having met"
+]
+]
 }
 ]
 }
