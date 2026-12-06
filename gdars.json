@@ -29177,6 +29177,529 @@
 "am used to the heat"
 ]
 ]
+},
+{
+"id": "en-b2-15",
+"lv": "B2",
+"o": 15,
+"t": "Grammatika: stop doing yoki stop to do?",
+"s": "Ma'nosi o'zgaradigan fe'llar: stop, remember, forget, try, regret + -ing yoki to",
+"rule": [
+[
+"b",
+"stop + -ing: tashlamoq",
+"stop smoking",
+"He stopped smoking."
+],
+[
+"r",
+"stop + to: …ish uchun to'xtamoq",
+"stop to smoke",
+"He stopped to buy water."
+],
+[
+"g",
+"remember/forget + -ing: o'tmishni eslash",
+"I remember meeting her.",
+""
+],
+[
+"y",
+"remember/forget + to: qilishni unutmaslik",
+"Remember to call!",
+"I forgot to lock the door."
+]
+],
+"rnote": "-ing — oldin bo'lgan ish. to — keyin qilinadigan ish (maqsad, vazifa)",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "🛑",
+"t": "Stop smoking / Stop to smoke"
+},
+"say": "Salom! Ikki gapga qarang: «He stopped smoking» va «He stopped to smoke». Birinchisi — u chekishni tashladi. Ikkinchisi — u chekish uchun to'xtadi (yo'lda, mashinani to'xtatib)! Butunlay teskari ma'no! Bunday «ikki yuzli» fe'llar bir nechta — bugun ularni ochamiz."
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"He [stopped smoking].",
+"chekishni tashladi",
+"b"
+],
+"b": [
+"He [stopped to smoke].",
+"chekish uchun to'xtadi",
+"r"
+]
+},
+"say": "**stop + -ing** — ishni to'xtatmoq, tashlamoq: **He stopped smoking last year** — u o'tgan yili chekishni tashladi. **stop + to** — boshqa ishni qilish uchun to'xtamoq: **We stopped to buy water** — suv olish uchun to'xtadik. **to** = maqsad!",
+"ask": {
+"q": "«Yo'lda xarita ko'rish uchun to'xtadik»?",
+"o": [
+"We stopped to look at the map.",
+"We stopped looking at the map.",
+"We stopped look at the map."
+],
+"ok": "Barakalla! Maqsad — stopped to look.",
+"no": "…ish uchun — stop to: stopped to look."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"I remember [meeting] her.",
+"uni uchratganimni eslayman (o'tmish)",
+"g"
+],
+"b": [
+"Remember [to call] her!",
+"unga qo'ng'iroq qilishni unutma (vazifa)",
+"y"
+]
+},
+"say": "**remember + -ing** — o'tmishdagi voqeani eslash: **I remember meeting her in 2015** — uni 2015-yilda uchratganimni eslayman. **remember + to** — qilinishi kerak ishni unutmaslik: **Remember to call mum!** — onamga qo'ng'iroq qilishni unutma! **forget** ham xuddi shunday: **I forgot to lock the door** — eshikni qulflashni unutibman.",
+"ask": {
+"q": "«Chiroqni o'chirishni unutma!»",
+"o": [
+"Don't forget to turn off the light!",
+"Don't forget turning off the light!",
+"Don't forget turn off the light!"
+],
+"ok": "Zo'r! Vazifa — forget to.",
+"no": "Qilinishi kerak — forget to turn off."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"[Try opening] the window.",
+"sinab ko'r: derazani ochib ko'r",
+"g"
+],
+"b": [
+"I [tried to open] it, but it was stuck.",
+"harakat qildim (qiyin edi)",
+"y"
+]
+},
+"say": "**try + -ing** — sinab ko'rmoq, tajriba: **If you're hot, try opening the window** — issiq bo'lsa, derazani ochib ko'r. **try + to** — urinmoq, harakat qilmoq (qiyin ish): **I tried to open the window, but it was stuck** — derazani ochishga urindim, lekin qotib qolgan edi.",
+"ask": {
+"q": "«Ko'p urindim, lekin uni tushuna olmadim»?",
+"o": [
+"I tried to understand him, but I couldn't.",
+"I tried understanding him, but I couldn't succeed to.",
+"I tried understand him, but I couldn't."
+],
+"ok": "Ajoyib! Urinish — tried to.",
+"no": "Harakat qildim (qiyin) — tried to."
+}
+},
+{
+"v": {
+"k": "boxes",
+"b": [
+[
+"b",
+"⏪",
+"+ -ing",
+"oldin bo'lgan"
+],
+[
+"y",
+"⏩",
+"+ to",
+"keyin, maqsad"
+]
+],
+"fly": [
+"Remember … call!",
+"y",
+"to"
+]
+},
+"say": "Bitta sir hammasini ochadi: **-ing** — oldin bo'lgan, o'tmishdagi ish (stopped smoking — chekardi, tashladi; remember meeting — uchrashgan). **to** — keyin qilinadigan ish, maqsad (stopped to smoke — keyin chekdi; remember to call — keyin qo'ng'iroq qiladi).",
+"ask": {
+"q": "«Bolaligimda bu yerda o'ynaganimni eslayman»?",
+"o": [
+"I remember playing here as a child.",
+"I remember to play here as a child.",
+"I remember play here as a child."
+],
+"ok": "Qoyil! O'tmish — remember playing.",
+"no": "O'tmish xotira — remember + -ing."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: **-ing** — oldingi ish, **to** — keyingi ish/maqsad. **stop smoking** — tashladi, **stop to smoke** — chekish uchun to'xtadi. **remember/forget + -ing** — o'tmish, **+ to** — vazifa. **try + -ing** — sinab ko'r, **try + to** — urin. Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+991501,
+"He stopped smoking last year.",
+"U o'tgan yili chekishni tashladi.",
+"🚭",
+"stop + -ing → tashladi",
+[
+"He stopped to smoke last year forever.",
+"He stopped smoke last year."
+]
+],
+[
+991502,
+"We stopped to buy water.",
+"Suv olish uchun to'xtadik.",
+"💧",
+"stop + to → maqsad",
+[
+"We stopped buying water to drink.",
+"We stopped buy water."
+]
+],
+[
+991503,
+"I remember meeting her in 2015.",
+"Uni 2015-yilda uchratganimni eslayman.",
+"💭",
+"remember + -ing → o'tmish",
+[
+"I remember to meet her in 2015.",
+"I remember meet her in 2015."
+]
+],
+[
+991504,
+"Remember to call mum!",
+"Onamga qo'ng'iroq qilishni unutma!",
+"📞",
+"remember + to → vazifa",
+[
+"Remember calling mum tomorrow!",
+"Remember call mum!"
+]
+],
+[
+991505,
+"I forgot to lock the door.",
+"Eshikni qulflashni unutibman.",
+"🔓",
+"forget + to → vazifa",
+[
+"I forgot locking the door yesterday.",
+"I forgot lock the door."
+]
+],
+[
+991506,
+"Try opening the window.",
+"Derazani ochib ko'r.",
+"🪟",
+"try + -ing → sinab ko'r",
+[
+"Try to opening the window.",
+"Try open the window."
+]
+],
+[
+991507,
+"I tried to open it, but it was stuck.",
+"Ochishga urindim, lekin qotib qolgan edi.",
+"💪",
+"try + to → urinish",
+[
+"I tried opening it, but it was stuck so hard to.",
+"I tried open it, but it was stuck."
+]
+],
+[
+991508,
+"I'll never forget seeing the sea for the first time.",
+"Dengizni birinchi marta ko'rganimni hech unutmayman.",
+"🌊",
+"forget + -ing → xotira",
+[
+"I'll never forget to see the sea for the first time.",
+"I'll never forget see the sea for the first time."
+]
+],
+[
+991509,
+"Don't forget to turn off the light!",
+"Chiroqni o'chirishni unutma!",
+"💡",
+"forget + to",
+[
+"Don't forget turning off the light!",
+"Don't forget turn off the light!"
+]
+],
+[
+991510,
+"I regret saying that.",
+"Buni aytganimdan afsuslanaman.",
+"😔",
+"regret + -ing → o'tmish",
+[
+"I regret to say that yesterday.",
+"I regret say that."
+]
+],
+[
+991511,
+"Stop talking, please!",
+"Gapirishni bas qil, iltimos!",
+"🤫",
+"stop + -ing",
+[
+"Stop to talk, please!",
+"Stop talk, please!"
+]
+],
+[
+991512,
+"I remember playing here as a child.",
+"Bolaligimda bu yerda o'ynaganimni eslayman.",
+"🧒",
+"remember + -ing",
+[
+"I remember to play here as a child.",
+"I remember play here as a child."
+]
+]
+],
+"q": [
+[
+"He stopped ___ last year. (tashladi)",
+"smoking",
+"to smoke",
+"smoke",
+"stop + -ing",
+"He stopped smoking last year.",
+"Chekishni tashladi."
+],
+[
+"We stopped ___ water. (olish uchun)",
+"to buy",
+"buying",
+"buy",
+"stop + to",
+"We stopped to buy water.",
+"Suv olish uchun."
+],
+[
+"I remember ___ her in 2015.",
+"meeting",
+"to meet",
+"meet",
+"o'tmish → -ing",
+"I remember meeting her in 2015.",
+"Uchratganimni eslayman."
+],
+[
+"Remember ___ mum!",
+"to call",
+"calling",
+"call",
+"vazifa → to",
+"Remember to call mum!",
+"Qo'ng'iroq qilishni unutma."
+],
+[
+"I forgot ___ the door.",
+"to lock",
+"locking",
+"lock",
+"vazifa → to",
+"I forgot to lock the door.",
+"Qulflashni unutibman."
+],
+[
+"Try ___ the window. (sinab ko'r)",
+"opening",
+"to opening",
+"open",
+"sinab ko'r → -ing",
+"Try opening the window.",
+"Ochib ko'r."
+],
+[
+"I tried ___ it, but it was stuck. (urindim)",
+"to open",
+"opening",
+"open",
+"urinish → to",
+"I tried to open it, but it was stuck.",
+"Ochishga urindim."
+],
+[
+"Don't forget ___ off the light!",
+"to turn",
+"turning",
+"turn",
+"vazifa → to",
+"Don't forget to turn off the light!",
+"O'chirishni unutma."
+],
+[
+"I regret ___ that.",
+"saying",
+"to say",
+"say",
+"regret + -ing",
+"I regret saying that.",
+"Aytganimdan afsuslanaman."
+],
+[
+"Stop ___, please!",
+"talking",
+"to talk",
+"talk",
+"stop + -ing",
+"Stop talking, please!",
+"Gapirishni bas qil."
+]
+],
+"bins": [
+[
+"b",
+"⏪",
+"+ -ing (oldingi ish)"
+],
+[
+"y",
+"⏩",
+"+ to (keyin, maqsad)"
+]
+],
+"box": [
+[
+"Chekishni tashladi: stopped …",
+0,
+"tashladi",
+"smoking"
+],
+[
+"Chekish uchun to'xtadi: stopped …",
+1,
+"maqsad",
+"to smoke"
+],
+[
+"Uchratganimni eslayman: remember …",
+0,
+"o'tmish",
+"meeting"
+],
+[
+"Qo'ng'iroq qilishni unutma: remember …",
+1,
+"vazifa",
+"to call"
+],
+[
+"Qulflashni unutibman: forgot …",
+1,
+"vazifa",
+"to lock"
+],
+[
+"Ko'rganimni unutmayman: never forget …",
+0,
+"xotira",
+"seeing"
+],
+[
+"Ochib ko'r (sinab): try …",
+0,
+"tajriba",
+"opening"
+],
+[
+"Ochishga urindim (qiyin): tried …",
+1,
+"urinish",
+"to open"
+],
+[
+"Gapirishni bas qil: stop …",
+0,
+"to'xtatish",
+"talking"
+],
+[
+"Suv olish uchun to'xtadik: stopped …",
+1,
+"maqsad",
+"to buy"
+],
+[
+"Aytganimdan afsuslanaman: regret …",
+0,
+"o'tmish",
+"saying"
+],
+[
+"Chiroqni o'chirishni unutma: forget …",
+1,
+"vazifa",
+"to turn off"
+],
+[
+"Bolaligimda o'ynaganimni eslayman",
+0,
+"o'tmish",
+"playing"
+],
+[
+"Dori ichishni esla: remember …",
+1,
+"vazifa",
+"to take"
+],
+[
+"Choy ichib ko'r (sinab): try …",
+0,
+"tajriba",
+"drinking"
+],
+[
+"Jim turishga urindim: tried …",
+1,
+"urinish",
+"to stay"
+],
+[
+"Yig'lashni to'xtatdi: stopped …",
+0,
+"to'xtatish",
+"crying"
+],
+[
+"Dam olish uchun to'xtadi: stopped …",
+1,
+"maqsad",
+"to rest"
+],
+[
+"U yerda bo'lganimni eslayman",
+0,
+"o'tmish",
+"being"
+],
+[
+"Xat yuborishni unutdim: forgot …",
+1,
+"vazifa",
+"to send"
+]
+]
 }
 ]
 }
