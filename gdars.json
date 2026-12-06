@@ -7867,6 +7867,627 @@
 ]
 ]
 ]
+},
+{
+"id": "en-a2-6",
+"lv": "A2",
+"o": 6,
+"t": "Grammatika: did, didn't — o'tgan zamonda savol",
+"s": "«Bordingmi?», «Men ko'rmadim», «Qachon keldi?» — did yordamchisi",
+"rule": [
+[
+"r",
+"inkor: didn't + toza fe'l",
+"didn't go",
+"I didn't see him."
+],
+[
+"y",
+"savol: Did + kim + toza fe'l",
+"Did you…?",
+"Did you call her?"
+],
+[
+"b",
+"so'roq so'z + did",
+"Where did…?",
+"Where did you go?"
+],
+[
+"g",
+"qisqa javob",
+"Yes, I did. · No, I didn't.",
+"Yes, she did."
+]
+],
+"rnote": "-ed / went faqat bitta joyda: did bor bo'lsa — fe'l toza: didn't go (went ✗)",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "❓",
+"t": "Did you…?"
+},
+"say": "Salom! Onasi Loladan so'rayapti: «Kecha qayerga bording? Bobongga qo'ng'iroq qildingmi?» Lola: «Yo'q, qo'ng'iroq qilmadim». A1 dagi **do / does** ni eslaysizmi? O'tgan zamonda ular bitta so'zga aylanadi: **did**. Va bu hamma uchun bir xil!"
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"I [went].",
+"bordim — went",
+"b"
+],
+"b": [
+"I [didn't] [go].",
+"bormadim — didn't + go",
+"r"
+]
+},
+"say": "Inkor: **didn't** + fe'lning toza shakli: **I didn't go** — bormadim. Diqqat: **went** emas, **go**! O'tgan zamon belgisi endi **didn't** da. Xuddi A1 dagi **doesn't** kabi: -s bitta joyda, o'tgan zamon ham bitta joyda.",
+"ask": {
+"q": "«Men uni ko'rmadim»?",
+"o": [
+"I didn't see him.",
+"I didn't saw him.",
+"I not saw him."
+],
+"ok": "Barakalla! didn't + see.",
+"no": "didn't dan keyin toza fe'l: I didn't see him."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"[Did] you call?",
+"qo'ng'iroq qildingmi?",
+"y"
+],
+[
+"[Did] she come?",
+"u keldimi?",
+"y"
+],
+[
+"Yes, I [did]. · No, I [didn't].",
+"qisqa javob",
+"g"
+]
+]
+},
+"say": "Savol: **Did** boshiga chiqadi, fe'l toza: **Did you call her?** — unga qo'ng'iroq qildingmi? **Did she come?** — u keldimi? Qisqa javob: **Yes, I did** — ha. **No, she didn't** — yo'q.",
+"ask": {
+"q": "«U keldimi?»",
+"o": [
+"Did he come?",
+"Did he came?",
+"Does he came?"
+],
+"ok": "Zo'r! Did + come.",
+"no": "Did + toza fe'l: Did he come?"
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"[Where] did you go?",
+"qayerga bording?",
+"b"
+],
+[
+"[What] did you eat?",
+"nima yeding?",
+"b"
+],
+[
+"[When] did he arrive?",
+"qachon keldi?",
+"b"
+],
+[
+"[Why] did you leave?",
+"nega ketding?",
+"b"
+]
+]
+},
+"say": "So'roq so'zlar bilan: **Where did you go?** — qayerga bording? **What did you buy?** — nima sotib olding? **When did she arrive?** — u qachon keldi? Tartib doim: so'roq so'z + **did** + kim + fe'l.",
+"ask": {
+"q": "«Nima sotib olding?»",
+"o": [
+"What did you buy?",
+"What did you bought?",
+"What you bought?"
+],
+"ok": "Ajoyib! What did you buy?",
+"no": "What + did + you + buy."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"I [wasn't] tired.",
+"was bilan — did kerak emas",
+"g"
+],
+"b": [
+"Were you at home?",
+"Was/Were o'zi savol yasaydi",
+"y"
+]
+},
+"say": "Bitta istisno: **was / were** bilan **did** ishlatilmaydi! **I wasn't tired**, **Were you at home?** «I didn't was» — xato. Qoida: **was/were** bor gapda — **did** yo'q.",
+"ask": {
+"q": "«Sen uyda edingmi?»",
+"o": [
+"Were you at home?",
+"Did you were at home?",
+"Did you be at home?"
+],
+"ok": "Qoyil! were — did siz.",
+"no": "was/were bilan did kerak emas: Were you at home?"
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: inkor — **didn't + toza fe'l**: I didn't go. Savol — **Did you…?**, **Where did you…?** Javob — **Yes, I did / No, I didn't**. **was/were** bilan did yo'q. Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+970601,
+"I didn't see him.",
+"Uni ko'rmadim.",
+"🙈",
+"didn't + see",
+[
+"I didn't saw him.",
+"I not saw him."
+]
+],
+[
+970602,
+"Did you call her?",
+"Unga qo'ng'iroq qildingmi?",
+"📞",
+"Did + call",
+[
+"Did you called her?",
+"You did call her?"
+]
+],
+[
+970603,
+"Where did you go?",
+"Qayerga bording?",
+"🗺️",
+"Where + did + go",
+[
+"Where did you went?",
+"Where you went?"
+]
+],
+[
+970604,
+"Yes, I did.",
+"Ha (qildim).",
+"✅",
+"qisqa javob",
+[
+"Yes, I didn't do.",
+"Yes, I done."
+]
+],
+[
+970605,
+"She didn't come to the party.",
+"U ziyofatga kelmadi.",
+"🎉",
+"didn't + come",
+[
+"She didn't came to the party.",
+"She not came to the party."
+]
+],
+[
+970606,
+"What did you buy?",
+"Nima sotib olding?",
+"🛍️",
+"What + did + buy",
+[
+"What did you bought?",
+"What you bought?"
+]
+],
+[
+970607,
+"When did he arrive?",
+"U qachon keldi?",
+"🕐",
+"When + did + arrive",
+[
+"When did he arrived?",
+"When he arrived did?"
+]
+],
+[
+970608,
+"We didn't have time.",
+"Vaqtimiz bo'lmadi.",
+"⏳",
+"didn't + have",
+[
+"We didn't had time.",
+"We hadn't time yesterday."
+]
+],
+[
+970609,
+"Did they win the game?",
+"Ular o'yinda yutdimi?",
+"🏆",
+"Did + win",
+[
+"Did they won the game?",
+"Do they won the game?"
+]
+],
+[
+970610,
+"No, she didn't.",
+"Yo'q (qilmadi).",
+"❌",
+"qisqa javob",
+[
+"No, she don't.",
+"No, she wasn't did."
+]
+],
+[
+970611,
+"Were you at home?",
+"Uyda edingmi?",
+"🏠",
+"were → did yo'q",
+[
+"Did you were at home?",
+"Did you be at home?"
+]
+],
+[
+970612,
+"Why did you leave?",
+"Nega ketding?",
+"🚪",
+"Why + did + leave",
+[
+"Why did you left?",
+"Why you left?"
+]
+]
+],
+"q": [
+[
+"I ___ see him.",
+"didn't",
+"don't",
+"wasn't",
+"o'tgan inkor → didn't",
+"I didn't see him.",
+"Ko'rmadim."
+],
+[
+"Did you ___ her?",
+"call",
+"called",
+"calls",
+"Did + toza fe'l",
+"Did you call her?",
+"Qo'ng'iroq qildingmi?"
+],
+[
+"Where ___ you go?",
+"did",
+"do",
+"were",
+"o'tgan savol → did",
+"Where did you go?",
+"Qayerga bording?"
+],
+[
+"She didn't ___ to the party.",
+"come",
+"came",
+"comes",
+"didn't + toza fe'l",
+"She didn't come to the party.",
+"Kelmadi."
+],
+[
+"What did you ___?",
+"buy",
+"bought",
+"buys",
+"did + toza fe'l",
+"What did you buy?",
+"Nima olding?"
+],
+[
+"Yes, I ___.",
+"did",
+"do",
+"was",
+"javob → did",
+"Yes, I did.",
+"Ha."
+],
+[
+"___ they win the game?",
+"Did",
+"Do",
+"Were",
+"o'tgan savol → Did",
+"Did they win the game?",
+"Yutdimi?"
+],
+[
+"We didn't ___ time.",
+"have",
+"had",
+"has",
+"didn't + toza",
+"We didn't have time.",
+"Vaqt bo'lmadi."
+],
+[
+"___ you at home?",
+"Were",
+"Did",
+"Was",
+"were → did yo'q",
+"Were you at home?",
+"Uyda edingmi?"
+],
+[
+"Why did you ___?",
+"leave",
+"left",
+"leaves",
+"did + toza",
+"Why did you leave?",
+"Nega ketding?"
+]
+],
+"box": [
+[
+"I didn't … (go)",
+0,
+"bormadim",
+"toza fe'l",
+[
+"go",
+"went",
+"gone"
+]
+],
+[
+"Did you … ? (see)",
+0,
+"ko'rdingmi?",
+"toza fe'l",
+[
+"see",
+"saw",
+"seen"
+]
+],
+[
+"… you call her?",
+0,
+"o'tgan savol",
+"Did",
+[
+"Did",
+"Do",
+"Were"
+]
+],
+[
+"Where … you go?",
+0,
+"o'tgan savol",
+"did",
+[
+"did",
+"do",
+"were"
+]
+],
+[
+"She didn't … (come)",
+0,
+"kelmadi",
+"toza",
+[
+"come",
+"came",
+"comes"
+]
+],
+[
+"What did you … ? (eat)",
+0,
+"nima yeding",
+"toza",
+[
+"eat",
+"ate",
+"eaten"
+]
+],
+[
+"Yes, I …",
+0,
+"javob",
+"did",
+[
+"did",
+"do",
+"done"
+]
+],
+[
+"No, he …",
+0,
+"javob",
+"didn't",
+[
+"didn't",
+"doesn't",
+"wasn't"
+]
+],
+[
+"… you tired? (charchagan eding)",
+0,
+"were",
+"Were",
+[
+"Were",
+"Did",
+"Was"
+]
+],
+[
+"I … at home. (emas edim)",
+0,
+"was not",
+"wasn't",
+[
+"wasn't",
+"didn't",
+"weren't"
+]
+],
+[
+"When did she … ? (arrive)",
+0,
+"qachon keldi",
+"toza",
+[
+"arrive",
+"arrived",
+"arrives"
+]
+],
+[
+"We didn't … (have)",
+0,
+"bo'lmadi",
+"toza",
+[
+"have",
+"had",
+"has"
+]
+],
+[
+"… they win?",
+0,
+"o'tgan savol",
+"Did",
+[
+"Did",
+"Do",
+"Does"
+]
+],
+[
+"Why did you … ? (leave)",
+0,
+"nega ketding",
+"toza",
+[
+"leave",
+"left",
+"leaves"
+]
+],
+[
+"He … understand. (tushunmadi)",
+0,
+"inkor",
+"didn't",
+[
+"didn't",
+"don't",
+"wasn't"
+]
+],
+[
+"Did you … it? (buy)",
+0,
+"sotib oldingmi",
+"toza",
+[
+"buy",
+"bought",
+"buyed"
+]
+],
+[
+"… it cold? (sovuq edimi)",
+0,
+"was",
+"Was",
+[
+"Was",
+"Did",
+"Were"
+]
+],
+[
+"I didn't … that. (say)",
+0,
+"aytmadim",
+"toza",
+[
+"say",
+"said",
+"says"
+]
+],
+[
+"What … you do yesterday?",
+0,
+"o'tgan savol",
+"did",
+[
+"did",
+"do",
+"were"
+]
+],
+[
+"Did she … ? (write)",
+0,
+"yozdimi",
+"toza",
+[
+"write",
+"wrote",
+"written"
+]
+]
+]
 }
 ]
 }
