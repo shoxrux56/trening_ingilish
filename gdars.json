@@ -7224,6 +7224,649 @@
 "stayed (unli + y)"
 ]
 ]
+},
+{
+"id": "en-a2-5",
+"lv": "A2",
+"o": 5,
+"t": "Grammatika: went, saw, ate — noto'g'ri fe'llar",
+"s": "-ed olmaydigan fe'llar: «bordim», «ko'rdim», «yedim», «sotib oldim»",
+"rule": [
+[
+"r",
+"bormoq · kelmoq",
+"go → went · come → came",
+"I went home."
+],
+[
+"b",
+"ko'rmoq · yemoq · ichmoq",
+"see → saw · eat → ate · drink → drank",
+"I saw him."
+],
+[
+"y",
+"sotib olmoq · bermoq · olmoq",
+"buy → bought · give → gave · take → took",
+"She bought a car."
+],
+[
+"g",
+"qilmoq · bor · aytmoq",
+"do → did · have → had · say → said",
+"We had dinner."
+]
+],
+"rnote": "Bular -ed olmaydi, yodlanadi. Lekin ular ham hamma shaxs uchun bir xil: I went, she went",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "🧩",
+"t": "go → went"
+},
+"say": "Salom! O'tgan darsda **-ed** ni o'rgandik. Lekin eng ko'p ishlatiladigan fe'llar «sho'x bolalar» — ular qoidaga bo'ysunmaydi: **go** — «goed» emas, **went**! Ular 20-30 tacha, va kundalik gapning yarmi shulardan iborat. Bugun eng kerakli 15 tasini o'rganamiz."
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"I [go] to school.",
+"boraman",
+"b"
+],
+"b": [
+"I [went] to school.",
+"bordim",
+"r"
+]
+},
+"say": "**go — went**: **Yesterday I went to the market** — kecha bozorga bordim. **come — came**: **He came late** — u kech keldi. Bu ikkalasi eng ko'p kerak bo'ladi. Hamma shaxs uchun bir xil: **she went, they went**.",
+"ask": {
+"q": "«Kecha bozorga bordim»?",
+"o": [
+"Yesterday I went to the market.",
+"Yesterday I goed to the market.",
+"Yesterday I go to the market."
+],
+"ok": "Barakalla! go → went.",
+"no": "go ning o'tgan shakli — went."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"see → [saw]",
+"ko'rdim",
+"b"
+],
+[
+"eat → [ate]",
+"yedim",
+"b"
+],
+[
+"drink → [drank]",
+"ichdim",
+"b"
+],
+[
+"meet → [met]",
+"uchrashdim",
+"b"
+]
+]
+},
+"say": "Kundalik hayot: **see — saw** — ko'rdim, **eat — ate** — yedim, **drink — drank** — ichdim, **meet — met** — uchrashdim. **I met Ali and we ate plov** — Ali bilan uchrashdim va palov yedik.",
+"ask": {
+"q": "We ___ plov yesterday. (eat)",
+"o": [
+"ate",
+"eated",
+"eat"
+],
+"ok": "Zo'r! eat → ate.",
+"no": "eat — ate."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"buy → [bought]",
+"sotib oldim",
+"y"
+],
+[
+"give → [gave]",
+"berdim",
+"y"
+],
+[
+"take → [took]",
+"oldim",
+"y"
+],
+[
+"get → [got]",
+"oldim, bo'ldim",
+"y"
+]
+]
+},
+"say": "Bozor va sovg'a: **buy — bought** — sotib oldim, **give — gave** — berdim, **take — took** — oldim, **get — got** — oldim, olindi. **She bought a new phone** — u yangi telefon sotib oldi.",
+"ask": {
+"q": "She ___ a new phone. (buy)",
+"o": [
+"bought",
+"buyed",
+"buy"
+],
+"ok": "Ajoyib! buy → bought.",
+"no": "buy — bought."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"have → [had]",
+"bor edi; yedim",
+"g"
+],
+[
+"do → [did]",
+"qildim",
+"g"
+],
+[
+"make → [made]",
+"yasadim",
+"g"
+],
+[
+"say → [said]",
+"aytdim",
+"g"
+],
+[
+"write → [wrote]",
+"yozdim",
+"g"
+]
+]
+},
+"say": "Va eng muhimlari: **have — had**: **We had dinner** — kechki ovqat yedik. **do — did** — qildim, **make — made** — yasadim, **say — said** — aytdim, **write — wrote** — yozdim. Bosib eshiting va ovoz chiqarib takrorlang!",
+"ask": {
+"q": "I ___ my homework. (do)",
+"o": [
+"did",
+"doed",
+"done"
+],
+"ok": "Qoyil! do → did.",
+"no": "do — did: I did my homework."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: **went, came, saw, ate, drank, met, bought, gave, took, got, had, did, made, said, wrote**. Ular -ed siz, lekin hamma uchun bir xil. Har kuni bittasini gapda ishlating! Endi mashq va tanlov o'yini!"
+}
+],
+"i": [
+[
+970501,
+"Yesterday I went to the market.",
+"Kecha bozorga bordim.",
+"🛒",
+"go → went",
+[
+"Yesterday I goed to the market.",
+"Yesterday I go to the market."
+]
+],
+[
+970502,
+"He came late.",
+"U kech keldi.",
+"⏰",
+"come → came",
+[
+"He comed late.",
+"He come late yesterday."
+]
+],
+[
+970503,
+"I saw your brother.",
+"Akangni ko'rdim.",
+"👀",
+"see → saw",
+[
+"I seed your brother.",
+"I see your brother yesterday."
+]
+],
+[
+970504,
+"We ate plov.",
+"Palov yedik.",
+"🍚",
+"eat → ate",
+[
+"We eated plov.",
+"We eat plov yesterday."
+]
+],
+[
+970505,
+"She bought a new phone.",
+"U yangi telefon sotib oldi.",
+"📱",
+"buy → bought",
+[
+"She buyed a new phone.",
+"She buy a new phone yesterday."
+]
+],
+[
+970506,
+"We had dinner at home.",
+"Uyda kechki ovqat yedik.",
+"🍽️",
+"have → had",
+[
+"We haved dinner at home.",
+"We have dinner at home yesterday."
+]
+],
+[
+970507,
+"I did my homework.",
+"Uy vazifamni qildim.",
+"📝",
+"do → did",
+[
+"I doed my homework.",
+"I done my homework."
+]
+],
+[
+970508,
+"He gave me a present.",
+"U menga sovg'a berdi.",
+"🎁",
+"give → gave",
+[
+"He gived me a present.",
+"He give me a present yesterday."
+]
+],
+[
+970509,
+"I met Ali in the park.",
+"Ali bilan parkda uchrashdim.",
+"🤝",
+"meet → met",
+[
+"I meeted Ali in the park.",
+"I meet Ali in the park yesterday."
+]
+],
+[
+970510,
+"She said hello.",
+"U salom dedi.",
+"👋",
+"say → said",
+[
+"She sayed hello.",
+"She say hello yesterday."
+]
+],
+[
+970511,
+"I wrote a letter.",
+"Xat yozdim.",
+"✉️",
+"write → wrote",
+[
+"I writed a letter.",
+"I write a letter yesterday."
+]
+],
+[
+970512,
+"They took a taxi.",
+"Ular taksiga o'tirishdi.",
+"🚕",
+"take → took",
+[
+"They taked a taxi.",
+"They take a taxi yesterday."
+]
+]
+],
+"q": [
+[
+"Yesterday I ___ to the market. (go)",
+"went",
+"goed",
+"go",
+"go → went",
+"Yesterday I went to the market.",
+"Bozorga bordim."
+],
+[
+"He ___ late. (come)",
+"came",
+"comed",
+"come",
+"come → came",
+"He came late.",
+"Kech keldi."
+],
+[
+"I ___ your brother. (see)",
+"saw",
+"seed",
+"seen",
+"see → saw",
+"I saw your brother.",
+"Akangni ko'rdim."
+],
+[
+"We ___ plov. (eat)",
+"ate",
+"eated",
+"eat",
+"eat → ate",
+"We ate plov.",
+"Palov yedik."
+],
+[
+"She ___ a new phone. (buy)",
+"bought",
+"buyed",
+"buy",
+"buy → bought",
+"She bought a new phone.",
+"Telefon oldi."
+],
+[
+"We ___ dinner at home. (have)",
+"had",
+"haved",
+"have",
+"have → had",
+"We had dinner at home.",
+"Kechki ovqat yedik."
+],
+[
+"I ___ my homework. (do)",
+"did",
+"doed",
+"done",
+"do → did",
+"I did my homework.",
+"Vazifani qildim."
+],
+[
+"He ___ me a present. (give)",
+"gave",
+"gived",
+"give",
+"give → gave",
+"He gave me a present.",
+"Sovg'a berdi."
+],
+[
+"I ___ Ali in the park. (meet)",
+"met",
+"meeted",
+"meet",
+"meet → met",
+"I met Ali in the park.",
+"Ali bilan uchrashdim."
+],
+[
+"They ___ a taxi. (take)",
+"took",
+"taked",
+"take",
+"take → took",
+"They took a taxi.",
+"Taksiga o'tirishdi."
+]
+],
+"box": [
+[
+"go",
+0,
+"bordi",
+"went",
+[
+"went",
+"goed",
+"gone"
+]
+],
+[
+"come",
+0,
+"keldi",
+"came",
+[
+"came",
+"comed",
+"come"
+]
+],
+[
+"see",
+0,
+"ko'rdi",
+"saw",
+[
+"saw",
+"seed",
+"seen"
+]
+],
+[
+"eat",
+0,
+"yedi",
+"ate",
+[
+"ate",
+"eated",
+"eaten"
+]
+],
+[
+"drink",
+0,
+"ichdi",
+"drank",
+[
+"drank",
+"drinked",
+"drunk"
+]
+],
+[
+"buy",
+0,
+"sotib oldi",
+"bought",
+[
+"bought",
+"buyed",
+"brought"
+]
+],
+[
+"have",
+0,
+"bor edi",
+"had",
+[
+"had",
+"haved",
+"has"
+]
+],
+[
+"do",
+0,
+"qildi",
+"did",
+[
+"did",
+"doed",
+"done"
+]
+],
+[
+"make",
+0,
+"yasadi",
+"made",
+[
+"made",
+"maked",
+"make"
+]
+],
+[
+"give",
+0,
+"berdi",
+"gave",
+[
+"gave",
+"gived",
+"given"
+]
+],
+[
+"take",
+0,
+"oldi",
+"took",
+[
+"took",
+"taked",
+"taken"
+]
+],
+[
+"get",
+0,
+"oldi",
+"got",
+[
+"got",
+"getted",
+"get"
+]
+],
+[
+"say",
+0,
+"aytdi",
+"said",
+[
+"said",
+"sayed",
+"says"
+]
+],
+[
+"write",
+0,
+"yozdi",
+"wrote",
+[
+"wrote",
+"writed",
+"written"
+]
+],
+[
+"meet",
+0,
+"uchrashdi",
+"met",
+[
+"met",
+"meeted",
+"meat"
+]
+],
+[
+"sleep",
+0,
+"uxladi",
+"slept",
+[
+"slept",
+"sleeped",
+"sleep"
+]
+],
+[
+"know",
+0,
+"bilardi",
+"knew",
+[
+"knew",
+"knowed",
+"known"
+]
+],
+[
+"think",
+0,
+"o'yladi",
+"thought",
+[
+"thought",
+"thinked",
+"thank"
+]
+],
+[
+"speak",
+0,
+"gapirdi",
+"spoke",
+[
+"spoke",
+"speaked",
+"spoken"
+]
+],
+[
+"find",
+0,
+"topdi",
+"found",
+[
+"found",
+"finded",
+"find"
+]
+]
+]
 }
 ]
 }
