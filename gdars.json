@@ -36186,6 +36186,571 @@
 "what time it is"
 ]
 ]
+},
+{
+"id": "en-c1-11",
+"lv": "C1",
+"o": 11,
+"t": "Grammatika: However, Moreover, Therefore — bog'lovchi so'zlar",
+"s": "Fikrlarni ulash: qo'shish, qarama-qarshilik, natija, misol — esse va nutqda",
+"rule": [
+[
+"g",
+"qo'shish",
+"Moreover · Furthermore · In addition",
+"It's cheap. Moreover, it's fast."
+],
+[
+"r",
+"qarama-qarshilik",
+"However · Nevertheless · On the other hand",
+"It's cheap. However, it's slow."
+],
+[
+"b",
+"natija",
+"Therefore · As a result · Consequently",
+"It rained. Therefore, we stayed."
+],
+[
+"y",
+"misol / xulosa",
+"For instance · In fact · In conclusion",
+"In conclusion, it works."
+]
+],
+"rnote": "Bu so'zlar ikki GAPni ulaydi: nuqta yoki nuqtali vergul + so'z + vergul. «It's cheap, however it's slow» — xato!",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "🔗",
+"t": "However, …"
+},
+"say": "Salom! Imtihon essesi, ish xati, taqdimot — hammasida fikrlarni chiroyli ulash kerak. **The plan is cheap. However, it is risky** — reja arzon. Biroq u xavfli. Bunday so'zlar nutqingizni tartibli va professional qiladi. Bugun to'rt guruhni o'rganamiz!"
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"[Moreover], …",
+"bundan tashqari (rasmiy)",
+"g"
+],
+[
+"[Furthermore], …",
+"qolaversa",
+"g"
+],
+[
+"[In addition], …",
+"bunga qo'shimcha",
+"g"
+],
+[
+"[What's more], …",
+"ustiga-ustak (og'zaki)",
+"g"
+]
+]
+},
+"say": "Qo'shish — yana bir dalil: **The flat is cheap. Moreover, it's close to work** — kvartira arzon. Bundan tashqari, ishga yaqin. **Furthermore** va **In addition** — xuddi shunday. Og'zaki nutqda — **What's more**. Faqat bir yo'nalishdagi fikrlar uchun!",
+"ask": {
+"q": "«Bu arzon. Bundan tashqari, tez ishlaydi.»",
+"o": [
+"It's cheap. Moreover, it's fast.",
+"It's cheap. However, it's fast.",
+"It's cheap. Therefore, it's fast."
+],
+"ok": "Barakalla! Qo'shish — Moreover.",
+"no": "Bir yo'nalish — Moreover."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"[However], …",
+"biroq",
+"r"
+],
+[
+"[Nevertheless], …",
+"shunga qaramay",
+"r"
+],
+[
+"[On the other hand], …",
+"boshqa tomondan",
+"r"
+],
+[
+"[In contrast], …",
+"aksincha",
+"r"
+]
+]
+},
+"say": "Qarama-qarshilik: **However** — biroq. **Nevertheless** — shunga qaramay: **It was hard. Nevertheless, we finished** — qiyin edi. Shunga qaramay, tugatdik. **On the other hand** — ikki tomonni solishtirish: **Cities are exciting. On the other hand, they're noisy**.",
+"ask": {
+"q": "«Qiyin edi. Shunga qaramay, tugatdik.»",
+"o": [
+"It was hard. Nevertheless, we finished.",
+"It was hard. Moreover, we finished.",
+"It was hard. For instance, we finished."
+],
+"ok": "Zo'r! Nevertheless — shunga qaramay.",
+"no": "Qarama-qarshilik — Nevertheless."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"[Therefore], …",
+"shuning uchun",
+"b"
+],
+[
+"[As a result], …",
+"natijada",
+"b"
+],
+[
+"[Consequently], …",
+"oqibatda",
+"b"
+],
+[
+"[For instance], …",
+"masalan",
+"y"
+],
+[
+"[In conclusion], …",
+"xulosa qilib",
+"y"
+]
+]
+},
+"say": "Natija: **Therefore**, **As a result**, **Consequently**: **He didn't study. As a result, he failed** — u o'qimadi. Natijada yiqildi. Misol — **For instance** yoki **For example**. Xulosa — **In conclusion**, **To sum up**. Esse oxirida doim kerak!",
+"ask": {
+"q": "«U o'qimadi. Natijada, imtihondan yiqildi.»",
+"o": [
+"He didn't study. As a result, he failed.",
+"He didn't study. However, he failed.",
+"He didn't study. In addition, he failed."
+],
+"ok": "Ajoyib! Natija — As a result.",
+"no": "Natija — As a result."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"It's cheap[,] however it's slow.",
+"vergul bilan — xato",
+"r"
+],
+"b": [
+"It's cheap[.] However[,] it's slow.",
+"nuqta + so'z + vergul",
+"g"
+]
+},
+"say": "Tinish belgisi muhim! Bu so'zlar ikki mustaqil gapni ulaydi, shuning uchun oldida nuqta yoki nuqtali vergul, keyin vergul: **It's cheap. However, it's slow** yoki **It's cheap; however, it's slow**. Bitta gap ichida **but** ishlating: **It's cheap but slow**.",
+"ask": {
+"q": "Qaysi biri to'g'ri yozilgan?",
+"o": [
+"It's cheap; however, it's slow.",
+"It's cheap, however it's slow.",
+"It's cheap however, it's slow."
+],
+"ok": "Qoyil! Nuqtali vergul + however + vergul.",
+"no": "Ikki gap: ; however, …"
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: qo'shish — **Moreover, Furthermore, In addition**. Qarama-qarshilik — **However, Nevertheless, On the other hand**. Natija — **Therefore, As a result**. Misol va xulosa — **For instance, In conclusion**. Tinish: nuqta + so'z + vergul. Endi mashq!"
+}
+],
+"i": [
+[
+922101,
+"It's cheap. Moreover, it's fast.",
+"Arzon. Bundan tashqari, tez.",
+"⚡",
+"qo'shish",
+[
+"It's cheap. However, it's fast.",
+"It's cheap. Therefore, it's fast."
+]
+],
+[
+922102,
+"It was hard. Nevertheless, we finished.",
+"Qiyin edi. Shunga qaramay, tugatdik.",
+"🏁",
+"qarama-qarshilik",
+[
+"It was hard. Moreover, we finished.",
+"It was hard. For instance, we finished."
+]
+],
+[
+922103,
+"He didn't study. As a result, he failed.",
+"O'qimadi. Natijada yiqildi.",
+"📉",
+"natija",
+[
+"He didn't study. However, he failed.",
+"He didn't study. In addition, he failed."
+]
+],
+[
+922104,
+"It's cheap; however, it's slow.",
+"Arzon; biroq sekin.",
+"🐢",
+"; however,",
+[
+"It's cheap, however it's slow.",
+"It's cheap however, it's slow."
+]
+],
+[
+922105,
+"In conclusion, the plan works.",
+"Xulosa qilib aytganda, reja ishlaydi.",
+"✅",
+"xulosa",
+[
+"In conclusion the plan, works.",
+"On conclusion, the plan works."
+]
+],
+[
+922106,
+"Many fruits, for instance apples, are cheap.",
+"Ko'p mevalar, masalan olma, arzon.",
+"🍎",
+"misol",
+[
+"Many fruits, for instance, apples are cheap.",
+"Many fruits, as a result apples, are cheap."
+]
+],
+[
+922107,
+"It rained. Therefore, we stayed home.",
+"Yomg'ir yog'di. Shuning uchun uyda qoldik.",
+"🌧️",
+"natija",
+[
+"It rained. Nevertheless, we stayed home.",
+"It rained. Moreover, we stayed home."
+]
+],
+[
+922108,
+"Cities are exciting. On the other hand, they're noisy.",
+"Shaharlar qiziq. Boshqa tomondan, shovqinli.",
+"🏙️",
+"ikki tomon",
+[
+"Cities are exciting. In addition, they're noisy.",
+"Cities are exciting. Therefore, they're noisy."
+]
+],
+[
+922109,
+"In addition, the price is low.",
+"Bunga qo'shimcha, narx past.",
+"💰",
+"qo'shish",
+[
+"In addition of, the price is low.",
+"Addition, the price is low."
+]
+],
+[
+922110,
+"The road was closed. Consequently, we were late.",
+"Yo'l yopiq edi. Oqibatda kechikdik.",
+"🚧",
+"natija",
+[
+"The road was closed. However, we were late.",
+"The road was closed. Furthermore, we were late."
+]
+],
+[
+922111,
+"In fact, it was my idea.",
+"Aslida, bu mening g'oyam edi.",
+"💡",
+"aniqlik",
+[
+"On fact, it was my idea.",
+"In facts, it was my idea."
+]
+],
+[
+922112,
+"To sum up, we need more time.",
+"Qisqasi, bizga ko'proq vaqt kerak.",
+"⏳",
+"xulosa",
+[
+"To summary, we need more time.",
+"For sum up, we need more time."
+]
+]
+],
+"q": [
+[
+"It's cheap. ___, it's fast.",
+"Moreover",
+"However",
+"Therefore",
+"qo'shish",
+"It's cheap. Moreover, it's fast.",
+"Bundan tashqari."
+],
+[
+"It was hard. ___, we finished.",
+"Nevertheless",
+"Moreover",
+"For instance",
+"qarama-qarshilik",
+"It was hard. Nevertheless, we finished.",
+"Shunga qaramay."
+],
+[
+"He didn't study. ___, he failed.",
+"As a result",
+"However",
+"In addition",
+"natija",
+"He didn't study. As a result, he failed.",
+"Natijada."
+],
+[
+"It rained. ___, we stayed home.",
+"Therefore",
+"Nevertheless",
+"Moreover",
+"natija",
+"It rained. Therefore, we stayed home.",
+"Shuning uchun."
+],
+[
+"___ conclusion, the plan works.",
+"In",
+"On",
+"At",
+"In conclusion",
+"In conclusion, the plan works.",
+"Xulosa."
+],
+[
+"Many fruits, for ___ apples, are cheap.",
+"instance",
+"example of",
+"sample",
+"for instance",
+"Many fruits, for instance apples, are cheap.",
+"Masalan."
+],
+[
+"Cities are exciting. On the other ___, they're noisy.",
+"hand",
+"side",
+"way",
+"On the other hand",
+"On the other hand, they're noisy.",
+"Boshqa tomondan."
+],
+[
+"It's cheap; ___, it's slow.",
+"however",
+"moreover",
+"therefore",
+"qarama-qarshilik",
+"It's cheap; however, it's slow.",
+"Biroq."
+],
+[
+"___ fact, it was my idea.",
+"In",
+"On",
+"By",
+"In fact",
+"In fact, it was my idea.",
+"Aslida."
+],
+[
+"To ___ up, we need more time.",
+"sum",
+"summary",
+"end",
+"To sum up",
+"To sum up, we need more time.",
+"Qisqasi."
+]
+],
+"bins": [
+[
+"g",
+"➕",
+"qo'shish"
+],
+[
+"r",
+"↔️",
+"qarama-qarshilik"
+],
+[
+"b",
+"➡️",
+"natija"
+],
+[
+"y",
+"📝",
+"misol / xulosa"
+]
+],
+"box": [
+[
+"Moreover",
+0,
+"bundan tashqari",
+"qo'shish"
+],
+[
+"However",
+1,
+"biroq",
+"qarshi"
+],
+[
+"Therefore",
+2,
+"shuning uchun",
+"natija"
+],
+[
+"For instance",
+3,
+"masalan",
+"misol"
+],
+[
+"Furthermore",
+0,
+"qolaversa",
+"qo'shish"
+],
+[
+"Nevertheless",
+1,
+"shunga qaramay",
+"qarshi"
+],
+[
+"As a result",
+2,
+"natijada",
+"natija"
+],
+[
+"In conclusion",
+3,
+"xulosa qilib",
+"xulosa"
+],
+[
+"In addition",
+0,
+"bunga qo'shimcha",
+"qo'shish"
+],
+[
+"On the other hand",
+1,
+"boshqa tomondan",
+"qarshi"
+],
+[
+"Consequently",
+2,
+"oqibatda",
+"natija"
+],
+[
+"To sum up",
+3,
+"qisqasi",
+"xulosa"
+],
+[
+"What's more",
+0,
+"ustiga-ustak",
+"qo'shish"
+],
+[
+"In contrast",
+1,
+"aksincha",
+"qarshi"
+],
+[
+"Thus",
+2,
+"shunday qilib",
+"natija"
+],
+[
+"For example",
+3,
+"masalan",
+"misol"
+],
+[
+"Besides",
+0,
+"buning ustiga",
+"qo'shish"
+],
+[
+"Even so",
+1,
+"shunday bo'lsa ham",
+"qarshi"
+],
+[
+"Hence",
+2,
+"shu sababli",
+"natija"
+],
+[
+"In short",
+3,
+"qisqasi",
+"xulosa"
+]
+]
 }
 ]
 }
