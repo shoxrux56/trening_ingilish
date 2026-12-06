@@ -19964,6 +19964,617 @@
 ]
 ]
 ]
+},
+{
+"id": "en-b1-15",
+"lv": "B1",
+"o": 15,
+"t": "Grammatika: It's cold, isn't it?",
+"s": "Tasdiq so'rovchi savollar: «Sovuq, a?», «Sen o'qituvchisan, to'g'rimi?», «Kelmaysan, shundaymi?»",
+"rule": [
+[
+"b",
+"ijobiy gap → inkor dumcha",
+"…, isn't it? · …, don't you?",
+"You like tea, don't you?"
+],
+[
+"r",
+"inkor gap → ijobiy dumcha",
+"…, is it? · …, do you?",
+"You aren't busy, are you?"
+],
+[
+"y",
+"yordamchi fe'lni takrorlang",
+"is/are/do/does/did/can/will",
+"She can swim, can't she?"
+],
+[
+"g",
+"oddiy zamon → do/does/did",
+"He works…, doesn't he?",
+"They left, didn't they?"
+]
+],
+"rnote": "O'zbekcha «-a?», «shundaymi?», «to'g'rimi?» = question tag. Gap + qarama-qarshi kichik savol",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "🙂",
+"t": "…isn't it?"
+},
+"say": "Salom! Lola do'sti bilan: «Bugun havo zo'r, a? Sen ham kinoga borasan, shundaymi?» O'zbekchada gap oxiriga **«-a?»**, **«to'g'rimi?»** qo'shamiz. Inglizlar buni juda ko'p ishlatadi va u **question tag** deyiladi. Bu suhbatni iliq va jonli qiladi!"
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"It's cold, [a?]",
+"o'zbekcha: a? to'g'rimi?",
+"b"
+],
+"b": [
+"It's cold, [isn't it?]",
+"inglizcha: qarama-qarshi dumcha",
+"r"
+]
+},
+"say": "Qoida — teskari oyna: gap ijobiy bo'lsa, dumcha inkor: **It's cold, isn't it?** — sovuq, a? **You're a teacher, aren't you?** — sen o'qituvchisan, to'g'rimi? Gap inkor bo'lsa, dumcha ijobiy: **You aren't busy, are you?** — band emassan, a?",
+"ask": {
+"q": "She is your sister, ___?",
+"o": [
+"isn't she",
+"is she",
+"doesn't she"
+],
+"ok": "Barakalla! Ijobiy → isn't she?",
+"no": "Ijobiy gap → inkor dumcha: isn't she?"
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"She [can] swim, [can't] she?",
+"can → can't",
+"y"
+],
+[
+"You [will] come, [won't] you?",
+"will → won't",
+"y"
+],
+[
+"They [have] finished, [haven't] they?",
+"have → haven't",
+"y"
+]
+]
+},
+"say": "Dumcha gapdagi yordamchi fe'lni oladi: **can → can't**: **She can swim, can't she?** **will → won't**: **You'll come, won't you?** — kelasan, to'g'rimi? **have → haven't**: **They've finished, haven't they?**",
+"ask": {
+"q": "You can drive, ___?",
+"o": [
+"can't you",
+"don't you",
+"aren't you"
+],
+"ok": "Zo'r! can → can't you?",
+"no": "Gapda can — dumcha can't you?"
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"You [like] tea, [don't] you?",
+"oddiy hozirgi → do",
+"g"
+],
+"b": [
+"They [left], [didn't] they?",
+"oddiy o'tgan → did",
+"g"
+]
+},
+"say": "Yordamchi fe'l ko'rinmasa — **do/does/did** ishlatamiz: **You like tea, don't you?** — choy yoqtirasan, a? **He works here, doesn't he?** **They left early, didn't they?** — ular erta ketishdi, shundaymi?",
+"ask": {
+"q": "He lives in Tashkent, ___?",
+"o": [
+"doesn't he",
+"isn't he",
+"don't he"
+],
+"ok": "Ajoyib! lives → doesn't he?",
+"no": "Oddiy hozirgi, he → doesn't he?"
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"I'm right, [aren't I]?",
+"istisno: am → aren't I",
+"r"
+],
+[
+"Let's go, [shall we]?",
+"ketdik, a?",
+"b"
+]
+]
+},
+"say": "Ikki istisno: **I'm right, aren't I?** — haqman, a? («amn't I» yo'q). **Let's go, shall we?** — ketdik, a? Bular yodlanadi va juda tabiiy eshitiladi.",
+"ask": {
+"q": "I'm late, ___?",
+"o": [
+"aren't I",
+"amn't I",
+"isn't I"
+],
+"ok": "Qoyil! Istisno — aren't I?",
+"no": "I'm … → aren't I?"
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: ijobiy gap → inkor dumcha, inkor gap → ijobiy dumcha. Yordamchi fe'lni takrorlang: can't she?, won't you? Oddiy zamon — **don't/doesn't/didn't**. Istisnolar: **aren't I?**, **shall we?** Endi mashq va tanlov o'yini!"
+}
+],
+"i": [
+[
+981501,
+"It's cold, isn't it?",
+"Sovuq, a?",
+"🥶",
+"is → isn't it",
+[
+"It's cold, is it?",
+"It's cold, doesn't it?"
+]
+],
+[
+981502,
+"You aren't busy, are you?",
+"Band emassan, a?",
+"🙂",
+"inkor → are you",
+[
+"You aren't busy, aren't you?",
+"You aren't busy, do you?"
+]
+],
+[
+981503,
+"She can swim, can't she?",
+"U suza oladi, to'g'rimi?",
+"🏊",
+"can → can't she",
+[
+"She can swim, doesn't she?",
+"She can swim, can she?"
+]
+],
+[
+981504,
+"You like tea, don't you?",
+"Choy yoqtirasan, a?",
+"🍵",
+"like → don't you",
+[
+"You like tea, aren't you?",
+"You like tea, do you?"
+]
+],
+[
+981505,
+"They left early, didn't they?",
+"Ular erta ketishdi, shundaymi?",
+"🚪",
+"left → didn't they",
+[
+"They left early, don't they?",
+"They left early, weren't they?"
+]
+],
+[
+981506,
+"You'll come, won't you?",
+"Kelasan, to'g'rimi?",
+"👋",
+"will → won't",
+[
+"You'll come, don't you?",
+"You'll come, will you?"
+]
+],
+[
+981507,
+"He works here, doesn't he?",
+"U shu yerda ishlaydi, a?",
+"💼",
+"works → doesn't he",
+[
+"He works here, isn't he?",
+"He works here, don't he?"
+]
+],
+[
+981508,
+"I'm right, aren't I?",
+"Haqman, a?",
+"☝️",
+"istisno → aren't I",
+[
+"I'm right, amn't I?",
+"I'm right, isn't I?"
+]
+],
+[
+981509,
+"Let's go, shall we?",
+"Ketdik, a?",
+"🚶",
+"Let's → shall we",
+[
+"Let's go, don't we?",
+"Let's go, will we?"
+]
+],
+[
+981510,
+"She isn't from here, is she?",
+"U bu yerlik emas, shundaymi?",
+"🌍",
+"isn't → is she",
+[
+"She isn't from here, isn't she?",
+"She isn't from here, does she?"
+]
+],
+[
+981511,
+"They've finished, haven't they?",
+"Ular tugatishdi, to'g'rimi?",
+"✅",
+"have → haven't",
+[
+"They've finished, didn't they?",
+"They've finished, have they?"
+]
+],
+[
+981512,
+"You didn't call, did you?",
+"Qo'ng'iroq qilmading, a?",
+"📵",
+"didn't → did you",
+[
+"You didn't call, didn't you?",
+"You didn't call, do you?"
+]
+]
+],
+"q": [
+[
+"It's cold, ___ it?",
+"isn't",
+"is",
+"doesn't",
+"is → isn't",
+"It's cold, isn't it?",
+"Sovuq, a?"
+],
+[
+"You aren't busy, ___ you?",
+"are",
+"aren't",
+"do",
+"inkor → are",
+"You aren't busy, are you?",
+"Band emassan, a?"
+],
+[
+"She can swim, ___ she?",
+"can't",
+"doesn't",
+"can",
+"can → can't",
+"She can swim, can't she?",
+"Suza oladi, a?"
+],
+[
+"You like tea, ___ you?",
+"don't",
+"aren't",
+"do",
+"like → don't",
+"You like tea, don't you?",
+"Choy yoqtirasan, a?"
+],
+[
+"They left early, ___ they?",
+"didn't",
+"don't",
+"weren't",
+"left → didn't",
+"They left early, didn't they?",
+"Erta ketishdi, a?"
+],
+[
+"You'll come, ___ you?",
+"won't",
+"don't",
+"will",
+"will → won't",
+"You'll come, won't you?",
+"Kelasan, a?"
+],
+[
+"He works here, ___ he?",
+"doesn't",
+"isn't",
+"don't",
+"works → doesn't",
+"He works here, doesn't he?",
+"Shu yerda ishlaydi, a?"
+],
+[
+"I'm right, ___ I?",
+"aren't",
+"amn't",
+"isn't",
+"istisno → aren't",
+"I'm right, aren't I?",
+"Haqman, a?"
+],
+[
+"Let's go, ___ we?",
+"shall",
+"don't",
+"will not",
+"Let's → shall",
+"Let's go, shall we?",
+"Ketdik, a?"
+],
+[
+"You didn't call, ___ you?",
+"did",
+"didn't",
+"do",
+"inkor → did",
+"You didn't call, did you?",
+"Qo'ng'iroq qilmading, a?"
+]
+],
+"box": [
+[
+"It's cold, …?",
+0,
+"is →",
+"isn't it",
+[
+"isn't it",
+"is it",
+"doesn't it"
+]
+],
+[
+"You aren't busy, …?",
+0,
+"inkor →",
+"are you",
+[
+"are you",
+"aren't you",
+"do you"
+]
+],
+[
+"She can swim, …?",
+0,
+"can →",
+"can't she",
+[
+"can't she",
+"doesn't she",
+"can she"
+]
+],
+[
+"You like tea, …?",
+0,
+"like →",
+"don't you",
+[
+"don't you",
+"aren't you",
+"do you"
+]
+],
+[
+"They left, …?",
+0,
+"left →",
+"didn't they",
+[
+"didn't they",
+"don't they",
+"weren't they"
+]
+],
+[
+"You'll come, …?",
+0,
+"will →",
+"won't you",
+[
+"won't you",
+"don't you",
+"will you"
+]
+],
+[
+"He works here, …?",
+0,
+"works →",
+"doesn't he",
+[
+"doesn't he",
+"isn't he",
+"don't he"
+]
+],
+[
+"I'm late, …?",
+0,
+"istisno",
+"aren't I",
+[
+"aren't I",
+"amn't I",
+"isn't I"
+]
+],
+[
+"Let's eat, …?",
+0,
+"Let's →",
+"shall we",
+[
+"shall we",
+"don't we",
+"will we not"
+]
+],
+[
+"She isn't here, …?",
+0,
+"inkor →",
+"is she",
+[
+"is she",
+"isn't she",
+"does she"
+]
+],
+[
+"They've finished, …?",
+0,
+"have →",
+"haven't they",
+[
+"haven't they",
+"didn't they",
+"have they"
+]
+],
+[
+"You didn't call, …?",
+0,
+"inkor →",
+"did you",
+[
+"did you",
+"didn't you",
+"do you"
+]
+],
+[
+"We were late, …?",
+0,
+"were →",
+"weren't we",
+[
+"weren't we",
+"didn't we",
+"were we"
+]
+],
+[
+"He can't drive, …?",
+0,
+"inkor →",
+"can he",
+[
+"can he",
+"can't he",
+"does he"
+]
+],
+[
+"You speak English, …?",
+0,
+"speak →",
+"don't you",
+[
+"don't you",
+"aren't you",
+"do you"
+]
+],
+[
+"It was fun, …?",
+0,
+"was →",
+"wasn't it",
+[
+"wasn't it",
+"didn't it",
+"was it"
+]
+],
+[
+"She won't tell, …?",
+0,
+"inkor →",
+"will she",
+[
+"will she",
+"won't she",
+"does she"
+]
+],
+[
+"Ali has a car, …?",
+0,
+"has →",
+"doesn't he",
+[
+"doesn't he",
+"hasn't he not",
+"isn't he"
+]
+],
+[
+"They don't know, …?",
+0,
+"inkor →",
+"do they",
+[
+"do they",
+"don't they",
+"are they"
+]
+],
+[
+"You're tired, …?",
+0,
+"are →",
+"aren't you",
+[
+"aren't you",
+"don't you",
+"are you"
+]
+]
+]
 }
 ]
 }
