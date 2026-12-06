@@ -30314,6 +30314,615 @@
 ]
 ]
 ]
+},
+{
+"id": "en-c1-1",
+"lv": "C1",
+"o": 1,
+"t": "Grammatika: Never have I seen… — inversiya",
+"s": "Ta'kid uchun so'z tartibini almashtirish: «Hech qachon bunday ko'rmaganman!», «Nafaqat…, balki…»",
+"rule": [
+[
+"b",
+"inkor so'z boshida → savol tartibi",
+"Never have I… · Rarely do we…",
+"Never have I seen such beauty."
+],
+[
+"r",
+"Not only … but also",
+"Not only did he…, but he also…",
+"Not only is she smart, but also kind."
+],
+[
+"y",
+"…ishi bilanoq",
+"Hardly had … when · No sooner had … than",
+"Hardly had I arrived when it rained."
+],
+[
+"g",
+"faqat … keyingina",
+"Only then / Only when … did",
+"Only then did I understand."
+]
+],
+"rnote": "Inversiya = yordamchi fe'l egadan OLDIN, xuddi savoldagidek: I have never seen → Never have I seen. Rasmiy, adabiy, ta'sirli nutq",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "🎭",
+"t": "Never have I…"
+},
+"say": "Salom! C1 ga xush kelibsiz — ingliz tilining eng nafis qavati! Tasavvur qiling, notiq sahnada: «Never have I seen such courage!» — «Hech qachon bunday jasoratni ko'rmaganman!» Oddiy «I have never seen» ham to'g'ri, lekin so'zlarni almashtirish gapga kuch va dramatizm beradi. Bu — **inversiya**."
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"I have [never] seen it.",
+"oddiy tartib",
+"b"
+],
+"b": [
+"[Never have I] seen it.",
+"inversiya: savol tartibi",
+"r"
+]
+},
+"say": "Qoida: inkor yoki cheklovchi so'z gap boshiga chiqsa — yordamchi fe'l egadan OLDIN keladi, xuddi savoldagidek: **I have never seen → Never have I seen**. **We rarely go out → Rarely do we go out** — kamdan-kam chiqamiz. **I seldom eat meat → Seldom do I eat meat**.",
+"ask": {
+"q": "«Hech qachon bunday mazali palov yemaganman!» (inversiya)",
+"o": [
+"Never have I eaten such delicious plov!",
+"Never I have eaten such delicious plov!",
+"Never have eaten I such delicious plov!"
+],
+"ok": "Barakalla! Never + have + I.",
+"no": "Never + yordamchi + ega: Never have I eaten."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"He is smart and kind.",
+"oddiy",
+"b"
+],
+"b": [
+"[Not only is he] smart, [but] he is [also] kind.",
+"Not only + inversiya",
+"r"
+]
+},
+"say": "**Not only … but also** — nafaqat…, balki…: **Not only is she smart, but she is also kind** — u nafaqat aqlli, balki mehribon ham. Oddiy fe'l bo'lsa — **do/does/did**: **Not only did he win, but he also broke the record** — u nafaqat yutdi, balki rekordni ham yangiladi.",
+"ask": {
+"q": "«U nafaqat ingliz, balki fransuz tilida ham gapiradi»",
+"o": [
+"Not only does she speak English, but she also speaks French.",
+"Not only she speaks English, but also French she speaks.",
+"Not only speaks she English, but she also speaks French."
+],
+"ok": "Zo'r! Not only does she speak.",
+"no": "Not only + does + she + speak."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"[Hardly had I] arrived [when]…",
+"kelishim bilanoq…",
+"y"
+],
+"b": [
+"[No sooner had] we left [than]…",
+"chiqishimiz bilanoq…",
+"y"
+]
+},
+"say": "…ishi bilanoq — **Hardly had … when** yoki **No sooner had … than**: **Hardly had I arrived when it started to rain** — yetib kelishim bilanoq yomg'ir boshlandi. **No sooner had we left than the phone rang** — chiqishimiz bilanoq telefon jiringladi. Hikoyalarda juda ta'sirli!",
+"ask": {
+"q": "«U o'tirishi bilanoq telefon jiringladi»",
+"o": [
+"Hardly had he sat down when the phone rang.",
+"Hardly he had sat down when the phone rang.",
+"Hardly had sat he down when the phone rang."
+],
+"ok": "Ajoyib! Hardly had he sat.",
+"no": "Hardly + had + he + sat."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"[Only then did I] understand.",
+"faqat o'shandagina tushundim",
+"g"
+],
+[
+"[Only when] he left [did I] realise…",
+"u ketgandan keyingina angladim",
+"g"
+],
+[
+"[Under no circumstances should] you…",
+"hech qanday holatda …mang",
+"g"
+]
+]
+},
+"say": "Yana: **Only then did I understand** — faqat o'shandagina tushundim. **Only when he left did I realise how much I loved him** — u ketgandan keyingina uni qanchalik sevganimni angladim. **Under no circumstances should you open this door** — hech qanday holatda bu eshikni ochmang!",
+"ask": {
+"q": "«Faqat o'shandagina haqiqatni bildim»",
+"o": [
+"Only then did I learn the truth.",
+"Only then I learned the truth did.",
+"Only then learned I the truth."
+],
+"ok": "Qoyil! Only then did I learn.",
+"no": "Only then + did + I + learn."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: inkor/cheklov so'zi boshida → **savol tartibi**: Never have I seen, Rarely do we go. **Not only does she…, but also**. **Hardly had … when**, **No sooner had … than**. **Only then did I…** Rasmiy va ta'sirli nutq uchun! Endi mashq va tanlov o'yini!"
+}
+],
+"i": [
+[
+921101,
+"Never have I seen such beauty.",
+"Hech qachon bunday go'zallikni ko'rmaganman.",
+"🌅",
+"Never + have + I",
+[
+"Never I have seen such beauty.",
+"Never have seen I such beauty."
+]
+],
+[
+921102,
+"Rarely do we go out these days.",
+"Shu kunlarda kamdan-kam chiqamiz.",
+"🏠",
+"Rarely + do + we",
+[
+"Rarely we go out these days do.",
+"Rarely go we out these days."
+]
+],
+[
+921103,
+"Not only is she smart, but she is also kind.",
+"U nafaqat aqlli, balki mehribon ham.",
+"💖",
+"Not only + is + she",
+[
+"Not only she is smart, but she is also kind.",
+"Not only smart is she, but also kind she is."
+]
+],
+[
+921104,
+"Not only did he win, but he also broke the record.",
+"U nafaqat yutdi, balki rekordni ham yangiladi.",
+"🏆",
+"Not only + did + he",
+[
+"Not only he won, but he also broke the record.",
+"Not only won he, but he also broke the record."
+]
+],
+[
+921105,
+"Hardly had I arrived when it started to rain.",
+"Yetib kelishim bilanoq yomg'ir boshlandi.",
+"🌧️",
+"Hardly had I … when",
+[
+"Hardly I had arrived when it started to rain.",
+"Hardly had arrived I when it started to rain."
+]
+],
+[
+921106,
+"No sooner had we left than the phone rang.",
+"Chiqishimiz bilanoq telefon jiringladi.",
+"📞",
+"No sooner had … than",
+[
+"No sooner we had left than the phone rang.",
+"No sooner had we left when than the phone rang."
+]
+],
+[
+921107,
+"Only then did I understand.",
+"Faqat o'shandagina tushundim.",
+"💡",
+"Only then + did + I",
+[
+"Only then I understood did.",
+"Only then understood I."
+]
+],
+[
+921108,
+"Under no circumstances should you open this door.",
+"Hech qanday holatda bu eshikni ochmang.",
+"🚫",
+"Under no circumstances + should",
+[
+"Under no circumstances you should open this door.",
+"Under no circumstances open should you this door."
+]
+],
+[
+921109,
+"Seldom does he make mistakes.",
+"U kamdan-kam xato qiladi.",
+"✅",
+"Seldom + does + he",
+[
+"Seldom he makes mistakes.",
+"Seldom makes he mistakes."
+]
+],
+[
+921110,
+"Only when he left did I realise how much I loved him.",
+"U ketgandan keyingina uni qanchalik sevganimni angladim.",
+"💔",
+"Only when … did I",
+[
+"Only when he left I realised how much I loved him.",
+"Only when did he leave I realised how much I loved him."
+]
+],
+[
+921111,
+"Never before had the city seen such a storm.",
+"Shahar ilgari hech qachon bunday bo'ronni ko'rmagan edi.",
+"🌪️",
+"Never before + had",
+[
+"Never before the city had seen such a storm.",
+"Never before had seen the city such a storm."
+]
+],
+[
+921112,
+"Little did she know what was waiting for her.",
+"U nima kutayotganini bilmas edi.",
+"🔮",
+"Little + did + she",
+[
+"Little she knew what was waiting for her.",
+"Little knew she what was waiting for her did."
+]
+]
+],
+"q": [
+[
+"Never ___ I seen such beauty.",
+"have",
+"I have",
+"did",
+"Never + have + I",
+"Never have I seen such beauty.",
+"Ko'rmaganman."
+],
+[
+"Rarely ___ we go out these days.",
+"do",
+"we",
+"are",
+"Rarely + do + we",
+"Rarely do we go out these days.",
+"Kamdan-kam chiqamiz."
+],
+[
+"Not only ___ she smart, but also kind.",
+"is",
+"she is",
+"does",
+"Not only + is + she",
+"Not only is she smart, but also kind.",
+"Nafaqat aqlli."
+],
+[
+"Not only ___ he win, but he also broke the record.",
+"did",
+"he",
+"has",
+"Not only + did",
+"Not only did he win, but he also broke the record.",
+"Nafaqat yutdi."
+],
+[
+"Hardly had I arrived ___ it started to rain.",
+"when",
+"than",
+"then",
+"Hardly … when",
+"Hardly had I arrived when it started to rain.",
+"Kelishim bilanoq."
+],
+[
+"No sooner had we left ___ the phone rang.",
+"than",
+"when",
+"then",
+"No sooner … than",
+"No sooner had we left than the phone rang.",
+"Chiqishimiz bilanoq."
+],
+[
+"Only then ___ I understand.",
+"did",
+"I",
+"do I",
+"Only then + did",
+"Only then did I understand.",
+"O'shandagina tushundim."
+],
+[
+"Under no circumstances ___ you open this door.",
+"should",
+"you should",
+"do",
+"inversiya → should",
+"Under no circumstances should you open this door.",
+"Hech qachon ochmang."
+],
+[
+"Seldom ___ he make mistakes.",
+"does",
+"he",
+"is",
+"Seldom + does + he",
+"Seldom does he make mistakes.",
+"Kamdan-kam xato qiladi."
+],
+[
+"Little ___ she know what was waiting for her.",
+"did",
+"she",
+"was",
+"Little + did + she",
+"Little did she know what was waiting for her.",
+"Bilmas edi."
+]
+],
+"box": [
+[
+"Never … I seen it",
+0,
+"inversiya",
+"have",
+[
+"have",
+"I have",
+"did"
+]
+],
+[
+"Rarely … we go out",
+0,
+"inversiya",
+"do",
+[
+"do",
+"we",
+"are"
+]
+],
+[
+"Not only … she smart",
+0,
+"inversiya",
+"is",
+[
+"is",
+"she is",
+"does"
+]
+],
+[
+"Not only … he win",
+0,
+"o'tgan",
+"did",
+[
+"did",
+"he",
+"was"
+]
+],
+[
+"Hardly had I arrived … it rained",
+0,
+"juft",
+"when",
+[
+"when",
+"than",
+"then"
+]
+],
+[
+"No sooner had we left … the phone rang",
+0,
+"juft",
+"than",
+[
+"than",
+"when",
+"then"
+]
+],
+[
+"Only then … I understand",
+0,
+"inversiya",
+"did",
+[
+"did",
+"I",
+"was"
+]
+],
+[
+"Under no circumstances … you open it",
+0,
+"modal",
+"should",
+[
+"should",
+"you should",
+"do"
+]
+],
+[
+"Seldom … he make mistakes",
+0,
+"hozirgi",
+"does",
+[
+"does",
+"he",
+"is"
+]
+],
+[
+"Little … she know",
+0,
+"o'tgan",
+"did",
+[
+"did",
+"she",
+"was"
+]
+],
+[
+"Never before … the city seen such a storm",
+0,
+"o'tgan perfect",
+"had",
+[
+"had",
+"has",
+"did"
+]
+],
+[
+"Not until midnight … they arrive",
+0,
+"o'tgan",
+"did",
+[
+"did",
+"they",
+"were"
+]
+],
+[
+"Hardly … he sat down when…",
+0,
+"past perfect",
+"had",
+[
+"had",
+"has",
+"did"
+]
+],
+[
+"Only when he left … I realise",
+0,
+"inversiya",
+"did",
+[
+"did",
+"I",
+"had"
+]
+],
+[
+"Never … I been so happy",
+0,
+"present perfect",
+"have",
+[
+"have",
+"had",
+"did"
+]
+],
+[
+"At no time … the patient in danger",
+0,
+"be o'tgan",
+"was",
+[
+"was",
+"did",
+"has"
+]
+],
+[
+"Not only … they late, but rude",
+0,
+"be ko'plik",
+"were",
+[
+"were",
+"was",
+"did"
+]
+],
+[
+"Rarely … I seen such talent",
+0,
+"present perfect",
+"have",
+[
+"have",
+"do",
+"did"
+]
+],
+[
+"No sooner … she arrived than…",
+0,
+"past perfect",
+"had",
+[
+"had",
+"has",
+"did"
+]
+],
+[
+"Only by working hard … you succeed",
+0,
+"modal",
+"can",
+[
+"can",
+"you can",
+"do"
+]
+]
+]
 }
 ]
 }
