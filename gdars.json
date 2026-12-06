@@ -29700,6 +29700,620 @@
 "to send"
 ]
 ]
+},
+{
+"id": "en-b2-16",
+"lv": "B2",
+"o": 16,
+"t": "Grammatika: It is said that… / He is thought to…",
+"s": "Rasmiy majhul: «Aytilishicha…», «U boy deb hisoblanadi», «Narxlar oshishi kutilmoqda»",
+"rule": [
+[
+"b",
+"It is + V3 + that + gap",
+"It is said that…",
+"It is said that he is rich."
+],
+[
+"r",
+"Kim + is + V3 + to + fe'l (hozir)",
+"He is said to be…",
+"He is said to be rich."
+],
+[
+"y",
+"o'tmish: to have + V3",
+"is believed to have …",
+"She is believed to have left."
+],
+[
+"g",
+"fe'llar",
+"say · think · believe · expect · know · report",
+"Prices are expected to rise."
+]
+],
+"rnote": "Yangiliklar va ilmiy matnlar tili. Kim aytgani noma'lum yoki muhim emas. O'zbekcha: «aytilishicha», «deb hisoblanadi»",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "📰",
+"t": "It is said that…"
+},
+"say": "Salom! Bu B2 ning oxirgi darsi — tabriklayman! Yangiliklarni eshiting: «Aytilishicha, prezident ertaga keladi. Narxlar oshishi kutilmoqda. Jinoyatchi mamlakatdan qochgan deb taxmin qilinmoqda». Kim aytgan — noma'lum. Bu yangiliklar tili. Inglizchada uning ikki chiroyli shakli bor."
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"[Aytilishicha], u boy.",
+"o'zbekcha: aytilishicha",
+"b"
+],
+"b": [
+"[It is said that] he is rich.",
+"It is + V3 + that",
+"b"
+]
+},
+"say": "Birinchi shakl — **It is + V3 + that + gap**: **It is said that he is rich** — aytilishicha, u boy. **It is believed that the house is haunted** — uyda arvoh bor deb ishoniladi. **It is expected that prices will rise** — narxlar oshishi kutilmoqda. Oddiy va aniq!",
+"ask": {
+"q": "«Ma'lumki, chekish zararli»?",
+"o": [
+"It is known that smoking is harmful.",
+"It knows that smoking is harmful.",
+"It is know that smoking is harmful."
+],
+"ok": "Barakalla! It is known that.",
+"no": "It is + V3 (known) + that."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"It is said that he is rich.",
+"1-shakl",
+"b"
+],
+"b": [
+"He [is said to be] rich.",
+"2-shakl: kim + is said to + fe'l",
+"r"
+]
+},
+"say": "Ikkinchi shakl — yanada chiroyli: odam boshiga chiqadi: **He is said to be rich** — u boy deb aytiladi. **She is thought to be the best player** — u eng yaxshi o'yinchi deb hisoblanadi. **Prices are expected to rise** — narxlar oshishi kutilmoqda. Tuzilishi: **is + V3 + to + fe'l**.",
+"ask": {
+"q": "«U juda aqlli deb hisoblanadi» (2-shakl)?",
+"o": [
+"She is thought to be very clever.",
+"She is thought that very clever.",
+"She thinks to be very clever."
+],
+"ok": "Zo'r! is thought to be.",
+"no": "Kim + is thought + to be."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"He is said [to be] in London.",
+"hozir: to + fe'l",
+"b"
+],
+"b": [
+"He is said [to have left] the country.",
+"o'tmish: to have + V3",
+"y"
+]
+},
+"say": "O'tmish haqida — **to have + V3**: **The thief is believed to have left the country** — o'g'ri mamlakatni tark etgan deb taxmin qilinmoqda. **The painting is thought to have been stolen in 1990** — rasm 1990-yilda o'g'irlangan deb hisoblanadi. Hozir — **to be**, o'tmish — **to have + V3**.",
+"ask": {
+"q": "«U Parijga ketgan deb aytilmoqda»?",
+"o": [
+"She is said to have gone to Paris.",
+"She is said to go to Paris yesterday.",
+"She is said to has gone to Paris."
+],
+"ok": "Ajoyib! O'tmish — to have gone.",
+"no": "O'tmish — to have + V3: to have gone."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"is [said] to",
+"aytilishicha",
+"g"
+],
+[
+"is [thought] / [believed] to",
+"deb hisoblanadi / ishoniladi",
+"g"
+],
+[
+"is [expected] to",
+"kutilmoqda",
+"g"
+],
+[
+"is [reported] to",
+"xabar qilinishicha",
+"g"
+]
+]
+},
+"say": "Asosiy fe'llar: **said** — aytilgan, **thought / believed / considered** — hisoblanadi, **expected** — kutilmoqda, **known** — ma'lum, **reported** — xabar qilinmoqda. **The minister is reported to have resigned** — vazir iste'foga chiqqani xabar qilinmoqda. IELTS insholarida ular sizni professional qilib ko'rsatadi!",
+"ask": {
+"q": "«Ko'plab odamlar kelishi kutilmoqda»?",
+"o": [
+"Many people are expected to come.",
+"Many people are expected coming.",
+"Many people expect to come are."
+],
+"ok": "Qoyil! are expected to come.",
+"no": "Kutilmoqda — are expected to come."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: **It is said / believed / expected that + gap**. Yoki **Kim + is said / thought + to + fe'l**: He is said to be rich. O'tmish — **to have + V3**: is believed to have left. B2 tugadi — siz endi yangiliklarni tushunasiz! Endi mashq va tanlov o'yini!"
+}
+],
+"i": [
+[
+991601,
+"It is said that he is rich.",
+"Aytilishicha, u boy.",
+"💰",
+"It is said that",
+[
+"It says that he is rich.",
+"It is say that he is rich."
+]
+],
+[
+991602,
+"He is said to be rich.",
+"U boy deb aytiladi.",
+"🤑",
+"is said to be",
+[
+"He is said being rich.",
+"He says to be rich."
+]
+],
+[
+991603,
+"Prices are expected to rise.",
+"Narxlar oshishi kutilmoqda.",
+"📈",
+"are expected to",
+[
+"Prices are expected rising.",
+"Prices expect to rise are."
+]
+],
+[
+991604,
+"It is known that smoking is harmful.",
+"Ma'lumki, chekish zararli.",
+"🚭",
+"It is known that",
+[
+"It knows that smoking is harmful.",
+"It is know that smoking is harmful."
+]
+],
+[
+991605,
+"The thief is believed to have left the country.",
+"O'g'ri mamlakatni tark etgan deb taxmin qilinmoqda.",
+"🕵️",
+"to have + V3",
+[
+"The thief is believed to leave the country yesterday.",
+"The thief is believed to has left the country."
+]
+],
+[
+991606,
+"She is thought to be the best player.",
+"U eng yaxshi o'yinchi deb hisoblanadi.",
+"🏆",
+"is thought to be",
+[
+"She is thought that the best player.",
+"She thinks to be the best player."
+]
+],
+[
+991607,
+"It is believed that the house is haunted.",
+"Uyda arvoh bor deb ishoniladi.",
+"👻",
+"It is believed that",
+[
+"It believes that the house is haunted.",
+"It is believe that the house is haunted."
+]
+],
+[
+991608,
+"The minister is reported to have resigned.",
+"Vazir iste'foga chiqqani xabar qilinmoqda.",
+"📰",
+"is reported to have",
+[
+"The minister is reported to resign yesterday.",
+"The minister reports to have resigned."
+]
+],
+[
+991609,
+"Many people are expected to come.",
+"Ko'plab odamlar kelishi kutilmoqda.",
+"👥",
+"are expected to come",
+[
+"Many people are expected coming.",
+"Many people expect to come are."
+]
+],
+[
+991610,
+"She is said to have gone to Paris.",
+"U Parijga ketgan deb aytilmoqda.",
+"🗼",
+"is said to have gone",
+[
+"She is said to go to Paris yesterday.",
+"She is said to has gone to Paris."
+]
+],
+[
+991611,
+"It is expected that the weather will improve.",
+"Ob-havo yaxshilanishi kutilmoqda.",
+"🌤️",
+"It is expected that",
+[
+"It expects that the weather will improve.",
+"It is expect that the weather will improve."
+]
+],
+[
+991612,
+"Samarkand is considered to be very old.",
+"Samarqand juda qadimiy deb hisoblanadi.",
+"🕌",
+"is considered to be",
+[
+"Samarkand is considered being very old.",
+"Samarkand considers to be very old."
+]
+]
+],
+"q": [
+[
+"It is ___ that he is rich.",
+"said",
+"say",
+"saying",
+"It is + V3",
+"It is said that he is rich.",
+"Aytilishicha boy."
+],
+[
+"He is said ___ be rich.",
+"to",
+"that",
+"—",
+"is said to",
+"He is said to be rich.",
+"Boy deb aytiladi."
+],
+[
+"Prices are expected ___ rise.",
+"to",
+"—",
+"that",
+"expected to",
+"Prices are expected to rise.",
+"Oshishi kutilmoqda."
+],
+[
+"It is ___ that smoking is harmful.",
+"known",
+"know",
+"knew",
+"It is + V3",
+"It is known that smoking is harmful.",
+"Ma'lumki."
+],
+[
+"The thief is believed to ___ left the country.",
+"have",
+"has",
+"be",
+"o'tmish → to have",
+"The thief is believed to have left.",
+"Tark etgan deb."
+],
+[
+"She is thought ___ be the best player.",
+"to",
+"that",
+"for",
+"is thought to",
+"She is thought to be the best player.",
+"Eng yaxshi deb."
+],
+[
+"The minister is reported to have ___.",
+"resigned",
+"resign",
+"resigning",
+"to have + V3",
+"The minister is reported to have resigned.",
+"Iste'foga chiqqan."
+],
+[
+"Many people are expected to ___.",
+"come",
+"coming",
+"came",
+"to + toza",
+"Many people are expected to come.",
+"Kelishi kutilmoqda."
+],
+[
+"She is said to have ___ to Paris.",
+"gone",
+"went",
+"go",
+"to have + V3",
+"She is said to have gone to Paris.",
+"Ketgan deb."
+],
+[
+"Samarkand is ___ to be very old.",
+"considered",
+"considers",
+"considering",
+"is + V3 + to",
+"Samarkand is considered to be very old.",
+"Qadimiy deb hisoblanadi."
+]
+],
+"box": [
+[
+"It is … that he is rich (aytiladi)",
+0,
+"V3",
+"said",
+[
+"said",
+"say",
+"saying"
+]
+],
+[
+"He is said … be rich",
+0,
+"to",
+"to",
+[
+"to",
+"that",
+"—"
+]
+],
+[
+"Prices are … to rise (kutilmoqda)",
+0,
+"V3",
+"expected",
+[
+"expected",
+"expect",
+"expecting"
+]
+],
+[
+"It is … that smoking is bad (ma'lum)",
+0,
+"V3",
+"known",
+[
+"known",
+"knew",
+"know"
+]
+],
+[
+"He is believed to … left (o'tmish)",
+0,
+"o'tmish",
+"have",
+[
+"have",
+"has",
+"be"
+]
+],
+[
+"She is thought to … the best (hozir)",
+0,
+"hozir",
+"be",
+[
+"be",
+"being",
+"is"
+]
+],
+[
+"The minister is … to have resigned (xabar)",
+0,
+"V3",
+"reported",
+[
+"reported",
+"reports",
+"report"
+]
+],
+[
+"People are expected to … (kelmoq)",
+0,
+"toza",
+"come",
+[
+"come",
+"coming",
+"came"
+]
+],
+[
+"She is said to have … to Paris",
+0,
+"V3",
+"gone",
+[
+"gone",
+"went",
+"go"
+]
+],
+[
+"Samarkand is … to be old (hisoblanadi)",
+0,
+"V3",
+"considered",
+[
+"considered",
+"considers",
+"consider"
+]
+],
+[
+"It is … that the house is haunted (ishoniladi)",
+0,
+"V3",
+"believed",
+[
+"believed",
+"believes",
+"believe"
+]
+],
+[
+"The painting is thought to have … stolen",
+0,
+"o'tmish majhul",
+"been",
+[
+"been",
+"be",
+"being"
+]
+],
+[
+"It is expected … the weather will improve",
+0,
+"bog'lovchi",
+"that",
+[
+"that",
+"to",
+"for"
+]
+],
+[
+"He is known … be honest",
+0,
+"to",
+"to",
+[
+"to",
+"that",
+"for"
+]
+],
+[
+"They are said to … very happy (hozir)",
+0,
+"hozir",
+"be",
+[
+"be",
+"being",
+"are"
+]
+],
+[
+"The suspect is believed to … escaped",
+0,
+"o'tmish",
+"have",
+[
+"have",
+"has",
+"had"
+]
+],
+[
+"It is … that 10 people died (xabar)",
+0,
+"V3",
+"reported",
+[
+"reported",
+"report",
+"reporting"
+]
+],
+[
+"The bridge is expected to … next year (ochilmoq)",
+0,
+"toza",
+"open",
+[
+"open",
+"opening",
+"opened"
+]
+],
+[
+"She is considered … be a genius",
+0,
+"to",
+"to",
+[
+"to",
+"as",
+"that"
+]
+],
+[
+"It is … that he lied (o'ylanadi)",
+0,
+"V3",
+"thought",
+[
+"thought",
+"think",
+"thinking"
+]
+]
+]
 }
 ]
 }
