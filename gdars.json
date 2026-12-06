@@ -32665,6 +32665,615 @@
 ]
 ]
 ]
+},
+{
+"id": "en-c1-5",
+"lv": "C1",
+"o": 5,
+"t": "Grammatika: I do love it! — ta'kidli do",
+"s": "Fe'lni kuchaytirish: «Men buni rostdan ham yaxshi ko'raman!», «U haqiqatan keldi!», «Albatta kel!»",
+"rule": [
+[
+"b",
+"hozirgi: do / does + toza fe'l",
+"I do love · She does know",
+"I do love this song!"
+],
+[
+"r",
+"o'tgan: did + toza fe'l",
+"He did call!",
+"I did tell you!"
+],
+[
+"y",
+"buyruq: Do + fe'l (muloyim, iltimos)",
+"Do come in! · Do sit down.",
+"Do try the plov!"
+],
+[
+"g",
+"e'tirozga javob",
+"— You didn't call. — I did call!",
+""
+]
+],
+"rnote": "Oddiy gapda do ko'rinmaydi, lekin ta'kid kerak bo'lsa — paydo bo'ladi va urg'u oladi. Fe'l -s/-ed siz!",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "❗",
+"t": "I DID call!"
+},
+"say": "Salom! Lola: «Sen kecha qo'ng'iroq qilmading!» Ali: «Qildim-ku! Rostdan ham qildim!» Inglizchada bu e'tirozni qanday kuchaytirish mumkin? Ovozni ko'tarib emas — kichik **did** qo'shib: **I DID call!** Bu — ta'kidli **do**, so'zlashuvdagi eng jonli vositalardan biri."
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"I love this song.",
+"oddiy",
+"b"
+],
+"b": [
+"I [do] love this song!",
+"kuchli: rostdan ham!",
+"b"
+]
+},
+"say": "Hozirgi zamon — **do / does + toza fe'l**, va **do** ga urg'u: **I do love this song!** — bu qo'shiqni rostdan ham yaxshi ko'raman! **She does know the answer** — u javobni haqiqatan biladi. Diqqat: **does know**, «does knows» emas!",
+"ask": {
+"q": "«U (erkak) haqiqatan ham seni yaxshi ko'radi!»",
+"o": [
+"He does love you!",
+"He does loves you!",
+"He do love you!"
+],
+"ok": "Barakalla! does + love.",
+"no": "does + toza fe'l: He does love you!"
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"— You didn't call.",
+"— qo'ng'iroq qilmading",
+"b"
+],
+"b": [
+"— I [did] call!",
+"— qildim-ku!",
+"r"
+]
+},
+"say": "O'tgan zamon — **did + toza fe'l**: **I did call! Twice!** — qo'ng'iroq qildim-ku! Ikki marta! **I did tell you!** — senga aytgandim-ku! E'tiroz va ishonchsizlikka javob berishning eng tabiiy usuli. O'zbekchadagi **«-ku!»** ning o'zi!",
+"ask": {
+"q": "— You didn't do your homework. — «Qildim-ku!»",
+"o": [
+"I did do it!",
+"I did did it!",
+"I do did it!"
+],
+"ok": "Zo'r! did + do.",
+"no": "did + toza fe'l: I did do it!"
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"[Do] come in!",
+"kiring, marhamat!",
+"y"
+],
+[
+"[Do] sit down.",
+"o'tiring, iltimos",
+"y"
+],
+[
+"[Do] try the plov!",
+"palovni albatta tatib ko'ring!",
+"y"
+]
+]
+},
+"say": "Buyruqda — mehmondo'stlik va iltimos: **Do come in!** — kiring, marhamat! **Do sit down** — o'tiring, iltimos. **Do try the plov, it's delicious!** — palovni albatta tatib ko'ring, mazali! O'zbek mehmondo'stligi uchun ideal ibora!",
+"ask": {
+"q": "Mehmonga: «Albatta yana keling!»",
+"o": [
+"Do come again!",
+"Does come again!",
+"Did come again!"
+],
+"ok": "Ajoyib! Do come again!",
+"no": "Buyruq — Do + fe'l: Do come again!"
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"It's not perfect, but…",
+"kamchilik bor, lekin…",
+"b"
+],
+"b": [
+"…it [does] work.",
+"…ishlaydi-ku (axir)",
+"g"
+]
+},
+"say": "Qarama-qarshilikda: **The car is old, but it does work** — mashina eski, lekin ishlaydi-ku. **I don't speak French well, but I do understand it** — fransuzchani yaxshi gapirmayman, lekin tushunaman. Kamchilikni tan olib, ijobiy tomonni kuchaytiradi.",
+"ask": {
+"q": "«U ko'p gapirmaydi, lekin hamma narsani tushunadi»",
+"o": [
+"She doesn't talk much, but she does understand everything.",
+"She doesn't talk much, but she does understands everything.",
+"She doesn't talk much, but she do understand everything."
+],
+"ok": "Qoyil! does understand.",
+"no": "she → does + toza: does understand."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: ta'kid — **do / does / did + toza fe'l**: I do love it, she does know, I did call! Mehmondo'stlik — **Do come in! Do sit down!** Qarama-qarshilik — «…but it does work». Fe'l doim toza! Endi mashq va tanlov o'yini!"
+}
+],
+"i": [
+[
+921501,
+"I do love this song!",
+"Bu qo'shiqni rostdan ham yaxshi ko'raman!",
+"🎵",
+"do + love",
+[
+"I does love this song!",
+"I do loves this song!"
+]
+],
+[
+921502,
+"I did call! Twice!",
+"Qo'ng'iroq qildim-ku! Ikki marta!",
+"📞",
+"did + call",
+[
+"I did called! Twice!",
+"I do called! Twice!"
+]
+],
+[
+921503,
+"She does know the answer.",
+"U javobni haqiqatan biladi.",
+"💡",
+"does + know",
+[
+"She does knows the answer.",
+"She do know the answer."
+]
+],
+[
+921504,
+"Do come in!",
+"Kiring, marhamat!",
+"🚪",
+"Do + fe'l",
+[
+"Does come in!",
+"Did come in!"
+]
+],
+[
+921505,
+"I did tell you!",
+"Senga aytgandim-ku!",
+"☝️",
+"did + tell",
+[
+"I did told you!",
+"I do told you!"
+]
+],
+[
+921506,
+"Do try the plov!",
+"Palovni albatta tatib ko'ring!",
+"🍚",
+"Do + try",
+[
+"Does try the plov!",
+"Do tries the plov!"
+]
+],
+[
+921507,
+"He does love you!",
+"U seni haqiqatan sevadi!",
+"❤️",
+"does + love",
+[
+"He does loves you!",
+"He do love you!"
+]
+],
+[
+921508,
+"The car is old, but it does work.",
+"Mashina eski, lekin ishlaydi-ku.",
+"🚗",
+"but … does work",
+[
+"The car is old, but it does works.",
+"The car is old, but it do work."
+]
+],
+[
+921509,
+"Do sit down, please.",
+"O'tiring, iltimos.",
+"🪑",
+"Do + sit",
+[
+"Does sit down, please.",
+"Do sits down, please."
+]
+],
+[
+921510,
+"We did enjoy the party!",
+"Ziyofat bizga rostdan ham yoqdi!",
+"🎉",
+"did + enjoy",
+[
+"We did enjoyed the party!",
+"We do enjoyed the party!"
+]
+],
+[
+921511,
+"I don't speak French well, but I do understand it.",
+"Fransuzchani yaxshi gapirmayman, lekin tushunaman.",
+"🇫🇷",
+"but I do + understand",
+[
+"I don't speak French well, but I do understood it.",
+"I don't speak French well, but I does understand it."
+]
+],
+[
+921512,
+"She did look tired yesterday.",
+"U kecha rostdan ham charchagan ko'rinardi.",
+"😴",
+"did + look",
+[
+"She did looked tired yesterday.",
+"She does looked tired yesterday."
+]
+]
+],
+"q": [
+[
+"I ___ love this song! (rostdan ham)",
+"do",
+"does",
+"did",
+"I → do",
+"I do love this song!",
+"Rostdan yaxshi ko'raman."
+],
+[
+"I did ___! Twice!",
+"call",
+"called",
+"calls",
+"did + toza",
+"I did call! Twice!",
+"Qildim-ku!"
+],
+[
+"She ___ know the answer.",
+"does",
+"do",
+"did knows",
+"she → does",
+"She does know the answer.",
+"Haqiqatan biladi."
+],
+[
+"___ come in!",
+"Do",
+"Does",
+"Did",
+"buyruq → Do",
+"Do come in!",
+"Kiring!"
+],
+[
+"I did ___ you!",
+"tell",
+"told",
+"tells",
+"did + toza",
+"I did tell you!",
+"Aytgandim-ku!"
+],
+[
+"He does ___ you!",
+"love",
+"loves",
+"loved",
+"does + toza",
+"He does love you!",
+"Seni sevadi!"
+],
+[
+"The car is old, but it ___ work.",
+"does",
+"do",
+"did works",
+"it → does",
+"The car is old, but it does work.",
+"Ishlaydi-ku."
+],
+[
+"We did ___ the party!",
+"enjoy",
+"enjoyed",
+"enjoys",
+"did + toza",
+"We did enjoy the party!",
+"Yoqdi!"
+],
+[
+"___ sit down, please.",
+"Do",
+"Does",
+"Did",
+"buyruq → Do",
+"Do sit down, please.",
+"O'tiring."
+],
+[
+"She did ___ tired yesterday.",
+"look",
+"looked",
+"looks",
+"did + toza",
+"She did look tired yesterday.",
+"Charchagan ko'rinardi."
+]
+],
+"box": [
+[
+"I … love it! (hozir)",
+0,
+"I",
+"do",
+[
+"do",
+"does",
+"did"
+]
+],
+[
+"She … know! (hozir)",
+0,
+"she",
+"does",
+[
+"does",
+"do",
+"did"
+]
+],
+[
+"I … call! (kecha)",
+0,
+"o'tgan",
+"did",
+[
+"did",
+"do",
+"does"
+]
+],
+[
+"… come in! (marhamat)",
+0,
+"buyruq",
+"Do",
+[
+"Do",
+"Does",
+"Did"
+]
+],
+[
+"I did … you! (tell)",
+0,
+"toza",
+"tell",
+[
+"tell",
+"told",
+"tells"
+]
+],
+[
+"He does … you (love)",
+0,
+"toza",
+"love",
+[
+"love",
+"loves",
+"loved"
+]
+],
+[
+"…but it … work (hozir)",
+0,
+"it",
+"does",
+[
+"does",
+"do",
+"did"
+]
+],
+[
+"We did … it (enjoy)",
+0,
+"toza",
+"enjoy",
+[
+"enjoy",
+"enjoyed",
+"enjoys"
+]
+],
+[
+"… sit down! (iltimos)",
+0,
+"buyruq",
+"Do",
+[
+"Do",
+"Does",
+"Did"
+]
+],
+[
+"She did … tired (look)",
+0,
+"toza",
+"look",
+[
+"look",
+"looked",
+"looks"
+]
+],
+[
+"They … try! (kecha urinishdi-ku)",
+0,
+"o'tgan",
+"did",
+[
+"did",
+"do",
+"does"
+]
+],
+[
+"… try the plov! (albatta)",
+0,
+"buyruq",
+"Do",
+[
+"Do",
+"Does",
+"Did"
+]
+],
+[
+"He … understand (hozir, rostdan)",
+0,
+"he",
+"does",
+[
+"does",
+"do",
+"did"
+]
+],
+[
+"I did … my homework (do)",
+0,
+"toza",
+"do",
+[
+"do",
+"did",
+"done"
+]
+],
+[
+"We … miss you! (hozir)",
+0,
+"we",
+"do",
+[
+"do",
+"does",
+"did"
+]
+],
+[
+"… be careful! (iltimos)",
+0,
+"buyruq",
+"Do",
+[
+"Do",
+"Does",
+"Did"
+]
+],
+[
+"She does … French (speak)",
+0,
+"toza",
+"speak",
+[
+"speak",
+"speaks",
+"spoke"
+]
+],
+[
+"It … rain yesterday! (yog'di-ku)",
+0,
+"o'tgan",
+"did",
+[
+"did",
+"does",
+"do"
+]
+],
+[
+"I … hope you're right (hozir)",
+0,
+"I",
+"do",
+[
+"do",
+"does",
+"did"
+]
+],
+[
+"He did … sorry (say)",
+0,
+"toza",
+"say",
+[
+"say",
+"said",
+"says"
+]
+]
+]
 }
 ]
 }
