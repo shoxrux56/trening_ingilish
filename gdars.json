@@ -21109,6 +21109,529 @@
 "clever enough"
 ]
 ]
+},
+{
+"id": "en-b1-17",
+"lv": "B1",
+"o": 17,
+"t": "Grammatika: so va such",
+"s": "Kuchaytirish: «Shunchalik charchadimki…», «Shunday chiroyli kun!», «Shunchalik ko'p odam…»",
+"rule": [
+[
+"b",
+"so + sifat / ravish",
+"so tired · so fast",
+"I'm so tired!"
+],
+[
+"r",
+"such + (a/an) + sifat + ot",
+"such a nice day · such good friends",
+"It's such a nice day!"
+],
+[
+"y",
+"…ki, natijada: so/such … that",
+"so … that · such … that",
+"It was so hot that we stayed in."
+],
+[
+"g",
+"miqdor: so many / so much",
+"so many people · so much money",
+"There were so many people!"
+]
+],
+"rnote": "Ot bor — such, ot yo'q — so: so beautiful, lekin such a beautiful city",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "🤩",
+"t": "So beautiful!"
+},
+"say": "Salom! Bu B1 ning oxirgi darsi — tabriklayman! Lola Samarqandda: «Voy, shunchalik chiroyli! Shunday ajoyib shahar! Odamlar shunchalik ko'pki…» His-tuyg'uni kuchaytirish uchun inglizchada ikkita so'z bor: **so** va **such**. Farqi — bitta oddiy savolda."
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"[so] beautiful",
+"so + sifat (ot yo'q)",
+"b"
+],
+"b": [
+"[such a] beautiful city",
+"such + a + sifat + ot",
+"r"
+]
+},
+"say": "Savol: keyin ot bormi? Yo'q bo'lsa — **so**: **It's so beautiful!** — shunchalik chiroyli! **I'm so tired** — shunchalik charchadim. Ot bo'lsa — **such**: **It's such a beautiful city!** — shunday chiroyli shahar! **She's such a kind person** — u shunday mehribon odam.",
+"ask": {
+"q": "«Shunday yaxshi kun!»",
+"o": [
+"It's such a nice day!",
+"It's so a nice day!",
+"It's such nice day a!"
+],
+"ok": "Barakalla! Ot bor (day) — such a.",
+"no": "Ot bor — such a nice day."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"[such] good friends",
+"ko'plik — a yo'q",
+"r"
+],
+[
+"[such] nice weather",
+"sanalmaydigan — a yo'q",
+"r"
+],
+[
+"[such an] interesting book",
+"unli oldidan — an",
+"r"
+]
+]
+},
+"say": "Nozik joylar: ko'plik va sanalmaydigan otlarda **a** yo'q: **such good friends**, **such nice weather**. Unli tovushdan oldin — **an**: **such an interesting book**. Bu A1 dagi **a/an** qoidasining o'zi!",
+"ask": {
+"q": "«Shunday yaxshi do'stlar»?",
+"o": [
+"such good friends",
+"such a good friends",
+"so good friends"
+],
+"ok": "Zo'r! Ko'plik — a siz.",
+"no": "Ko'plik: such good friends."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"It was [so] hot [that]…",
+"shunchalik issiq ediki…",
+"y"
+],
+"b": [
+"…we stayed at home.",
+"…uyda qoldik",
+"y"
+]
+},
+"say": "Natijani aytish — **so/such … that**: **It was so hot that we stayed at home** — shunchalik issiq ediki, uyda qoldik. **It was such a good film that I watched it twice** — shunday yaxshi film ediki, ikki marta ko'rdim. O'zbekchadagi **«…ki»** ning o'zi!",
+"ask": {
+"q": "«Shunchalik charchadimki, darhol uxladim»?",
+"o": [
+"I was so tired that I fell asleep at once.",
+"I was such tired that I fell asleep at once.",
+"I was so tired than I fell asleep at once."
+],
+"ok": "Ajoyib! so … that.",
+"no": "Sifat — so tired that…"
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"[so many] people",
+"shuncha ko'p odam (sanaladi)",
+"g"
+],
+[
+"[so much] money",
+"shuncha ko'p pul (sanalmaydi)",
+"g"
+]
+]
+},
+"say": "Miqdor: **so many** + sanaladigan: **There were so many people!** — shuncha ko'p odam bor edi! **so much** + sanalmaydigan: **Thank you so much!** — katta rahmat! **I have so much work** — ishim shunchalik ko'p!",
+"ask": {
+"q": "«Shuncha ko'p mashina!»",
+"o": [
+"So many cars!",
+"So much cars!",
+"Such many cars!"
+],
+"ok": "Qoyil! Sanaladi — so many.",
+"no": "Mashinalar sanaladi — so many cars."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: ot yo'q — **so**: so tired. Ot bor — **such (a/an)**: such a nice day, such good friends. Natija — **so/such … that**. Miqdor — **so many, so much**. B1 tugadi — siz ajoyibsiz! Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+981701,
+"It's so beautiful!",
+"Shunchalik chiroyli!",
+"😍",
+"so + sifat",
+[
+"It's such beautiful!",
+"It's so a beautiful!"
+]
+],
+[
+981702,
+"It's such a nice day!",
+"Shunday yaxshi kun!",
+"☀️",
+"such a + sifat + ot",
+[
+"It's so a nice day!",
+"It's such nice day!"
+]
+],
+[
+981703,
+"I'm so tired.",
+"Shunchalik charchadim.",
+"😩",
+"so + sifat",
+[
+"I'm such tired.",
+"I'm so a tired."
+]
+],
+[
+981704,
+"She's such a kind person.",
+"U shunday mehribon odam.",
+"🤗",
+"such a + ot",
+[
+"She's so a kind person.",
+"She's such kind person."
+]
+],
+[
+981705,
+"They are such good friends.",
+"Ular shunday yaxshi do'stlar.",
+"👫",
+"ko'plik → such",
+[
+"They are such a good friends.",
+"They are so good friends."
+]
+],
+[
+981706,
+"It was so hot that we stayed at home.",
+"Shunchalik issiq ediki, uyda qoldik.",
+"🥵",
+"so … that",
+[
+"It was such hot that we stayed at home.",
+"It was so hot than we stayed at home."
+]
+],
+[
+981707,
+"There were so many people!",
+"Shuncha ko'p odam bor edi!",
+"👥",
+"so many",
+[
+"There were so much people!",
+"There were such many people!"
+]
+],
+[
+981708,
+"Thank you so much!",
+"Katta rahmat!",
+"🙏",
+"so much",
+[
+"Thank you so many!",
+"Thank you such much!"
+]
+],
+[
+981709,
+"It was such a good film that I watched it twice.",
+"Shunday yaxshi film ediki, ikki marta ko'rdim.",
+"🎬",
+"such … that",
+[
+"It was so a good film that I watched it twice.",
+"It was such good film that I watched it twice."
+]
+],
+[
+981710,
+"What an interesting book! It's such an interesting book.",
+"Qanday qiziq kitob! Shunday qiziq kitob.",
+"📖",
+"such an",
+[
+"It's such a interesting book.",
+"It's so an interesting book."
+]
+],
+[
+981711,
+"He speaks so fast!",
+"U shunchalik tez gapiradi!",
+"💨",
+"so + ravish",
+[
+"He speaks such fast!",
+"He speaks so a fast!"
+]
+],
+[
+981712,
+"We had such nice weather.",
+"Ob-havo shunday yaxshi edi.",
+"🌤️",
+"sanalmaydi → such",
+[
+"We had such a nice weather.",
+"We had so nice weather."
+]
+]
+],
+"q": [
+[
+"It's ___ beautiful!",
+"so",
+"such",
+"such a",
+"ot yo'q → so",
+"It's so beautiful!",
+"Shunchalik chiroyli!"
+],
+[
+"It's ___ a nice day!",
+"such",
+"so",
+"very",
+"ot bor → such",
+"It's such a nice day!",
+"Shunday yaxshi kun!"
+],
+[
+"I'm ___ tired.",
+"so",
+"such",
+"such a",
+"ot yo'q → so",
+"I'm so tired.",
+"Shunchalik charchadim."
+],
+[
+"They are ___ good friends.",
+"such",
+"such a",
+"so",
+"ko'plik ot → such",
+"They are such good friends.",
+"Shunday yaxshi do'stlar."
+],
+[
+"It was so hot ___ we stayed at home.",
+"that",
+"than",
+"so",
+"so … that",
+"It was so hot that we stayed at home.",
+"Uyda qoldik."
+],
+[
+"There were so ___ people!",
+"many",
+"much",
+"such",
+"sanaladi → many",
+"There were so many people!",
+"Ko'p odam!"
+],
+[
+"Thank you so ___!",
+"much",
+"many",
+"such",
+"so much",
+"Thank you so much!",
+"Katta rahmat!"
+],
+[
+"It's such ___ interesting book.",
+"an",
+"a",
+"—",
+"unli → an",
+"It's such an interesting book.",
+"Shunday qiziq kitob."
+],
+[
+"He speaks ___ fast!",
+"so",
+"such",
+"such a",
+"ravish → so",
+"He speaks so fast!",
+"Shunchalik tez!"
+],
+[
+"We had ___ nice weather.",
+"such",
+"such a",
+"so",
+"sanalmaydi → such",
+"We had such nice weather.",
+"Ob-havo shunday yaxshi."
+]
+],
+"bins": [
+[
+"b",
+"✨",
+"so (ot yo'q)"
+],
+[
+"r",
+"🎁",
+"such (ot bor)"
+]
+],
+"box": [
+[
+"… beautiful!",
+0,
+"ot yo'q",
+"so"
+],
+[
+"… a nice day!",
+1,
+"ot bor",
+"such"
+],
+[
+"… tired",
+0,
+"ot yo'q",
+"so"
+],
+[
+"… a kind person",
+1,
+"ot bor",
+"such"
+],
+[
+"… good friends",
+1,
+"ot bor",
+"such"
+],
+[
+"… hot that we stayed in",
+0,
+"ot yo'q",
+"so"
+],
+[
+"… many people",
+0,
+"so many",
+"so"
+],
+[
+"… an interesting book",
+1,
+"ot bor",
+"such"
+],
+[
+"… fast!",
+0,
+"ravish",
+"so"
+],
+[
+"… nice weather",
+1,
+"ot bor",
+"such"
+],
+[
+"… much money",
+0,
+"so much",
+"so"
+],
+[
+"… a long way",
+1,
+"ot bor",
+"such"
+],
+[
+"… expensive!",
+0,
+"ot yo'q",
+"so"
+],
+[
+"… a good idea!",
+1,
+"ot bor",
+"such"
+],
+[
+"… happy for you!",
+0,
+"ot yo'q",
+"so"
+],
+[
+"… delicious food",
+1,
+"ot bor",
+"such"
+],
+[
+"… cold outside!",
+0,
+"ot yo'q",
+"so"
+],
+[
+"… a mess!",
+1,
+"ot bor",
+"such"
+],
+[
+"… quickly",
+0,
+"ravish",
+"so"
+],
+[
+"… lovely people",
+1,
+"ot bor",
+"such"
+]
+]
 }
 ]
 }
