@@ -15054,6 +15054,522 @@
 "woke"
 ]
 ]
+},
+{
+"id": "en-b1-6",
+"lv": "B1",
+"o": 6,
+"t": "Grammatika: used to — ilgari …ardim",
+"s": "O'tmishdagi odatlar: «Bolaligimda qishloqda yashardim», «Ilgari chekardi, endi chekmaydi»",
+"rule": [
+[
+"b",
+"ilgari doim …ardi (endi emas)",
+"used to + fe'l",
+"I used to live here."
+],
+[
+"r",
+"inkor",
+"didn't use to",
+"I didn't use to like tea."
+],
+[
+"y",
+"savol",
+"Did you use to…?",
+"Did you use to play?"
+],
+[
+"g",
+"bir marta voqea — used to emas!",
+"Past Simple",
+"I went there in 2010."
+]
+],
+"rnote": "used to = o'zbekcha «-ardim», «ilgari …ardi». Inkor va savolda «d» tushadi: didn't use to",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "📼",
+"t": "I used to…"
+},
+"say": "Salom! Buvi nevarasiga aytyapti: «Yoshligimda har kuni daryoda suzardim. Ilgari bu yerda televizor yo'q edi, biz ertak aytardik». O'tmishdagi, endi yo'q odatlar uchun inglizchada maxsus ibora bor: **used to**. O'zbekchadagi **-ardim** ga juda o'xshaydi!"
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"suz[ardim]",
+"o'zbekcha: -ardim (endi emas)",
+"b"
+],
+"b": [
+"I [used to] swim",
+"used to + fe'l",
+"r"
+]
+},
+"say": "**used to + toza fe'l**: **I used to swim in the river every day** — har kuni daryoda suzardim. **He used to smoke** — u ilgari chekardi (endi chekmaydi). Hamma shaxs uchun bir xil: **she used to, they used to**.",
+"ask": {
+"q": "«Ilgari Buxoroda yashardim»?",
+"o": [
+"I used to live in Bukhara.",
+"I use to live in Bukhara.",
+"I used to lived in Bukhara."
+],
+"ok": "Barakalla! used to + live.",
+"no": "used to + toza fe'l: I used to live."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"I [didn't use to] like tea.",
+"ilgari choy yoqmasdi",
+"r"
+],
+"b": [
+"[Did] you [use to] play?",
+"ilgari o'ynarmiding?",
+"y"
+]
+},
+"say": "Inkor va savolda **did** paydo bo'ladi, va **used** dagi **d** tushadi: **I didn't use to like tea** — ilgari choyni yoqtirmasdim (endi yoqtiraman). **Did you use to play football?** — ilgari futbol o'ynarmiding?",
+"ask": {
+"q": "«U ilgari sport bilan shug'ullanmasdi»?",
+"o": [
+"He didn't use to do sport.",
+"He didn't used to do sport.",
+"He used not do sport."
+],
+"ok": "Zo'r! didn't use to — d tushdi.",
+"no": "didn't dan keyin — use to (d siz)."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"I [used to] go there every summer.",
+"takror, odat — used to",
+"b"
+],
+"b": [
+"I [went] there in 2010.",
+"bir marta — Past Simple",
+"g"
+]
+},
+"say": "Diqqat: **used to** faqat takrorlangan odat yoki uzoq holat uchun. Bir martalik voqea — oddiy Past Simple: **I went to Moscow in 2010** — 2010-yilda Moskvaga bordim. «I used to go to Moscow in 2010» — noto'g'ri.",
+"ask": {
+"q": "Bir marta: «2015-yilda Parijga bordim»",
+"o": [
+"I went to Paris in 2015.",
+"I used to go to Paris in 2015.",
+"I use to go to Paris in 2015."
+],
+"ok": "Ajoyib! Bir marta — went.",
+"no": "Bir martalik — Past Simple: I went."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"There [used to] be a cinema here.",
+"bu yerda kinoteatr bor edi",
+"b"
+],
+[
+"She [used to] have long hair.",
+"uning sochi uzun edi",
+"b"
+]
+]
+},
+"say": "Holatlar uchun ham: **There used to be a cinema here** — bu yerda ilgari kinoteatr bor edi (endi yo'q). **She used to have long hair** — ilgari uning sochi uzun edi. Eski suratlarni ko'rganda juda kerak bo'ladigan ibora!",
+"ask": {
+"q": "«Bu yerda ilgari bozor bor edi»?",
+"o": [
+"There used to be a market here.",
+"There use to be a market here.",
+"It used to was a market here."
+],
+"ok": "Qoyil! There used to be.",
+"no": "There used to be a market here."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: ilgari odat, endi emas — **used to + fe'l**: I used to swim. Inkor — **didn't use to**, savol — **Did you use to…?** Holat — **There used to be…**. Bir martalik voqea — Past Simple. Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+980601,
+"I used to live in Bukhara.",
+"Ilgari Buxoroda yashardim.",
+"🕌",
+"used to + live",
+[
+"I use to live in Bukhara.",
+"I used to lived in Bukhara."
+]
+],
+[
+980602,
+"He used to smoke.",
+"U ilgari chekardi.",
+"🚬",
+"used to",
+[
+"He uses to smoke.",
+"He used to smoking."
+]
+],
+[
+980603,
+"I didn't use to like tea.",
+"Ilgari choyni yoqtirmasdim.",
+"🍵",
+"didn't use to",
+[
+"I didn't used to like tea.",
+"I used not like tea."
+]
+],
+[
+980604,
+"Did you use to play football?",
+"Ilgari futbol o'ynarmiding?",
+"⚽",
+"Did … use to",
+[
+"Did you used to play football?",
+"Used you to play football?"
+]
+],
+[
+980605,
+"There used to be a cinema here.",
+"Bu yerda ilgari kinoteatr bor edi.",
+"🎬",
+"There used to be",
+[
+"There use to be a cinema here.",
+"It used to was a cinema here."
+]
+],
+[
+980606,
+"She used to have long hair.",
+"Ilgari uning sochi uzun edi.",
+"💇‍♀️",
+"holat → used to have",
+[
+"She used to has long hair.",
+"She use to have long hair."
+]
+],
+[
+980607,
+"We used to swim in the river.",
+"Biz daryoda suzardik.",
+"🏞️",
+"odat → used to",
+[
+"We used to swam in the river.",
+"We use to swim in the river."
+]
+],
+[
+980608,
+"I went to Paris in 2015.",
+"2015-yilda Parijga bordim.",
+"🗼",
+"bir marta → Past",
+[
+"I used to go to Paris in 2015.",
+"I use to go to Paris in 2015."
+]
+],
+[
+980609,
+"My grandfather used to tell stories.",
+"Bobom ertak aytib berardi.",
+"👴",
+"odat → used to",
+[
+"My grandfather used to told stories.",
+"My grandfather use to tell stories."
+]
+],
+[
+980610,
+"They didn't use to have a car.",
+"Ilgari ularning mashinasi yo'q edi.",
+"🚗",
+"didn't use to have",
+[
+"They didn't used to have a car.",
+"They used to didn't have a car."
+]
+],
+[
+980611,
+"I used to be shy.",
+"Ilgari uyatchan edim.",
+"🙈",
+"holat → used to be",
+[
+"I used to was shy.",
+"I use to be shy."
+]
+],
+[
+980612,
+"Where did you use to work?",
+"Ilgari qayerda ishlarding?",
+"💼",
+"Where did … use to",
+[
+"Where did you used to work?",
+"Where you used to work?"
+]
+]
+],
+"q": [
+[
+"I ___ to live in Bukhara.",
+"used",
+"use",
+"uses",
+"+ gap → used to",
+"I used to live in Bukhara.",
+"Buxoroda yashardim."
+],
+[
+"He used to ___.",
+"smoke",
+"smoked",
+"smoking",
+"used to + toza",
+"He used to smoke.",
+"Chekardi."
+],
+[
+"I didn't ___ to like tea.",
+"use",
+"used",
+"using",
+"didn't + use",
+"I didn't use to like tea.",
+"Yoqtirmasdim."
+],
+[
+"Did you ___ to play football?",
+"use",
+"used",
+"uses",
+"Did + use",
+"Did you use to play football?",
+"O'ynarmiding?"
+],
+[
+"There used to ___ a cinema here.",
+"be",
+"was",
+"being",
+"used to + be",
+"There used to be a cinema here.",
+"Kinoteatr bor edi."
+],
+[
+"She used to ___ long hair.",
+"have",
+"has",
+"had",
+"used to + toza",
+"She used to have long hair.",
+"Sochi uzun edi."
+],
+[
+"I ___ to Paris in 2015. (bir marta)",
+"went",
+"used to go",
+"use to go",
+"bir marta → Past",
+"I went to Paris in 2015.",
+"Parijga bordim."
+],
+[
+"My grandfather used to ___ stories.",
+"tell",
+"told",
+"tells",
+"used to + toza",
+"My grandfather used to tell stories.",
+"Ertak aytardi."
+],
+[
+"I used to ___ shy.",
+"be",
+"was",
+"am",
+"used to + be",
+"I used to be shy.",
+"Uyatchan edim."
+],
+[
+"Where did you use to ___?",
+"work",
+"worked",
+"working",
+"use to + toza",
+"Where did you use to work?",
+"Qayerda ishlarding?"
+]
+],
+"bins": [
+[
+"b",
+"🔁",
+"used to (odat)"
+],
+[
+"g",
+"1️⃣",
+"Past Simple (bir marta)"
+]
+],
+"box": [
+[
+"Har yozi dachaga borardik",
+0,
+"odat",
+"used to go"
+],
+[
+"2010-yilda Moskvaga bordim",
+1,
+"bir marta",
+"went"
+],
+[
+"Bolaligimda sutni yoqtirmasdim",
+0,
+"uzoq holat",
+"didn't use to"
+],
+[
+"Kecha Alini uchratdim",
+1,
+"bir marta",
+"met"
+],
+[
+"Bobom har kuni gazeta o'qirdi",
+0,
+"odat",
+"used to read"
+],
+[
+"O'tgan hafta mashina oldim",
+1,
+"bir marta",
+"bought"
+],
+[
+"Bu yerda ilgari park bor edi",
+0,
+"holat",
+"used to be"
+],
+[
+"Bir marta ilonni ko'rdim",
+1,
+"bir marta",
+"saw"
+],
+[
+"Ilgari uyatchan edim",
+0,
+"holat",
+"used to be"
+],
+[
+"2019-yilda uylandim",
+1,
+"bir marta",
+"got married"
+],
+[
+"Maktabda har kuni futbol o'ynardik",
+0,
+"odat",
+"used to play"
+],
+[
+"Kecha telefonimni yo'qotdim",
+1,
+"bir marta",
+"lost"
+],
+[
+"Ilgari chekardi",
+0,
+"odat",
+"used to smoke"
+],
+[
+"U 5 yoshda suzishni o'rgandi",
+1,
+"bir marta",
+"learned"
+],
+[
+"Onam ertak aytib berardi",
+0,
+"odat",
+"used to tell"
+],
+[
+"Bugun ertalab yomg'ir yog'di",
+1,
+"bir marta",
+"rained"
+],
+[
+"Ilgari sochim uzun edi",
+0,
+"holat",
+"used to have"
+],
+[
+"Imtihondan o'tdim (o'tgan oy)",
+1,
+"bir marta",
+"passed"
+],
+[
+"Yoshligimda daryoda suzardim",
+0,
+"odat",
+"used to swim"
+],
+[
+"U eshikni ochdi",
+1,
+"bir marta",
+"opened"
+]
+]
 }
 ]
 }
