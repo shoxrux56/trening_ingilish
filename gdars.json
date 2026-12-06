@@ -12934,6 +12934,532 @@
 "he → has"
 ]
 ]
+},
+{
+"id": "en-b1-2",
+"lv": "B1",
+"o": 2,
+"t": "Grammatika: I have seen yoki I saw?",
+"s": "Present Perfect va Past Simple farqi: «ko'rganman» va «kecha ko'rdim»",
+"rule": [
+[
+"b",
+"qachonligi aniq (yesterday, in 2020, ago)",
+"Past Simple: I saw",
+"I saw it yesterday."
+],
+[
+"r",
+"qachonligi aytilmagan, tajriba, natija bugun",
+"Present Perfect: I have seen",
+"I've seen it."
+],
+[
+"g",
+"When…? savoli doim",
+"When did you…?",
+"When did you go?"
+],
+[
+"y",
+"suhbat: tajriba → tafsilot",
+"Have you…? → When did…?",
+"I've been there. I went in May."
+]
+],
+"rnote": "yesterday, last week, ago, in 2020, When? → Past Simple. ever, never, already, just → Present Perfect",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "🗓️",
+"t": "When?"
+},
+"say": "Salom! Ali: «Men Parijda bo'lganman». Lola: «Qachon bording?» Ali: «O'tgan yili, mayda bordim». Ikki xil zamon bitta suhbatda! Birinchisi — tajriba, qachonligi muhim emas. Ikkinchisi — aniq vaqt. Bugun shu chegarani aniq chizamiz."
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"I [have been] to Paris.",
+"tajriba — qachon? muhim emas",
+"r"
+],
+"b": [
+"I [went] there [last year].",
+"aniq vaqt — Past Simple",
+"b"
+]
+},
+"say": "Oltin qoida: vaqt aniq aytilsa — **Past Simple**: **I went to Paris last year**. Vaqt aytilmasa, faqat tajriba yoki natija — **Present Perfect**: **I've been to Paris**. «I have been to Paris last year» — xato! **last year** bor ekan — **went**.",
+"ask": {
+"q": "«Uni kecha ko'rdim»?",
+"o": [
+"I saw him yesterday.",
+"I have seen him yesterday.",
+"I have saw him yesterday."
+],
+"ok": "Barakalla! yesterday — Past Simple.",
+"no": "yesterday — aniq vaqt: I saw him yesterday."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"[yesterday] · [last week]",
+"Past Simple",
+"b"
+],
+[
+"[two days ago] · [in 2020]",
+"Past Simple",
+"b"
+],
+[
+"[ever] · [never]",
+"Present Perfect",
+"r"
+],
+[
+"[already] · [just] · [yet]",
+"Present Perfect",
+"r"
+]
+]
+},
+"say": "Signal so'zlar: **yesterday, last week, ago, in 2020, when I was a child** — Past Simple. **ever, never, already, just, yet, so far** — Present Perfect. Gapda signal so'zni toping — yarim yo'lni bosib o'tdingiz!",
+"ask": {
+"q": "She ___ in Tashkent in 2019.",
+"o": [
+"lived",
+"has lived",
+"have lived"
+],
+"ok": "Zo'r! in 2019 — Past Simple.",
+"no": "in 2019 — aniq vaqt: lived."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"[When] did you go?",
+"qachon? — doim Past Simple",
+"b"
+],
+"b": [
+"When have you gone? ✗",
+"xato!",
+"r"
+]
+},
+"say": "**When** savoli — doim Past Simple: **When did you arrive?** — qachon kelding? **When did you buy it?** — qachon olding? Chunki «qachon» so'zining o'zi aniq vaqtni so'rayapti.",
+"ask": {
+"q": "«Qachon uylanding?»",
+"o": [
+"When did you get married?",
+"When have you got married?",
+"When have you get married?"
+],
+"ok": "Ajoyib! When → did.",
+"no": "When — Past Simple: When did you get married?"
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"I've lost my keys.",
+"kalitni yo'qotdim (hozir ham yo'q)",
+"r"
+],
+"b": [
+"I lost my keys yesterday.",
+"kecha yo'qotdim (hikoya)",
+"b"
+]
+},
+"say": "Natija hozir ko'rinsa — Present Perfect: **I've lost my keys** — kalitimni yo'qotdim, hozir uyga kira olmayman! Voqea hikoya qilinsa, vaqt bilan — Past Simple: **I lost my keys yesterday, but I found them** — kecha yo'qotdim, lekin topdim.",
+"ask": {
+"q": "Hozir yig'layapti: «U oyog'ini sindirdi» (natija bugun)",
+"o": [
+"He has broken his leg.",
+"He has broke his leg.",
+"He broken his leg."
+],
+"ok": "Qoyil! Natija bugun — has broken.",
+"no": "Natija hozir — has broken."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: aniq vaqt (yesterday, ago, in 2020, When?) — **Past Simple**: I saw. Vaqt aytilmagan, tajriba, natija bugun (ever, never, just, already) — **Present Perfect**: I've seen. Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+980201,
+"I saw him yesterday.",
+"Uni kecha ko'rdim.",
+"👀",
+"yesterday → Past",
+[
+"I have seen him yesterday.",
+"I have saw him yesterday."
+]
+],
+[
+980202,
+"I've been to Paris.",
+"Parijda bo'lganman.",
+"🗼",
+"tajriba → PP",
+[
+"I've went to Paris.",
+"I've be to Paris."
+]
+],
+[
+980203,
+"I went there last year.",
+"U yerga o'tgan yili bordim.",
+"📆",
+"last year → Past",
+[
+"I have gone there last year.",
+"I have went there last year."
+]
+],
+[
+980204,
+"When did you arrive?",
+"Qachon kelding?",
+"🕐",
+"When → Past",
+[
+"When have you arrived?",
+"When you arrived?"
+]
+],
+[
+980205,
+"She lived in Tashkent in 2019.",
+"U 2019-yilda Toshkentda yashadi.",
+"🏙️",
+"in 2019 → Past",
+[
+"She has lived in Tashkent in 2019.",
+"She have lived in Tashkent in 2019."
+]
+],
+[
+980206,
+"I've lost my keys.",
+"Kalitimni yo'qotdim (hozir yo'q).",
+"🔑",
+"natija bugun → PP",
+[
+"I've lose my keys.",
+"I've lost my keys yesterday."
+]
+],
+[
+980207,
+"He has broken his leg.",
+"U oyog'ini sindirib oldi.",
+"🦵",
+"natija → PP",
+[
+"He has broke his leg.",
+"He have broken his leg."
+]
+],
+[
+980208,
+"We met two years ago.",
+"Ikki yil oldin tanishganmiz.",
+"🤝",
+"ago → Past",
+[
+"We have met two years ago.",
+"We have meet two years ago."
+]
+],
+[
+980209,
+"Have you ever eaten horse meat?",
+"Hech qazi yeganmisan?",
+"🥩",
+"ever → PP",
+[
+"Did you ever eaten horse meat?",
+"Have you ever ate horse meat?"
+]
+],
+[
+980210,
+"When did you buy it?",
+"Buni qachon olding?",
+"🛍️",
+"When → Past",
+[
+"When have you bought it?",
+"When you bought it?"
+]
+],
+[
+980211,
+"I've never seen snow.",
+"Hech qachon qor ko'rmaganman.",
+"❄️",
+"never → PP",
+[
+"I never have saw snow.",
+"I've never saw snow."
+]
+],
+[
+980212,
+"When I was a child, I lived in a village.",
+"Bolaligimda qishloqda yashaganman.",
+"🏡",
+"when I was a child → Past",
+[
+"When I was a child, I have lived in a village.",
+"When I have been a child, I lived in a village."
+]
+]
+],
+"q": [
+[
+"I ___ him yesterday.",
+"saw",
+"have seen",
+"has seen",
+"yesterday → Past",
+"I saw him yesterday.",
+"Kecha ko'rdim."
+],
+[
+"I ___ to Paris. (tajriba)",
+"have been",
+"went last",
+"was going",
+"tajriba → PP",
+"I have been to Paris.",
+"Parijda bo'lganman."
+],
+[
+"I ___ there last year.",
+"went",
+"have gone",
+"have been going",
+"last year → Past",
+"I went there last year.",
+"O'tgan yili bordim."
+],
+[
+"When ___ you arrive?",
+"did",
+"have",
+"has",
+"When → Past",
+"When did you arrive?",
+"Qachon kelding?"
+],
+[
+"She ___ in Tashkent in 2019.",
+"lived",
+"has lived",
+"have lived",
+"in 2019 → Past",
+"She lived in Tashkent in 2019.",
+"2019-yilda yashadi."
+],
+[
+"I've ___ my keys. (hozir yo'q)",
+"lost",
+"lose",
+"losed",
+"PP → lost",
+"I've lost my keys.",
+"Kalitni yo'qotdim."
+],
+[
+"We ___ two years ago.",
+"met",
+"have met",
+"has met",
+"ago → Past",
+"We met two years ago.",
+"Ikki yil oldin tanishdik."
+],
+[
+"Have you ever ___ horse meat?",
+"eaten",
+"ate",
+"eat",
+"PP → eaten",
+"Have you ever eaten horse meat?",
+"Qazi yeganmisan?"
+],
+[
+"I've never ___ snow.",
+"seen",
+"saw",
+"see",
+"PP → seen",
+"I've never seen snow.",
+"Qor ko'rmaganman."
+],
+[
+"When I was a child, I ___ in a village.",
+"lived",
+"have lived",
+"has lived",
+"bolalik → Past",
+"When I was a child, I lived in a village.",
+"Bolaligimda yashadim."
+]
+],
+"bins": [
+[
+"b",
+"📅",
+"Past Simple (vaqt aniq)"
+],
+[
+"r",
+"🌍",
+"Present Perfect (vaqtsiz)"
+]
+],
+"box": [
+[
+"… yesterday",
+0,
+"kecha",
+"aniq vaqt"
+],
+[
+"Have you ever …?",
+1,
+"hech",
+"tajriba"
+],
+[
+"… two days ago",
+0,
+"ikki kun oldin",
+"aniq vaqt"
+],
+[
+"I've never …",
+1,
+"hech qachon",
+"tajriba"
+],
+[
+"… last week",
+0,
+"o'tgan hafta",
+"aniq vaqt"
+],
+[
+"… already",
+1,
+"allaqachon",
+"PP"
+],
+[
+"When did …?",
+0,
+"qachon?",
+"aniq vaqt"
+],
+[
+"… just (hozirgina)",
+1,
+"hozirgina",
+"PP"
+],
+[
+"… in 2015",
+0,
+"2015-yilda",
+"aniq vaqt"
+],
+[
+"… yet (hali)",
+1,
+"hali",
+"PP"
+],
+[
+"… when I was a child",
+0,
+"bolaligimda",
+"aniq vaqt"
+],
+[
+"Kalit yo'q, kira olmayman: I … lost",
+1,
+"natija bugun",
+"PP"
+],
+[
+"… last night",
+0,
+"kecha kechqurun",
+"aniq vaqt"
+],
+[
+"… so far (hozirgacha)",
+1,
+"hozirgacha",
+"PP"
+],
+[
+"… an hour ago",
+0,
+"bir soat oldin",
+"aniq vaqt"
+],
+[
+"… three times (hayotimda)",
+1,
+"uch marta",
+"tajriba"
+],
+[
+"… on Monday",
+0,
+"dushanba kuni",
+"aniq vaqt"
+],
+[
+"… before (ilgari, vaqtsiz)",
+1,
+"ilgari",
+"tajriba"
+],
+[
+"… at 5 o'clock",
+0,
+"soat beshda",
+"aniq vaqt"
+],
+[
+"… recently",
+1,
+"yaqinda",
+"PP"
+]
+]
 }
 ]
 }
