@@ -6156,6 +6156,536 @@
 "hozir"
 ]
 ]
+},
+{
+"id": "en-a2-3",
+"lv": "A2",
+"o": 3,
+"t": "Grammatika: I was, you were",
+"s": "O'tgan zamon «edi»: «Kecha uyda edim», «Ular xursand edi», «There was a park»",
+"rule": [
+[
+"b",
+"I · he · she · it",
+"was",
+"I was at home."
+],
+[
+"y",
+"you · we · they",
+"were",
+"We were happy."
+],
+[
+"r",
+"inkor",
+"wasn't · weren't",
+"It wasn't easy."
+],
+[
+"g",
+"bor edi",
+"there was · there were",
+"There was a cafe."
+]
+],
+"rnote": "am, is → was; are → were. O'zbekcha «edi», «edim», «edik»",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "📷",
+"t": "Yesterday"
+},
+"say": "Salom! Lola eski suratlarni ko'ryapti: «Bu yerda men besh yoshda edim. Bu bizning uyimiz edi. Biz juda baxtli edik». O'tgan zamonga sayohat qilamiz! Birinchi qadam — A1 dagi **am, is, are** ning o'tgan shakllari."
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"I [am] at home.",
+"hozir uydaman",
+"b"
+],
+"b": [
+"I [was] at home.",
+"uyda edim",
+"r"
+]
+},
+"say": "Qoida oddiy: **am** va **is** — **was** bo'ladi. **are** — **were** bo'ladi. **I am tired** — charchadim, **I was tired** — charchagan edim. **She is a student** — u talaba, **She was a student** — u talaba edi.",
+"ask": {
+"q": "«Kecha uyda edim»?",
+"o": [
+"I was at home yesterday.",
+"I were at home yesterday.",
+"I am at home yesterday."
+],
+"ok": "Barakalla! I → was.",
+"no": "I bilan — was: I was at home yesterday."
+}
+},
+{
+"v": {
+"k": "boxes",
+"b": [
+[
+"b",
+"👤",
+"was",
+"I, he, she, it"
+],
+[
+"y",
+"👥",
+"were",
+"you, we, they"
+]
+],
+"fly": [
+"[we]",
+"y",
+"were"
+]
+},
+"say": "Ikkita quti: **I, he, she, it** — **was**. **You, we, they** — **were**. **We were happy** — biz baxtli edik. **They were at school** — ular maktabda edi. **You were right** — sen haq eding.",
+"ask": {
+"q": "My parents ___ in Tashkent.",
+"o": [
+"were",
+"was",
+"are was"
+],
+"ok": "Zo'r! parents = they → were.",
+"no": "Ota-onam = they → were."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"It [wasn't] easy.",
+"oson emas edi",
+"r"
+],
+[
+"They [weren't] there.",
+"ular u yerda emas edi",
+"r"
+],
+[
+"[Were] you tired?",
+"charchagan edingmi?",
+"y"
+]
+]
+},
+"say": "Inkor — **not**: **wasn't, weren't**. **It wasn't easy** — oson emas edi. Savol — so'zlarni almashtiramiz: **Were you tired?** — charchagan edingmi? **Was it good?** — yaxshi edimi? Javob: **Yes, it was** / **No, it wasn't**.",
+"ask": {
+"q": "«Film qiziq edimi?»",
+"o": [
+"Was the film interesting?",
+"Were the film interesting?",
+"The film was interesting?"
+],
+"ok": "Ajoyib! Savol: Was the film…?",
+"no": "film = it → Was the film interesting?"
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"[There was] a park.",
+"park bor edi (bitta)",
+"g"
+],
+"b": [
+"[There were] many trees.",
+"ko'p daraxt bor edi",
+"y"
+]
+},
+"say": "A1 dagi **there is / there are** ham o'tgan zamonga o'tadi: **There was a park here** — bu yerda park bor edi. **There were many people** — ko'p odam bor edi. Bitta — **was**, ko'p — **were**.",
+"ask": {
+"q": "___ a lot of people at the party.",
+"o": [
+"There were",
+"There was",
+"It were"
+],
+"ok": "Qoyil! Ko'p odam — There were.",
+"no": "people — ko'p: There were."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: **I, he, she, it — was**. **You, we, they — were**. Inkor — **wasn't, weren't**. Savol — **Was it…? Were you…?** Bor edi — **there was / there were**. Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+970301,
+"I was at home yesterday.",
+"Kecha uyda edim.",
+"🏠",
+"I → was",
+[
+"I were at home yesterday.",
+"I am at home yesterday."
+]
+],
+[
+970302,
+"We were very happy.",
+"Biz juda baxtli edik.",
+"😊",
+"we → were",
+[
+"We was very happy.",
+"We are very happy yesterday."
+]
+],
+[
+970303,
+"She was a teacher.",
+"U o'qituvchi edi.",
+"👩‍🏫",
+"she → was",
+[
+"She were a teacher.",
+"She is a teacher before."
+]
+],
+[
+970304,
+"It wasn't easy.",
+"Oson emas edi.",
+"😓",
+"inkor → wasn't",
+[
+"It weren't easy.",
+"It not was easy."
+]
+],
+[
+970305,
+"Were you tired?",
+"Charchagan edingmi?",
+"😴",
+"savol → Were you",
+[
+"Was you tired?",
+"You were tired?"
+]
+],
+[
+970306,
+"There was a park here.",
+"Bu yerda park bor edi.",
+"🌳",
+"bitta → there was",
+[
+"There were a park here.",
+"It was a park here there."
+]
+],
+[
+970307,
+"There were many people.",
+"Ko'p odam bor edi.",
+"👥",
+"ko'p → there were",
+[
+"There was many people.",
+"There were much people."
+]
+],
+[
+970308,
+"My parents were in Tashkent.",
+"Ota-onam Toshkentda edi.",
+"🏙️",
+"parents = they → were",
+[
+"My parents was in Tashkent.",
+"My parents is in Tashkent."
+]
+],
+[
+970309,
+"The weather was cold.",
+"Havo sovuq edi.",
+"🥶",
+"weather = it → was",
+[
+"The weather were cold.",
+"The weather is cold yesterday."
+]
+],
+[
+970310,
+"They weren't at school.",
+"Ular maktabda emas edi.",
+"🏫",
+"inkor → weren't",
+[
+"They wasn't at school.",
+"They not were at school."
+]
+],
+[
+970311,
+"Was the film good?",
+"Film yaxshi edimi?",
+"🎬",
+"savol → Was",
+[
+"Were the film good?",
+"The film was good?"
+]
+],
+[
+970312,
+"You were right.",
+"Sen haq eding.",
+"👍",
+"you → were",
+[
+"You was right.",
+"You are right yesterday."
+]
+]
+],
+"q": [
+[
+"I ___ at home yesterday.",
+"was",
+"were",
+"am",
+"I → was",
+"I was at home yesterday.",
+"Kecha uyda edim."
+],
+[
+"We ___ very happy.",
+"were",
+"was",
+"are",
+"we → were",
+"We were very happy.",
+"Baxtli edik."
+],
+[
+"She ___ a teacher.",
+"was",
+"were",
+"is",
+"she → was",
+"She was a teacher.",
+"O'qituvchi edi."
+],
+[
+"It ___ easy.",
+"wasn't",
+"weren't",
+"not was",
+"it → wasn't",
+"It wasn't easy.",
+"Oson emas edi."
+],
+[
+"___ you tired?",
+"Were",
+"Was",
+"Did",
+"you → Were",
+"Were you tired?",
+"Charchagan edingmi?"
+],
+[
+"There ___ a park here.",
+"was",
+"were",
+"is",
+"bitta → was",
+"There was a park here.",
+"Park bor edi."
+],
+[
+"There ___ many people.",
+"were",
+"was",
+"is",
+"ko'p → were",
+"There were many people.",
+"Ko'p odam bor edi."
+],
+[
+"My parents ___ in Tashkent.",
+"were",
+"was",
+"is",
+"they → were",
+"My parents were in Tashkent.",
+"Ota-onam Toshkentda edi."
+],
+[
+"The weather ___ cold.",
+"was",
+"were",
+"be",
+"it → was",
+"The weather was cold.",
+"Havo sovuq edi."
+],
+[
+"They ___ at school.",
+"weren't",
+"wasn't",
+"not were",
+"they → weren't",
+"They weren't at school.",
+"Maktabda emas edi."
+]
+],
+"bins": [
+[
+"b",
+"👤",
+"was"
+],
+[
+"y",
+"👥",
+"were"
+]
+],
+"box": [
+[
+"I …",
+0,
+"men edim",
+"I → was"
+],
+[
+"we …",
+1,
+"biz edik",
+"we → were"
+],
+[
+"she …",
+0,
+"u edi",
+"she → was"
+],
+[
+"they …",
+1,
+"ular edi",
+"they → were"
+],
+[
+"he …",
+0,
+"u edi",
+"he → was"
+],
+[
+"you …",
+1,
+"sen eding",
+"you → were"
+],
+[
+"it …",
+0,
+"u edi",
+"it → was"
+],
+[
+"my parents …",
+1,
+"ota-onam",
+"= they"
+],
+[
+"the weather …",
+0,
+"havo",
+"= it"
+],
+[
+"Ali and Lola …",
+1,
+"Ali va Lola",
+"= they"
+],
+[
+"my mother …",
+0,
+"onam",
+"= she"
+],
+[
+"the children …",
+1,
+"bolalar",
+"= they"
+],
+[
+"There … a cafe",
+0,
+"kafe bor edi",
+"bitta"
+],
+[
+"There … many cars",
+1,
+"ko'p mashina",
+"ko'p"
+],
+[
+"the film …",
+0,
+"film",
+"= it"
+],
+[
+"my friends …",
+1,
+"do'stlarim",
+"= they"
+],
+[
+"There … a problem",
+0,
+"muammo bor edi",
+"bitta"
+],
+[
+"There … two rooms",
+1,
+"ikkita xona",
+"ko'p"
+],
+[
+"my brother …",
+0,
+"akam",
+"= he"
+],
+[
+"you and I …",
+1,
+"sen va men",
+"= we"
+]
+]
 }
 ]
 }
