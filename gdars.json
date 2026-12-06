@@ -5080,6 +5080,554 @@
 "nuqta → at"
 ]
 ]
+},
+{
+"id": "en-a2-1",
+"lv": "A2",
+"o": 1,
+"t": "Grammatika: I am working now",
+"s": "Hozirgi davomli zamon: ayni damda bo'layotgan ish. «Ishlayapman», «U uxlayapti»",
+"rule": [
+[
+"b",
+"I + am + fe'l-ing",
+"am working",
+"I am working."
+],
+[
+"r",
+"he · she · it + is + -ing",
+"is sleeping",
+"She is sleeping."
+],
+[
+"y",
+"you · we · they + are + -ing",
+"are playing",
+"They are playing."
+],
+[
+"g",
+"signal: now, right now, at the moment, Look!",
+"now",
+"I'm cooking now."
+]
+],
+"rnote": "-yapman = am/is/are + -ing. Ikkalasi ham kerak: «I working» — xato!",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "📸",
+"t": "Right now!"
+},
+"say": "Salom! Lolaga do'sti qo'ng'iroq qildi: «Nima qilyapsan?» Lola: «Ovqat pishiryapman». Ayni damda, hozir bo'layotgan ish uchun inglizchada maxsus zamon bor. U A1 dagi **am, is, are** va yangi kichik qo'shimcha **-ing** dan yasaladi."
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"pishir[yapman]",
+"o'zbekcha: -yap-",
+"b"
+],
+"b": [
+"I [am] cook[ing]",
+"inglizcha: am + -ing",
+"r"
+]
+},
+"say": "O'zbekchada **-yap** qo'shimchasi bor: pishiryapman, o'qiyapman. Inglizchada ikki qism kerak: **am/is/are** va fe'l oxiriga **-ing**: **I am cooking** — pishiryapman. **She is reading** — u o'qiyapti. Ikkalasi ham shart!",
+"ask": {
+"q": "«Men ishlayapman»?",
+"o": [
+"I am working.",
+"I working.",
+"I am work."
+],
+"ok": "Barakalla! am + working.",
+"no": "Ikki qism: I am working."
+}
+},
+{
+"v": {
+"k": "boxes",
+"b": [
+[
+"b",
+"🙋",
+"am …ing",
+"I"
+],
+[
+"r",
+"👤",
+"is …ing",
+"he, she, it"
+],
+[
+"y",
+"👥",
+"are …ing",
+"you, we, they"
+]
+],
+"fly": [
+"[they]",
+"y",
+"are"
+]
+},
+"say": "A1 dagi qoida: **I — am**, **he, she, it — is**, **you, we, they — are**. Faqat endi fe'l **-ing** bilan keladi: **He is sleeping** — u uxlayapti. **We are watching TV** — televizor ko'ryapmiz. **The kids are playing**.",
+"ask": {
+"q": "My mother ___ cooking.",
+"o": [
+"is",
+"are",
+"am"
+],
+"ok": "Zo'r! mother = she → is.",
+"no": "Onam = she → is cooking."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"make → mak[ing]",
+"-e tushib qoladi",
+"g"
+],
+[
+"run → run[n]ing",
+"qisqa so'z: undosh ikkilanadi",
+"g"
+],
+[
+"sit → sit[t]ing",
+"sit, swim, stop",
+"g"
+]
+]
+},
+"say": "Imlo: so'z **-e** bilan tugasa, **e** tushib qoladi: **make — making**, **write — writing**. Qisqa so'z unli + undosh bilan tugasa, undosh ikkilanadi: **run — running**, **sit — sitting**, **swim — swimming**.",
+"ask": {
+"q": "She is ___ a letter. (write)",
+"o": [
+"writing",
+"writeing",
+"writting"
+],
+"ok": "Ajoyib! e tushadi: writing.",
+"no": "write — e tushadi: writing."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"I'm [not] working.",
+"ishlamayapman",
+"r"
+],
+[
+"[Are] you sleeping?",
+"uxlayapsanmi?",
+"y"
+],
+[
+"What [are] you doing?",
+"nima qilyapsan?",
+"b"
+]
+]
+},
+"say": "Inkor — **not**: **I'm not working**. Savol — **am/is/are** oldinga: **Are you sleeping?** — uxlayapsanmi? Eng ko'p beriladigan savol: **What are you doing?** — nima qilyapsan? Javob: **I'm cooking dinner**.",
+"ask": {
+"q": "«Nima qilyapsan?»",
+"o": [
+"What are you doing?",
+"What you are doing?",
+"What do you doing?"
+],
+"ok": "Qoyil! are oldinga: What are you doing?",
+"no": "Savol: What are you doing?"
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: hozir, ayni damda — **am/is/are + -ing**: I'm working, she's sleeping, they're playing. Inkor — **not**, savol — **Are you…?** Signal: **now, at the moment, Look!** Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+970101,
+"I am working now.",
+"Hozir ishlayapman.",
+"💻",
+"I → am + -ing",
+[
+"I working now.",
+"I am work now."
+]
+],
+[
+970102,
+"She is sleeping.",
+"U uxlayapti.",
+"😴",
+"she → is + -ing",
+[
+"She sleeping.",
+"She are sleeping."
+]
+],
+[
+970103,
+"They are playing football.",
+"Ular futbol o'ynayapti.",
+"⚽",
+"they → are + -ing",
+[
+"They is playing football.",
+"They playing football."
+]
+],
+[
+970104,
+"What are you doing?",
+"Nima qilyapsan?",
+"❓",
+"savol: are oldinga",
+[
+"What you are doing?",
+"What do you doing?"
+]
+],
+[
+970105,
+"My mother is cooking dinner.",
+"Onam kechki ovqat pishiryapti.",
+"🍲",
+"mother = she → is",
+[
+"My mother are cooking dinner.",
+"My mother cooking dinner."
+]
+],
+[
+970106,
+"It is raining.",
+"Yomg'ir yog'yapti.",
+"🌧️",
+"it → is raining",
+[
+"It raining.",
+"It are raining."
+]
+],
+[
+970107,
+"I'm not watching TV.",
+"Televizor ko'rmayapman.",
+"📺",
+"inkor → not",
+[
+"I not watching TV.",
+"I'm no watching TV."
+]
+],
+[
+970108,
+"Are you listening to me?",
+"Meni eshityapsanmi?",
+"👂",
+"savol → Are you",
+[
+"You are listening to me?",
+"Do you listening to me?"
+]
+],
+[
+970109,
+"He is writing a letter.",
+"U xat yozyapti.",
+"✍️",
+"write → writing",
+[
+"He is writeing a letter.",
+"He is writting a letter."
+]
+],
+[
+970110,
+"The children are running.",
+"Bolalar yuguryapti.",
+"🏃",
+"run → running",
+[
+"The children are runing.",
+"The children is running."
+]
+],
+[
+970111,
+"We are waiting for the bus.",
+"Avtobusni kutyapmiz.",
+"🚌",
+"we → are + -ing",
+[
+"We is waiting for the bus.",
+"We waiting for the bus."
+]
+],
+[
+970112,
+"Look! The baby is smiling.",
+"Qara! Chaqaloq jilmayyapti.",
+"👶",
+"Look! → hozir",
+[
+"Look! The baby smiling.",
+"Look! The baby are smiling."
+]
+]
+],
+"q": [
+[
+"I ___ working now.",
+"am",
+"is",
+"are",
+"I → am",
+"I am working now.",
+"Hozir ishlayapman."
+],
+[
+"She is ___.",
+"sleeping",
+"sleep",
+"sleeps",
+"-ing",
+"She is sleeping.",
+"U uxlayapti."
+],
+[
+"They ___ playing football.",
+"are",
+"is",
+"am",
+"they → are",
+"They are playing football.",
+"Futbol o'ynayapti."
+],
+[
+"What ___ you doing?",
+"are",
+"do",
+"is",
+"savol → are",
+"What are you doing?",
+"Nima qilyapsan?"
+],
+[
+"My mother ___ cooking.",
+"is",
+"are",
+"am",
+"she → is",
+"My mother is cooking.",
+"Onam pishiryapti."
+],
+[
+"He is ___ a letter.",
+"writing",
+"writeing",
+"writting",
+"e tushadi",
+"He is writing a letter.",
+"Xat yozyapti."
+],
+[
+"The children are ___.",
+"running",
+"runing",
+"runs",
+"n ikkilanadi",
+"The children are running.",
+"Bolalar yuguryapti."
+],
+[
+"I'm ___ watching TV.",
+"not",
+"no",
+"don't",
+"inkor → not",
+"I'm not watching TV.",
+"Televizor ko'rmayapman."
+],
+[
+"It is ___.",
+"raining",
+"rain",
+"rains",
+"-ing",
+"It is raining.",
+"Yomg'ir yog'yapti."
+],
+[
+"___ you listening to me?",
+"Are",
+"Do",
+"Is",
+"savol → Are",
+"Are you listening to me?",
+"Meni eshityapsanmi?"
+]
+],
+"bins": [
+[
+"b",
+"🙋",
+"am …ing"
+],
+[
+"r",
+"👤",
+"is …ing"
+],
+[
+"y",
+"👥",
+"are …ing"
+]
+],
+"box": [
+[
+"I … (work)",
+0,
+"ishlayapman",
+"I → am"
+],
+[
+"she … (sleep)",
+1,
+"uxlayapti",
+"she → is"
+],
+[
+"they … (play)",
+2,
+"o'ynayapti",
+"they → are"
+],
+[
+"he … (read)",
+1,
+"o'qiyapti",
+"he → is"
+],
+[
+"we … (wait)",
+2,
+"kutyapmiz",
+"we → are"
+],
+[
+"I … (cook)",
+0,
+"pishiryapman",
+"I → am"
+],
+[
+"it … (rain)",
+1,
+"yog'yapti",
+"it → is"
+],
+[
+"you … (listen)",
+2,
+"eshityapsan",
+"you → are"
+],
+[
+"my mother … (cook)",
+1,
+"onam",
+"= she → is"
+],
+[
+"the kids … (run)",
+2,
+"bolalar",
+"= they → are"
+],
+[
+"I … (study)",
+0,
+"o'qiyapman",
+"I → am"
+],
+[
+"the dog … (bark)",
+1,
+"it hurmoqda",
+"= it → is"
+],
+[
+"Ali and I … (talk)",
+2,
+"Ali va men",
+"= we → are"
+],
+[
+"my father … (drive)",
+1,
+"otam",
+"= he → is"
+],
+[
+"I … (smile)",
+0,
+"jilmayyapman",
+"I → am"
+],
+[
+"the students … (write)",
+2,
+"talabalar",
+"= they → are"
+],
+[
+"Lola … (dance)",
+1,
+"Lola",
+"= she → is"
+],
+[
+"I … (listen)",
+0,
+"eshityapman",
+"I → am"
+],
+[
+"my friends … (come)",
+2,
+"do'stlarim",
+"= they → are"
+],
+[
+"the phone … (ring)",
+1,
+"telefon",
+"= it → is"
+]
+]
 }
 ]
 }
