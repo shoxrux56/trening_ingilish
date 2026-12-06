@@ -11846,6 +11846,552 @@
 ]
 ]
 ]
+},
+{
+"id": "en-a2-13",
+"lv": "A2",
+"o": 13,
+"t": "Grammatika: like doing, want to do, would like",
+"s": "Yoqtirish va xohish: «Suzishni yoqtiraman», «Uxlashni xohlayman», «Choy ichmoqchi edim»",
+"rule": [
+[
+"b",
+"like · love · hate · enjoy + -ing",
+"I like swimming.",
+"She enjoys cooking."
+],
+[
+"r",
+"want · need · plan · decide + to",
+"I want to sleep.",
+"We need to go."
+],
+[
+"y",
+"muloyim xohish: would like + to / + ot",
+"I'd like to…",
+"I'd like a coffee."
+],
+[
+"g",
+"savol / taklif",
+"Would you like…?",
+"Would you like some tea?"
+]
+],
+"rnote": "want → to + fe'l (I want sleep ✗). would like = want ning muloyim, odobli shakli",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "💭",
+"t": "I'd like…"
+},
+"say": "Salom! Bu A2 ning oxirgi darsi — tabriklayman! Lola mehmonxonada: «Men sayohat qilishni yaxshi ko'raman. Bugun shahar aylanmoqchiman. Iltimos, bir qahva bersangiz». Fe'ldan keyin fe'l kelsa, ikkinchisi qanday shaklda bo'ladi? **-ing** mi yoki **to** mi?"
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"suz[ish]ni yoqtiraman",
+"o'zbekcha: -ish",
+"b"
+],
+"b": [
+"I like swimm[ing].",
+"like + -ing",
+"r"
+]
+},
+"say": "Yoqtirish fe'llari: **like, love, hate, enjoy** — ulardan keyin **-ing**: **I like swimming** — suzishni yoqtiraman. **She loves cooking**. **I hate waiting** — kutishni yomon ko'raman. **-ing** — o'zbekchadagi **-ish** ga o'xshaydi!",
+"ask": {
+"q": "«U (ayol) raqs tushishni yaxshi ko'radi»?",
+"o": [
+"She loves dancing.",
+"She loves dance.",
+"She loves to dancing."
+],
+"ok": "Barakalla! love + -ing.",
+"no": "love + -ing: She loves dancing."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"uxla[moqchiman]",
+"o'zbekcha: -moqchi",
+"b"
+],
+"b": [
+"I want [to] sleep.",
+"want + to + fe'l",
+"y"
+]
+},
+"say": "Xohish va reja fe'llari: **want, need, plan, decide, hope** — ulardan keyin **to + fe'l**: **I want to sleep** — uxlamoqchiman. **We need to go** — ketishimiz kerak. **She decided to study** — u o'qishga qaror qildi. «I want sleep» — xato, **to** shart!",
+"ask": {
+"q": "«Men ingliz tilini o'rganmoqchiman»?",
+"o": [
+"I want to learn English.",
+"I want learn English.",
+"I want learning English."
+],
+"ok": "Zo'r! want + to + learn.",
+"no": "want dan keyin to: I want to learn English."
+}
+},
+{
+"v": {
+"k": "boxes",
+"b": [
+[
+"b",
+"❤️",
+"+ -ing",
+"like, love, enjoy, hate"
+],
+[
+"r",
+"🎯",
+"+ to",
+"want, need, plan, decide"
+]
+],
+"fly": [
+"enjoy",
+"b",
+"-ing"
+]
+},
+"say": "Ikkita quti: his-tuyg'u — **like, love, enjoy, hate, finish** — **-ing**. Maqsad, kelajak — **want, need, plan, decide, hope, learn** — **to**. **I enjoy reading** — o'qishdan zavqlanaman. **I learned to swim** — suzishni o'rgandim."
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"I [want] a coffee.",
+"qahva xohlayman — qo'polroq",
+"r"
+],
+[
+"I[’d like] a coffee.",
+"qahva olsam — muloyim",
+"y"
+],
+[
+"[Would you like] some tea?",
+"choy ichasizmi?",
+"g"
+]
+]
+},
+"say": "Do'konda va mehmonda **want** qo'pol eshitiladi. Muloyimi — **would like**, qisqasi **I'd like**: **I'd like a coffee, please**. **I'd like to book a room** — xona band qilmoqchi edim. Taklif: **Would you like some tea?** — choy ichasizmi? Javob: **Yes, please!**",
+"ask": {
+"q": "Restoranda muloyim: «Men palov olmoqchi edim»",
+"o": [
+"I'd like plov, please.",
+"I want plov now.",
+"I like plov, please."
+],
+"ok": "Ajoyib! Muloyim — I'd like.",
+"no": "Muloyim — I'd like plov, please."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"I [like] tea.",
+"choyni yoqtiraman (doim)",
+"b"
+],
+"b": [
+"I[’d like] tea.",
+"hozir choy xohlayman",
+"y"
+]
+},
+"say": "Adashtirmang: **I like tea** — umuman choyni yoqtiraman. **I'd like tea** — hozir choy ichmoqchiman. **Do you like coffee?** — qahvani yoqtirasizmi? **Would you like coffee?** — qahva ichasizmi (hozir)?",
+"ask": {
+"q": "Mehmonga: «Qahva ichasizmi?» (hozir)",
+"o": [
+"Would you like coffee?",
+"Do you like coffee?",
+"Are you like coffee?"
+],
+"ok": "Qoyil! Hozir taklif — Would you like…?",
+"no": "Hozir taklif — Would you like coffee?"
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: **like, love, enjoy, hate + -ing**. **want, need, plan, decide + to**. Muloyim xohish — **I'd like (to)**, taklif — **Would you like…?** A2 grammatikasi tugadi — siz zo'rsiz! Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+971301,
+"I like swimming.",
+"Suzishni yoqtiraman.",
+"🏊",
+"like + -ing",
+[
+"I like swim.",
+"I like to swimming."
+]
+],
+[
+971302,
+"I want to sleep.",
+"Uxlamoqchiman.",
+"😴",
+"want + to",
+[
+"I want sleep.",
+"I want sleeping."
+]
+],
+[
+971303,
+"I'd like a coffee, please.",
+"Bir qahva bersangiz.",
+"☕",
+"muloyim → I'd like",
+[
+"I like a coffee, please now.",
+"I'd like to a coffee, please."
+]
+],
+[
+971304,
+"Would you like some tea?",
+"Choy ichasizmi?",
+"🍵",
+"taklif → Would you like",
+[
+"Do you would like some tea?",
+"Would you like to some tea?"
+]
+],
+[
+971305,
+"She loves cooking.",
+"U ovqat pishirishni yaxshi ko'radi.",
+"👩‍🍳",
+"love + -ing",
+[
+"She loves cook.",
+"She loves to cooking."
+]
+],
+[
+971306,
+"We need to go.",
+"Ketishimiz kerak.",
+"🏃",
+"need + to",
+[
+"We need go.",
+"We need going."
+]
+],
+[
+971307,
+"I hate waiting.",
+"Kutishni yomon ko'raman.",
+"⏳",
+"hate + -ing",
+[
+"I hate wait.",
+"I hate to waiting."
+]
+],
+[
+971308,
+"He decided to study medicine.",
+"U tibbiyotni o'qishga qaror qildi.",
+"🩺",
+"decide + to",
+[
+"He decided studying medicine.",
+"He decided study medicine."
+]
+],
+[
+971309,
+"I'd like to book a room.",
+"Xona band qilmoqchi edim.",
+"🏨",
+"would like + to",
+[
+"I'd like book a room.",
+"I'd like booking a room."
+]
+],
+[
+971310,
+"Do you enjoy reading?",
+"O'qishdan zavqlanasanmi?",
+"📚",
+"enjoy + -ing",
+[
+"Do you enjoy to read?",
+"Do you enjoy read?"
+]
+],
+[
+971311,
+"I want to learn English.",
+"Ingliz tilini o'rganmoqchiman.",
+"📘",
+"want + to",
+[
+"I want learn English.",
+"I want learning English."
+]
+],
+[
+971312,
+"They plan to travel in summer.",
+"Ular yozda sayohat qilishni rejalashtirgan.",
+"✈️",
+"plan + to",
+[
+"They plan travelling in summer.",
+"They plan travel in summer."
+]
+]
+],
+"q": [
+[
+"I like ___.",
+"swimming",
+"swim",
+"to swimming",
+"like + -ing",
+"I like swimming.",
+"Suzishni yoqtiraman."
+],
+[
+"I want ___ sleep.",
+"to",
+"—",
+"-ing",
+"want + to",
+"I want to sleep.",
+"Uxlamoqchiman."
+],
+[
+"I'd ___ a coffee, please.",
+"like",
+"want",
+"love to",
+"muloyim → I'd like",
+"I'd like a coffee, please.",
+"Qahva bersangiz."
+],
+[
+"___ you like some tea?",
+"Would",
+"Do",
+"Are",
+"taklif → Would",
+"Would you like some tea?",
+"Choy ichasizmi?"
+],
+[
+"She loves ___.",
+"cooking",
+"cook",
+"to cooking",
+"love + -ing",
+"She loves cooking.",
+"Pishirishni yaxshi ko'radi."
+],
+[
+"We need ___ go.",
+"to",
+"—",
+"-ing",
+"need + to",
+"We need to go.",
+"Ketishimiz kerak."
+],
+[
+"I hate ___.",
+"waiting",
+"wait",
+"to waiting",
+"hate + -ing",
+"I hate waiting.",
+"Kutishni yomon ko'raman."
+],
+[
+"He decided ___ study medicine.",
+"to",
+"—",
+"-ing",
+"decide + to",
+"He decided to study medicine.",
+"O'qishga qaror qildi."
+],
+[
+"Do you enjoy ___?",
+"reading",
+"read",
+"to read",
+"enjoy + -ing",
+"Do you enjoy reading?",
+"O'qishdan zavqlanasanmi?"
+],
+[
+"They plan ___ travel in summer.",
+"to",
+"—",
+"-ing",
+"plan + to",
+"They plan to travel in summer.",
+"Sayohat rejasi."
+]
+],
+"bins": [
+[
+"b",
+"❤️",
+"+ -ing"
+],
+[
+"r",
+"🎯",
+"+ to"
+]
+],
+"box": [
+[
+"like …",
+0,
+"yoqtirmoq",
+"+ -ing"
+],
+[
+"want …",
+1,
+"xohlamoq",
+"+ to"
+],
+[
+"love …",
+0,
+"sevmoq",
+"+ -ing"
+],
+[
+"need …",
+1,
+"kerak",
+"+ to"
+],
+[
+"enjoy …",
+0,
+"zavqlanmoq",
+"+ -ing"
+],
+[
+"decide …",
+1,
+"qaror qilmoq",
+"+ to"
+],
+[
+"hate …",
+0,
+"yomon ko'rmoq",
+"+ -ing"
+],
+[
+"plan …",
+1,
+"rejalashtirmoq",
+"+ to"
+],
+[
+"finish …",
+0,
+"tugatmoq",
+"+ -ing"
+],
+[
+"hope …",
+1,
+"umid qilmoq",
+"+ to"
+],
+[
+"I'd like …",
+1,
+"muloyim xohish",
+"+ to"
+],
+[
+"learn …",
+1,
+"o'rganmoq",
+"+ to"
+],
+[
+"stop …",
+0,
+"to'xtatmoq",
+"+ -ing"
+],
+[
+"try … (urinib ko'rmoq)",
+1,
+"harakat qilmoq",
+"+ to"
+],
+[
+"mind … (qarshi bo'lmoq)",
+0,
+"qarshilik",
+"+ -ing"
+],
+[
+"forget …",
+1,
+"unutmoq",
+"+ to"
+],
+[
+"practise …",
+0,
+"mashq qilmoq",
+"+ -ing"
+],
+[
+"agree …",
+1,
+"rozi bo'lmoq",
+"+ to"
+],
+[
+"keep … (davom etmoq)",
+0,
+"davom ettirmoq",
+"+ -ing"
+],
+[
+"promise …",
+1,
+"va'da bermoq",
+"+ to"
+]
+]
 }
 ]
 }
