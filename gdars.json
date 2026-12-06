@@ -13460,6 +13460,543 @@
 "PP"
 ]
 ]
+},
+{
+"id": "en-b1-3",
+"lv": "B1",
+"o": 3,
+"t": "Grammatika: for va since — How long?",
+"s": "«Uch yildan beri shu yerda yashayman», «2020-yildan beri», «Qancha vaqtdan beri?»",
+"rule": [
+[
+"b",
+"davomiylik: qancha vaqt",
+"for + muddat",
+"for three years"
+],
+[
+"r",
+"boshlangan nuqta: qachondan",
+"since + nuqta",
+"since 2020"
+],
+[
+"y",
+"hozirgacha davom etmoqda",
+"have + V3 + for/since",
+"I've lived here for 5 years."
+],
+[
+"g",
+"savol",
+"How long have you…?",
+"How long have you known her?"
+]
+],
+"rnote": "O'zbekcha «…dan beri» — inglizchada Present Perfect: I live here since… ✗ → I've lived here since… ✓",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "⌛",
+"t": "How long?"
+},
+"say": "Salom! Lola: «Men Toshkentda besh yildan beri yashayman. Alini 2018-yildan beri taniyman». O'tmishda boshlangan va hozir ham davom etayotgan narsa. O'zbekchada hozirgi zamon ishlatamiz, inglizchada esa — **Present Perfect**. Bu eng ko'p uchraydigan xato, bugun uni tuzatamiz!"
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"5 yildan beri yasha[yman]",
+"o'zbekcha: hozirgi zamon",
+"b"
+],
+"b": [
+"I [have lived] here for 5 years.",
+"inglizcha: Present Perfect!",
+"r"
+]
+},
+"say": "Tuzog': «I live here for five years» — xato! To'g'risi: **I have lived here for five years** — besh yildan beri shu yerda yashayman. O'tmishdan boshlanib, hozirgacha keldi — **have + V3**. **I've known her for years** — uni yillardan beri taniyman.",
+"ask": {
+"q": "«Uni 10 yildan beri taniyman»?",
+"o": [
+"I have known him for 10 years.",
+"I know him for 10 years.",
+"I am knowing him for 10 years."
+],
+"ok": "Barakalla! have known + for.",
+"no": "…dan beri — Present Perfect: I have known him for 10 years."
+}
+},
+{
+"v": {
+"k": "boxes",
+"b": [
+[
+"b",
+"↔️",
+"for",
+"qancha vaqt"
+],
+[
+"r",
+"📍",
+"since",
+"qachondan"
+]
+],
+"fly": [
+"2020",
+"r",
+"since"
+]
+},
+"say": "Ikkita so'z: **for** — davomiylik, qancha vaqt: **for two hours, for three years, for a long time**. **since** — boshlangan nuqta, qachondan: **since 2020, since Monday, since I was a child**. O'lchov tasmasi — **for**, boshlanish nuqtasi — **since**.",
+"ask": {
+"q": "I've worked here ___ 2019.",
+"o": [
+"since",
+"for",
+"from ago"
+],
+"ok": "Zo'r! 2019 — nuqta: since.",
+"no": "2019 — boshlanish nuqtasi: since."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"[for] two days",
+"ikki kundan beri",
+"b"
+],
+[
+"[for] a long time",
+"anchadan beri",
+"b"
+],
+[
+"[since] Monday",
+"dushanbadan beri",
+"r"
+],
+[
+"[since] I was a child",
+"bolaligimdan beri",
+"r"
+]
+]
+},
+"say": "Misollar: **for two days, for a week, for ages** — muddatlar. **since Monday, since morning, since 9 o'clock, since I was a child** — nuqtalar. Oddiy test: «qancha?» deb so'rash mumkinmi — **for**. «Qachondan?» — **since**.",
+"ask": {
+"q": "She has been ill ___ three days.",
+"o": [
+"for",
+"since",
+"ago"
+],
+"ok": "Ajoyib! uch kun — muddat: for.",
+"no": "Uch kun — qancha: for."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"[How long] have you lived here?",
+"bu yerda qancha vaqtdan beri yashaysan?",
+"g"
+],
+[
+"[How long] have you known Ali?",
+"Alini qachondan beri taniysan?",
+"g"
+]
+]
+},
+"say": "Savol — **How long have you…?**: **How long have you lived here?** — bu yerda qancha vaqtdan beri yashaysan? Javob: **For five years** yoki **Since 2019**. Bu savolni intervyuda albatta so'rashadi!",
+"ask": {
+"q": "«Ingliz tilini qancha vaqtdan beri o'rganasan?»",
+"o": [
+"How long have you studied English?",
+"How long do you study English?",
+"How long are you studying English since?"
+],
+"ok": "Qoyil! How long have you + V3.",
+"no": "How long have you studied English?"
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: o'tmishdan hozirgacha — **have + V3**: I've lived here. Muddat — **for**: for 5 years. Boshlanish nuqtasi — **since**: since 2019. Savol — **How long have you…?** Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+980301,
+"I have lived here for five years.",
+"Besh yildan beri shu yerda yashayman.",
+"🏠",
+"for + muddat",
+[
+"I live here for five years.",
+"I have lived here since five years."
+]
+],
+[
+980302,
+"I've known her since 2018.",
+"Uni 2018-yildan beri taniyman.",
+"🤝",
+"since + yil",
+[
+"I know her since 2018.",
+"I've known her for 2018."
+]
+],
+[
+980303,
+"She has been ill for three days.",
+"U uch kundan beri kasal.",
+"🤒",
+"for + muddat",
+[
+"She is ill for three days.",
+"She has been ill since three days."
+]
+],
+[
+980304,
+"How long have you studied English?",
+"Ingliz tilini qancha vaqtdan beri o'rganasan?",
+"📘",
+"How long have you…",
+[
+"How long do you study English?",
+"How long you have studied English?"
+]
+],
+[
+980305,
+"We've been friends since childhood.",
+"Bolalikdan beri do'stmiz.",
+"👫",
+"since + nuqta",
+[
+"We are friends since childhood.",
+"We've been friends for childhood."
+]
+],
+[
+980306,
+"It has rained since morning.",
+"Ertalabdan beri yomg'ir yog'yapti.",
+"🌧️",
+"since morning",
+[
+"It rains since morning.",
+"It has rained for morning."
+]
+],
+[
+980307,
+"He has worked here for a long time.",
+"U bu yerda anchadan beri ishlaydi.",
+"💼",
+"for a long time",
+[
+"He works here since a long time.",
+"He has worked here since a long time."
+]
+],
+[
+980308,
+"I haven't seen him since Monday.",
+"Uni dushanbadan beri ko'rmadim.",
+"📅",
+"since Monday",
+[
+"I didn't see him since Monday.",
+"I haven't seen him for Monday."
+]
+],
+[
+980309,
+"They have been married for ten years.",
+"Ular o'n yildan beri turmush qurgan.",
+"💍",
+"for ten years",
+[
+"They are married since ten years.",
+"They have been married since ten years."
+]
+],
+[
+980310,
+"I've waited for two hours!",
+"Ikki soatdan beri kutyapman!",
+"⏳",
+"for two hours",
+[
+"I wait for two hours!",
+"I've waited since two hours!"
+]
+],
+[
+980311,
+"She has had this car since 2020.",
+"Bu mashina unda 2020-yildan beri bor.",
+"🚗",
+"since 2020",
+[
+"She has this car since 2020.",
+"She has had this car for 2020."
+]
+],
+[
+980312,
+"How long have you known Ali?",
+"Alini qachondan beri taniysan?",
+"🙋‍♂️",
+"How long have you known",
+[
+"How long do you know Ali?",
+"How long are you knowing Ali?"
+]
+]
+],
+"q": [
+[
+"I have lived here ___ five years.",
+"for",
+"since",
+"ago",
+"muddat → for",
+"I have lived here for five years.",
+"Besh yildan beri."
+],
+[
+"I've known her ___ 2018.",
+"since",
+"for",
+"from",
+"nuqta → since",
+"I've known her since 2018.",
+"2018-yildan beri."
+],
+[
+"She ___ ill for three days.",
+"has been",
+"is",
+"was being",
+"PP → has been",
+"She has been ill for three days.",
+"Uch kundan beri kasal."
+],
+[
+"How long ___ you studied English?",
+"have",
+"do",
+"did",
+"How long have",
+"How long have you studied English?",
+"Qancha vaqtdan beri?"
+],
+[
+"It has rained ___ morning.",
+"since",
+"for",
+"ago",
+"nuqta → since",
+"It has rained since morning.",
+"Ertalabdan beri."
+],
+[
+"He has worked here ___ a long time.",
+"for",
+"since",
+"ago",
+"muddat → for",
+"He has worked here for a long time.",
+"Anchadan beri."
+],
+[
+"I haven't seen him ___ Monday.",
+"since",
+"for",
+"from ago",
+"nuqta → since",
+"I haven't seen him since Monday.",
+"Dushanbadan beri."
+],
+[
+"They have been married ___ ten years.",
+"for",
+"since",
+"during",
+"muddat → for",
+"They have been married for ten years.",
+"O'n yildan beri."
+],
+[
+"I've ___ for two hours!",
+"waited",
+"wait",
+"waiting",
+"PP → waited",
+"I've waited for two hours!",
+"Ikki soatdan beri kutyapman."
+],
+[
+"She has had this car ___ 2020.",
+"since",
+"for",
+"in ago",
+"nuqta → since",
+"She has had this car since 2020.",
+"2020-dan beri."
+]
+],
+"bins": [
+[
+"b",
+"↔️",
+"for"
+],
+[
+"r",
+"📍",
+"since"
+]
+],
+"box": [
+[
+"… five years",
+0,
+"besh yil",
+"muddat"
+],
+[
+"… 2018",
+1,
+"2018-yildan",
+"nuqta"
+],
+[
+"… two hours",
+0,
+"ikki soat",
+"muddat"
+],
+[
+"… Monday",
+1,
+"dushanbadan",
+"nuqta"
+],
+[
+"… a long time",
+0,
+"anchadan",
+"muddat"
+],
+[
+"… morning",
+1,
+"ertalabdan",
+"nuqta"
+],
+[
+"… three days",
+0,
+"uch kun",
+"muddat"
+],
+[
+"… I was a child",
+1,
+"bolaligimdan",
+"nuqta"
+],
+[
+"… ages",
+0,
+"uzoq vaqt",
+"muddat"
+],
+[
+"… last summer",
+1,
+"o'tgan yozdan",
+"nuqta"
+],
+[
+"… ten minutes",
+0,
+"o'n daqiqa",
+"muddat"
+],
+[
+"… 9 o'clock",
+1,
+"soat 9 dan",
+"nuqta"
+],
+[
+"… a week",
+0,
+"bir hafta",
+"muddat"
+],
+[
+"… my birthday",
+1,
+"tug'ilgan kunimdan",
+"nuqta"
+],
+[
+"… six months",
+0,
+"olti oy",
+"muddat"
+],
+[
+"… January",
+1,
+"yanvardan",
+"nuqta"
+],
+[
+"… a few years",
+0,
+"bir necha yil",
+"muddat"
+],
+[
+"… yesterday",
+1,
+"kechadan",
+"nuqta"
+],
+[
+"… twenty years",
+0,
+"yigirma yil",
+"muddat"
+],
+[
+"… we met",
+1,
+"tanishganimizdan",
+"nuqta"
+]
+]
 }
 ]
 }
