@@ -33888,6 +33888,610 @@
 ]
 ]
 ]
+},
+{
+"id": "en-c1-7",
+"lv": "C1",
+"o": 7,
+"t": "Grammatika: I was going to… — o'tmishdan qaralgan kelajak",
+"s": "«…moqchi edim (lekin bo'lmadi)», «U kelishini aytgan edi», «Ertasi kuni ketishi kerak edi»",
+"rule": [
+[
+"b",
+"reja bor edi, amalga oshmadi",
+"was/were going to + fe'l",
+"I was going to call, but I forgot."
+],
+[
+"r",
+"o'tmishdagi va'da, taxmin",
+"would + fe'l",
+"He said he would help."
+],
+[
+"y",
+"rejalashtirilgan, taqdir",
+"was to + fe'l · was about to",
+"She was to become a famous writer."
+],
+[
+"g",
+"…moqchi bo'lib turgan edim",
+"was about to + fe'l",
+"I was about to leave when he came."
+]
+],
+"rnote": "O'zbekcha «…moqchi edim» = was going to. Ko'pincha «lekin bo'lmadi» ma'nosi bilan: I was going to…, but…",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "⏮️",
+"t": "I was going to…"
+},
+"say": "Salom! Ali Lolaga: «Kecha senga qo'ng'iroq qilmoqchi edim, lekin unutib qo'ydim». Bu — o'tmishdagi kelajak: o'shanda reja bor edi, lekin bo'lmadi. O'zbekchada «…moqchi edim». Inglizchada buning bir nechta nafis usuli bor. Hikoya va uzr so'rashda juda kerak!"
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"qo'ng'iroq qil[moqchi edim]",
+"o'zbekcha: -moqchi edim",
+"b"
+],
+"b": [
+"I [was going to] call…",
+"was going to + fe'l",
+"b"
+]
+},
+"say": "**was/were going to + fe'l** — o'tmishdagi reja, ko'pincha amalga oshmagan: **I was going to call you, but I forgot** — senga qo'ng'iroq qilmoqchi edim, lekin unutibman. **We were going to go to the sea, but it rained** — dengizga bormoqchi edik, lekin yomg'ir yog'di.",
+"ask": {
+"q": "«Seni ko'rgani bormoqchi edim, lekin vaqtim bo'lmadi»",
+"o": [
+"I was going to visit you, but I didn't have time.",
+"I am going to visit you, but I didn't have time.",
+"I was go to visit you, but I didn't have time."
+],
+"ok": "Barakalla! was going to visit.",
+"no": "O'tmishdagi reja — was going to visit."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"«I [will] help.»",
+"o'shanda: yordam beraman",
+"b"
+],
+"b": [
+"He said he [would] help.",
+"u yordam berishini aytgan edi",
+"r"
+]
+},
+"say": "**would** — o'tmishdan qaralgan **will**: **He said he would help** — u yordam berishini aytgan edi. **I knew she would be late** — u kechikishini bilardim. **I never thought I would live in London** — Londonda yashayman deb hech o'ylamagandim.",
+"ask": {
+"q": "«Bir kun uni yana ko'rishimni bilmasdim»",
+"o": [
+"I didn't know I would see her again one day.",
+"I didn't know I will see her again one day.",
+"I didn't know I see her again one day."
+],
+"ok": "Zo'r! would see.",
+"no": "O'tmishdan qaralgan kelajak — would."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"I [was about to] leave…",
+"ketay deb turgan edim…",
+"y"
+],
+"b": [
+"…when he came.",
+"…u kelib qoldi",
+"y"
+]
+},
+"say": "**was about to + fe'l** — …moqchi bo'lib turgan edim, endi qilay deb turgandim: **I was about to leave when he came** — ketay deb turganimda u kelib qoldi. **The film was about to start** — film boshlanay deb turardi. Hikoyalarda suspens yaratadi!",
+"ask": {
+"q": "«Endi uxlay deb turganimda telefon jiringladi»",
+"o": [
+"I was about to sleep when the phone rang.",
+"I was about sleep when the phone rang.",
+"I am about to sleep when the phone rang."
+],
+"ok": "Ajoyib! was about to sleep.",
+"no": "Endi qilay deb turgandim — was about to."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"She [was to] become famous.",
+"u mashhur bo'lishi kerak edi (taqdir)",
+"g"
+],
+[
+"We [were to] meet at 5.",
+"beshda uchrashishimiz kerak edi (reja)",
+"g"
+]
+]
+},
+"say": "**was/were to + fe'l** — rasmiy reja yoki taqdir: **We were to meet at 5** — beshda uchrashishimiz kelishilgan edi. Biografiyalarda: **Little did she know that she was to become a famous writer** — u mashhur yozuvchi bo'lishini bilmas edi. Adabiy va ta'sirli!",
+"ask": {
+"q": "«Bu uning so'nggi chiqishi bo'lishi kerak edi (taqdir)»",
+"o": [
+"It was to be his last performance.",
+"It was being his last performance to.",
+"It is to be his last performance yesterday."
+],
+"ok": "Qoyil! was to be.",
+"no": "Taqdir — was to be."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: …moqchi edim (bo'lmadi) — **was going to**. O'tmishdagi va'da/taxmin — **would**: he said he would help. Qilay deb turgandim — **was about to**. Reja/taqdir — **was to**. Endi mashq va tanlov o'yini!"
+}
+],
+"i": [
+[
+921701,
+"I was going to call you, but I forgot.",
+"Senga qo'ng'iroq qilmoqchi edim, lekin unutibman.",
+"📞",
+"was going to",
+[
+"I am going to call you, but I forgot.",
+"I was go to call you, but I forgot."
+]
+],
+[
+921702,
+"He said he would help.",
+"U yordam berishini aytgan edi.",
+"🤝",
+"would",
+[
+"He said he will help yesterday.",
+"He said he helps would."
+]
+],
+[
+921703,
+"I was about to leave when he came.",
+"Ketay deb turganimda u kelib qoldi.",
+"🚪",
+"was about to",
+[
+"I was about leave when he came.",
+"I am about to leave when he came."
+]
+],
+[
+921704,
+"We were going to go to the sea, but it rained.",
+"Dengizga bormoqchi edik, lekin yomg'ir yog'di.",
+"🏖️",
+"were going to",
+[
+"We was going to go to the sea, but it rained.",
+"We were going go to the sea, but it rained."
+]
+],
+[
+921705,
+"I knew she would be late.",
+"U kechikishini bilardim.",
+"⏰",
+"would be",
+[
+"I knew she will be late.",
+"I knew she is late would."
+]
+],
+[
+921706,
+"She was to become a famous writer.",
+"U mashhur yozuvchi bo'lishi kerak edi.",
+"✍️",
+"was to become",
+[
+"She was become to a famous writer.",
+"She is to become a famous writer yesterday."
+]
+],
+[
+921707,
+"The film was about to start.",
+"Film boshlanay deb turardi.",
+"🎬",
+"was about to",
+[
+"The film was about start.",
+"The film is about to started."
+]
+],
+[
+921708,
+"I never thought I would live in London.",
+"Londonda yashayman deb hech o'ylamagandim.",
+"🇬🇧",
+"would live",
+[
+"I never thought I will live in London.",
+"I never thought I live would in London."
+]
+],
+[
+921709,
+"We were to meet at five.",
+"Beshda uchrashishimiz kerak edi.",
+"🕔",
+"were to meet",
+[
+"We were meet to at five.",
+"We are to meet at five yesterday."
+]
+],
+[
+921710,
+"She was going to tell him, but she didn't.",
+"U unga aytmoqchi edi, lekin aytmadi.",
+"🤐",
+"was going to tell",
+[
+"She is going to tell him, but she didn't.",
+"She was going tell him, but she didn't."
+]
+],
+[
+921711,
+"I was about to say the same thing!",
+"Men ham aynan shuni aytmoqchi edim!",
+"😄",
+"was about to say",
+[
+"I was about say the same thing!",
+"I am about to said the same thing!"
+]
+],
+[
+921712,
+"They promised they would come back.",
+"Ular qaytib kelishga va'da berishgan edi.",
+"🔙",
+"would come back",
+[
+"They promised they will come back yesterday.",
+"They promised they come back would."
+]
+]
+],
+"q": [
+[
+"I ___ going to call you, but I forgot.",
+"was",
+"am",
+"will",
+"o'tmish reja → was",
+"I was going to call you, but I forgot.",
+"Qo'ng'iroq qilmoqchi edim."
+],
+[
+"He said he ___ help.",
+"would",
+"will",
+"is",
+"o'tmishdan kelajak → would",
+"He said he would help.",
+"Yordam berishini aytgandi."
+],
+[
+"I was ___ to leave when he came.",
+"about",
+"going about",
+"be",
+"was about to",
+"I was about to leave when he came.",
+"Ketay deb turgandim."
+],
+[
+"We ___ going to go to the sea.",
+"were",
+"was",
+"are",
+"we → were",
+"We were going to go to the sea.",
+"Bormoqchi edik."
+],
+[
+"I knew she ___ be late.",
+"would",
+"will",
+"is",
+"would",
+"I knew she would be late.",
+"Kechikishini bilardim."
+],
+[
+"She was ___ become a famous writer.",
+"to",
+"going",
+"about",
+"was to (taqdir)",
+"She was to become a famous writer.",
+"Yozuvchi bo'lishi kerak edi."
+],
+[
+"The film was about to ___.",
+"start",
+"started",
+"starting",
+"about to + toza",
+"The film was about to start.",
+"Boshlanay deb turardi."
+],
+[
+"I never thought I ___ live in London.",
+"would",
+"will",
+"am",
+"would",
+"I never thought I would live in London.",
+"Yashayman deb o'ylamagandim."
+],
+[
+"We were to ___ at five.",
+"meet",
+"met",
+"meeting",
+"were to + toza",
+"We were to meet at five.",
+"Uchrashishimiz kerak edi."
+],
+[
+"I was about to ___ the same thing!",
+"say",
+"said",
+"saying",
+"about to + toza",
+"I was about to say the same thing!",
+"Aytmoqchi edim!"
+]
+],
+"box": [
+[
+"Qo'ng'iroq qilmoqchi edim (unutdim)",
+0,
+"reja bo'lmadi",
+"was going to",
+[
+"was going to",
+"am going to",
+"will"
+]
+],
+[
+"U yordam berishini aytgan edi",
+0,
+"o'tmish va'da",
+"would",
+[
+"would",
+"will",
+"is going"
+]
+],
+[
+"Ketay deb turganimda…",
+0,
+"qilay deb turgan",
+"was about to",
+[
+"was about to",
+"was going about",
+"am about to"
+]
+],
+[
+"Dengizga bormoqchi edik",
+0,
+"reja bo'lmadi",
+"were going to",
+[
+"were going to",
+"was going to",
+"are going to"
+]
+],
+[
+"Kechikishini bilardim",
+0,
+"o'tmish taxmin",
+"would",
+[
+"would",
+"will",
+"is"
+]
+],
+[
+"Mashhur bo'lishi kerak edi (taqdir)",
+0,
+"taqdir",
+"was to",
+[
+"was to",
+"was about",
+"is to"
+]
+],
+[
+"Film boshlanay deb turardi",
+0,
+"qilay deb turgan",
+"was about to",
+[
+"was about to",
+"was to about",
+"is about to"
+]
+],
+[
+"Londonda yashayman deb o'ylamagandim",
+0,
+"o'tmish taxmin",
+"would",
+[
+"would",
+"will",
+"am going"
+]
+],
+[
+"Beshda uchrashishimiz kerak edi",
+0,
+"reja",
+"were to",
+[
+"were to",
+"were about",
+"are to"
+]
+],
+[
+"Aytmoqchi edi, lekin aytmadi",
+0,
+"reja bo'lmadi",
+"was going to",
+[
+"was going to",
+"is going to",
+"will"
+]
+],
+[
+"Men ham aynan shuni aytmoqchi edim!",
+0,
+"qilay deb turgan",
+"was about to",
+[
+"was about to",
+"am about to",
+"was to about"
+]
+],
+[
+"Qaytib kelishga va'da berishgan edi",
+0,
+"o'tmish va'da",
+"would",
+[
+"would",
+"will",
+"are going"
+]
+],
+[
+"Yangi mashina olmoqchi edim (pul yetmadi)",
+0,
+"reja bo'lmadi",
+"was going to",
+[
+"was going to",
+"am going to",
+"will"
+]
+],
+[
+"Bu uning so'nggi kitobi bo'lishi kerak edi",
+0,
+"taqdir",
+"was to",
+[
+"was to",
+"was about",
+"would to"
+]
+],
+[
+"Yomg'ir yog'ay deb turardi",
+0,
+"qilay deb turgan",
+"was about to",
+[
+"was about to",
+"is about to",
+"was to about"
+]
+],
+[
+"Hammasi yaxshi bo'lishiga ishonardim",
+0,
+"o'tmish taxmin",
+"would",
+[
+"would",
+"will",
+"is going"
+]
+],
+[
+"Ular uylanmoqchi edi (lekin ajrashdi)",
+0,
+"reja bo'lmadi",
+"were going to",
+[
+"were going to",
+"are going to",
+"was going to"
+]
+],
+[
+"Prezident ertasi kuni kelishi kerak edi (rasmiy)",
+0,
+"rasmiy reja",
+"was to",
+[
+"was to",
+"was about",
+"is to"
+]
+],
+[
+"U meni kutishini aytgandi",
+0,
+"o'tmish va'da",
+"would",
+[
+"would",
+"will",
+"is"
+]
+],
+[
+"Eshikni ochay deb turganimda…",
+0,
+"qilay deb turgan",
+"was about to",
+[
+"was about to",
+"was going about",
+"am about to"
+]
+]
+]
 }
 ]
 }
