@@ -25388,6 +25388,540 @@
 ]
 ]
 ]
+},
+{
+"id": "en-b2-8",
+"lv": "B2",
+"o": 8,
+"t": "Grammatika: must have, can't have, might have",
+"s": "O'tmish haqida xulosa: «U uxlab qolgan bo'lsa kerak», «U buni ko'rgan bo'lishi mumkin emas», «Balki adashgandir»",
+"rule": [
+[
+"b",
+"o'tmish: deyarli aniq",
+"must have + V3",
+"He must have forgotten."
+],
+[
+"r",
+"o'tmish: bo'lishi mumkin emas",
+"can't have / couldn't have + V3",
+"She can't have seen it."
+],
+[
+"y",
+"o'tmish: balki",
+"might have / may have / could have + V3",
+"They might have got lost."
+],
+[
+"g",
+"hozir: must be / can't be",
+"B1 darsini eslang",
+"He must be tired."
+]
+],
+"rnote": "O'zbekcha «-gan bo'lsa kerak» = must have + V3. «-gan bo'lishi mumkin emas» = can't have + V3",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "🕵️",
+"t": "He must have…"
+},
+"say": "Salom! Ali uchrashuvga kelmadi. Lola detektiv kabi o'ylayapti: «U unutgan bo'lsa kerak. Yoki uxlab qolgandir. Lekin u kasal bo'lishi mumkin emas, kecha sog' edi». O'tmish haqida mantiqiy xulosa — bu B1 dagi **must be, can't be** ning o'tmishdagi shakli: **must have done**."
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"unutgan [bo'lsa kerak]",
+"deyarli aniq (90%)",
+"b"
+],
+"b": [
+"He [must have forgotten].",
+"must have + V3",
+"b"
+]
+},
+"say": "Deyarli aniq xulosa — **must have + V3**: **He must have forgotten** — u unutgan bo'lsa kerak. **The ground is wet. It must have rained** — yer ho'l, yomg'ir yog'gan bo'lsa kerak. Dalil bor, ishonchimiz katta.",
+"ask": {
+"q": "Eshik ochiq, hech kim yo'q: «Ular ketib qolgan bo'lsa kerak»",
+"o": [
+"They must have left.",
+"They must left.",
+"They must have leave."
+],
+"ok": "Barakalla! must have left.",
+"no": "must have + V3: must have left."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"ko'rgan [bo'lishi mumkin emas]",
+"imkonsiz",
+"r"
+],
+"b": [
+"She [can't have seen] it.",
+"can't have + V3",
+"r"
+]
+},
+"say": "Imkonsiz xulosa — **can't have / couldn't have + V3**: **She can't have seen it, she was in London** — u buni ko'rgan bo'lishi mumkin emas, u Londonda edi. **He couldn't have stolen it** — u o'g'irlagan bo'lishi mumkin emas. Diqqat: «mustn't have» — xato!",
+"ask": {
+"q": "«U imtihondan yiqilgan bo'lishi mumkin emas — u juda aqlli»?",
+"o": [
+"He can't have failed — he's very clever.",
+"He mustn't have failed — he's very clever.",
+"He can't failed — he's very clever."
+],
+"ok": "Zo'r! can't have failed.",
+"no": "Imkonsiz — can't have + V3."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"adashgan[dir], balki",
+"ehtimol (50%)",
+"y"
+],
+"b": [
+"They [might have got] lost.",
+"might/may/could have + V3",
+"y"
+]
+},
+"say": "Balki, ehtimol — **might have, may have, could have + V3**: **They might have got lost** — balki ular adashgandir. **She may have missed the bus** — u avtobusdan qolgan bo'lishi mumkin. Ishonch yo'q, faqat taxmin.",
+"ask": {
+"q": "«Balki u qo'ng'iroq qilgandir, telefonim o'chiq edi»?",
+"o": [
+"He might have called — my phone was off.",
+"He might called — my phone was off.",
+"He must have call — my phone was off."
+],
+"ok": "Ajoyib! might have called.",
+"no": "Balki — might have + V3: might have called."
+}
+},
+{
+"v": {
+"k": "boxes",
+"b": [
+[
+"b",
+"💯",
+"must have",
+"deyarli aniq"
+],
+[
+"y",
+"🤷",
+"might have",
+"balki"
+],
+[
+"r",
+"🚫",
+"can't have",
+"imkonsiz"
+]
+],
+"fly": [
+"U Londonda edi",
+"r",
+"can't have"
+]
+},
+"say": "Ishonch shkalasi: **must have** — 90%, dalil kuchli. **might/may/could have** — 50%, balki. **can't/couldn't have** — 0%, imkonsiz. Detektiv kabi dalilga qarang va to'g'ri qutini tanlang!",
+"ask": {
+"q": "U hamma narsani biladi — «U buni o'qigan bo'lsa kerak»",
+"o": [
+"She must have read it.",
+"She can't have read it.",
+"She must have readed it."
+],
+"ok": "Qoyil! Dalil kuchli — must have read.",
+"no": "Deyarli aniq — must have read."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: o'tmish xulosasi — **modal + have + V3**. Deyarli aniq — **must have**. Balki — **might / may / could have**. Imkonsiz — **can't / couldn't have**. Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+990801,
+"He must have forgotten.",
+"U unutgan bo'lsa kerak.",
+"🤔",
+"must have + V3",
+[
+"He must forgot.",
+"He must have forget."
+]
+],
+[
+990802,
+"She can't have seen it.",
+"U buni ko'rgan bo'lishi mumkin emas.",
+"🙈",
+"can't have + V3",
+[
+"She mustn't have seen it.",
+"She can't have saw it."
+]
+],
+[
+990803,
+"They might have got lost.",
+"Balki ular adashgandir.",
+"🗺️",
+"might have + V3",
+[
+"They might got lost.",
+"They might have get lost."
+]
+],
+[
+990804,
+"It must have rained.",
+"Yomg'ir yog'gan bo'lsa kerak.",
+"🌧️",
+"must have rained",
+[
+"It must rained.",
+"It must have rain."
+]
+],
+[
+990805,
+"She may have missed the bus.",
+"U avtobusdan qolgan bo'lishi mumkin.",
+"🚌",
+"may have missed",
+[
+"She may missed the bus.",
+"She may have miss the bus."
+]
+],
+[
+990806,
+"He couldn't have stolen it.",
+"U buni o'g'irlagan bo'lishi mumkin emas.",
+"🚫",
+"couldn't have + V3",
+[
+"He couldn't stole it.",
+"He mustn't have stolen it."
+]
+],
+[
+990807,
+"They must have left.",
+"Ular ketib qolgan bo'lsa kerak.",
+"🚪",
+"must have left",
+[
+"They must left.",
+"They must have leave."
+]
+],
+[
+990808,
+"He might have called.",
+"Balki u qo'ng'iroq qilgandir.",
+"📞",
+"might have called",
+[
+"He might called.",
+"He might have call."
+]
+],
+[
+990809,
+"You must have been tired.",
+"Charchagan bo'lsang kerak.",
+"😴",
+"must have been",
+[
+"You must be tired yesterday.",
+"You must have be tired."
+]
+],
+[
+990810,
+"He can't have failed.",
+"U yiqilgan bo'lishi mumkin emas.",
+"🎓",
+"can't have failed",
+[
+"He mustn't have failed.",
+"He can't failed."
+]
+],
+[
+990811,
+"I could have left my keys at work.",
+"Kalitlarimni ishda qoldirgan bo'lishim mumkin.",
+"🔑",
+"could have + V3",
+[
+"I could left my keys at work.",
+"I could have leave my keys at work."
+]
+],
+[
+990812,
+"She must have been very happy.",
+"U juda xursand bo'lgan bo'lsa kerak.",
+"😊",
+"must have been",
+[
+"She must was very happy.",
+"She must have be very happy."
+]
+]
+],
+"q": [
+[
+"He must have ___.",
+"forgotten",
+"forgot",
+"forget",
+"must have + V3",
+"He must have forgotten.",
+"Unutgan bo'lsa kerak."
+],
+[
+"She ___ have seen it. (imkonsiz)",
+"can't",
+"mustn't",
+"might",
+"imkonsiz → can't",
+"She can't have seen it.",
+"Ko'rgan bo'lishi mumkin emas."
+],
+[
+"They might have ___ lost.",
+"got",
+"get",
+"getting",
+"might have + V3",
+"They might have got lost.",
+"Adashgandir."
+],
+[
+"It ___ have rained. (deyarli aniq)",
+"must",
+"can't",
+"might not",
+"aniq → must",
+"It must have rained.",
+"Yog'gan bo'lsa kerak."
+],
+[
+"She may have ___ the bus.",
+"missed",
+"miss",
+"missing",
+"may have + V3",
+"She may have missed the bus.",
+"Qolgan bo'lishi mumkin."
+],
+[
+"He ___ have stolen it. (imkonsiz)",
+"couldn't",
+"mustn't",
+"may",
+"imkonsiz",
+"He couldn't have stolen it.",
+"O'g'irlagan bo'lishi mumkin emas."
+],
+[
+"He might have ___.",
+"called",
+"call",
+"calls",
+"might have + V3",
+"He might have called.",
+"Qo'ng'iroq qilgandir."
+],
+[
+"You must have ___ tired.",
+"been",
+"be",
+"being",
+"must have been",
+"You must have been tired.",
+"Charchagan bo'lsang kerak."
+],
+[
+"I could have ___ my keys at work.",
+"left",
+"leave",
+"leaving",
+"could have + V3",
+"I could have left my keys at work.",
+"Qoldirgan bo'lishim mumkin."
+],
+[
+"He ___ have failed — he's clever.",
+"can't",
+"mustn't",
+"must",
+"imkonsiz",
+"He can't have failed.",
+"Yiqilgan bo'lishi mumkin emas."
+]
+],
+"bins": [
+[
+"b",
+"💯",
+"must have (aniq)"
+],
+[
+"y",
+"🤷",
+"might have (balki)"
+],
+[
+"r",
+"🚫",
+"can't have (imkonsiz)"
+]
+],
+"box": [
+[
+"Yer ho'l — yomg'ir yog'gan bo'lsa kerak",
+0,
+"dalil kuchli",
+"must have"
+],
+[
+"Balki adashgandir",
+1,
+"taxmin",
+"might have"
+],
+[
+"U Londonda edi — ko'rgan bo'lishi mumkin emas",
+2,
+"imkonsiz",
+"can't have"
+],
+[
+"Chiroq o'chiq — uxlab qolgan bo'lsa kerak",
+0,
+"dalil",
+"must have"
+],
+[
+"Balki avtobusdan qolgandir",
+1,
+"taxmin",
+"may have"
+],
+[
+"U juda aqlli — yiqilgan bo'lishi mumkin emas",
+2,
+"imkonsiz",
+"can't have"
+],
+[
+"Hamma narsani biladi — o'qigan bo'lsa kerak",
+0,
+"dalil",
+"must have"
+],
+[
+"Balki qo'ng'iroq qilgandir",
+1,
+"taxmin",
+"might have"
+],
+[
+"U uyda edi — o'g'irlagan bo'lishi mumkin emas",
+2,
+"imkonsiz",
+"couldn't have"
+],
+[
+"Kulyapti — xursand bo'lgan bo'lsa kerak",
+0,
+"dalil",
+"must have been"
+],
+[
+"Kalitni ishda qoldirgan bo'lishim mumkin",
+1,
+"taxmin",
+"could have"
+],
+[
+"U 5 yoshda edi — eslab qolishi mumkin emas",
+2,
+"imkonsiz",
+"can't have"
+],
+[
+"Eshik ochiq — ketib qolishgan bo'lsa kerak",
+0,
+"dalil",
+"must have"
+],
+[
+"Balki unutgandir",
+1,
+"taxmin",
+"might have"
+],
+[
+"U yerda yo'q edi — gapirgan bo'lishi mumkin emas",
+2,
+"imkonsiz",
+"can't have"
+],
+[
+"Ko'zlari qizil — yig'lagan bo'lsa kerak",
+0,
+"dalil",
+"must have"
+],
+[
+"Balki xatoni ko'rmagandir",
+1,
+"taxmin",
+"may not have"
+],
+[
+"Hali ochilmagan — o'qigan bo'lishi mumkin emas",
+2,
+"imkonsiz",
+"can't have"
+],
+[
+"Charchagan — kun bo'yi ishlagan bo'lsa kerak",
+0,
+"dalil",
+"must have"
+],
+[
+"Balki tirbandlikka tushgandir",
+1,
+"taxmin",
+"might have"
+]
+]
 }
 ]
 }
