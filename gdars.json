@@ -16086,6 +16086,536 @@
 "'ll"
 ]
 ]
+},
+{
+"id": "en-b1-8",
+"lv": "B1",
+"o": 8,
+"t": "Grammatika: If I had money, I would buy…",
+"s": "2-shart gap (xayoliy): «Pulim bo'lganida, mashina olardim», «Sening o'rningda bo'lsam…»",
+"rule": [
+[
+"b",
+"If + o'tgan zamon (ma'no — hozir!)",
+"If I had…",
+"If I had money…"
+],
+[
+"r",
+"…, would + fe'l",
+"…I would buy a car.",
+"…she would travel."
+],
+[
+"y",
+"be → hamma uchun were",
+"If I were you…",
+"If I were rich…"
+],
+[
+"g",
+"1-shart: real · 2-shart: xayol",
+"If it rains (mumkin) · If I won (orzu)",
+""
+]
+],
+"rnote": "O'tgan zamon shakli, lekin ma'no hozirgi xayol: If I knew = bilganimda (hozir bilmayman)",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "💭",
+"t": "If I were rich…"
+},
+"say": "Salom! Ali orzu qilyapti: «Agar pulim ko'p bo'lganida, butun dunyoni aylanardim. Agar uchishni bilganimda…» Bu — real emas, xayol, orzu. O'tgan darsda real shartni o'rgandik. Endi xayoliy shart — **2-shart gap**. Ruschadagi **если бы** bilan bir xil mantiq!"
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"pulim bo'l[ganida], olar[dim]",
+"o'zbekcha: -ganida, -ardim",
+"b"
+],
+"b": [
+"If I [had] money, I [would] buy…",
+"If + o'tgan, would + fe'l",
+"r"
+]
+},
+"say": "Tuzilishi: **If + o'tgan zamon, would + fe'l**: **If I had money, I would buy a car** — pulim bo'lganida, mashina olardim. Hozir pulim yo'q — bu xayol. Fe'l o'tgan shaklda (**had**), lekin ma'no — hozir!",
+"ask": {
+"q": "«Vaqtim bo'lganida, ko'proq o'qirdim»?",
+"o": [
+"If I had more time, I would read more.",
+"If I have more time, I would read more.",
+"If I had more time, I will read more."
+],
+"ok": "Barakalla! If + had, would + read.",
+"no": "Xayol — If I had…, I would read."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"If I [were] you…",
+"sening o'rningda bo'lsam…",
+"y"
+],
+"b": [
+"If she [were] here…",
+"u shu yerda bo'lganida…",
+"y"
+]
+},
+"say": "Maxsus qoida: **be** — hamma uchun **were**: **If I were you, I would call her** — sening o'rningda bo'lsam, unga qo'ng'iroq qilardim. **If I were rich…** — boy bo'lganimda… **If he were here…**. Maslahat berishning eng mashhur usuli: **If I were you…**!",
+"ask": {
+"q": "«Sening o'rningda bo'lsam, kutardim»?",
+"o": [
+"If I were you, I would wait.",
+"If I was you, I will wait.",
+"If I am you, I would wait."
+],
+"ok": "Zo'r! If I were you, I would…",
+"no": "If I were you, I would wait."
+}
+},
+{
+"v": {
+"k": "boxes",
+"b": [
+[
+"b",
+"✅",
+"1: If + hozirgi, will",
+"real"
+],
+[
+"y",
+"💭",
+"2: If + o'tgan, would",
+"xayol"
+]
+],
+"fly": [
+"If I won the lottery",
+"y",
+"xayol"
+]
+},
+"say": "Ikki shart: bo'lishi mumkin — **If it rains, I will stay** (1). Orzu, xayol, hozirgi haqiqatga zid — **If I won the lottery, I would buy a house** (2). Savol bering: real imkon bormi? Ha — 1, yo'q yoki juda kam — 2.",
+"ask": {
+"q": "Xayol: «Qush bo'lganimda, uchardim»",
+"o": [
+"If I were a bird, I would fly.",
+"If I am a bird, I will fly.",
+"If I would be a bird, I flew."
+],
+"ok": "Ajoyib! Xayol — were, would.",
+"no": "Xayol — If I were a bird, I would fly."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"What [would] you do if…?",
+"…sa, nima qilarding?",
+"g"
+],
+[
+"I'd = I [would]",
+"qisqa shakl",
+"g"
+],
+[
+"I [wouldn't] do that.",
+"men bunday qilmasdim",
+"r"
+]
+]
+},
+"say": "Savol: **What would you do if you won a million?** — million yutsang, nima qilarding? Qisqa shakl: **I'd travel** — sayohat qilardim. Inkor — **wouldn't**: **I wouldn't do that** — men bunday qilmasdim.",
+"ask": {
+"q": "«Million yutsang, nima qilarding?»",
+"o": [
+"What would you do if you won a million?",
+"What will you do if you won a million?",
+"What would you do if you will win a million?"
+],
+"ok": "Qoyil! would + won.",
+"no": "What would you do if you won…?"
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: xayol, orzu — **If + o'tgan, would + fe'l**: If I had money, I would buy. **be → were**: If I were you. Real — 1-shart (will), xayol — 2-shart (would). Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+980801,
+"If I had money, I would buy a car.",
+"Pulim bo'lganida, mashina olardim.",
+"🚗",
+"If + had, would",
+[
+"If I have money, I would buy a car.",
+"If I had money, I will buy a car."
+]
+],
+[
+980802,
+"If I were you, I would call her.",
+"Sening o'rningda bo'lsam, unga qo'ng'iroq qilardim.",
+"📞",
+"If I were you",
+[
+"If I was you, I will call her.",
+"If I am you, I would call her."
+]
+],
+[
+980803,
+"If I were rich, I would travel.",
+"Boy bo'lganimda sayohat qilardim.",
+"✈️",
+"be → were",
+[
+"If I am rich, I would travel.",
+"If I were rich, I travel would."
+]
+],
+[
+980804,
+"What would you do if you won a million?",
+"Million yutsang, nima qilarding?",
+"💰",
+"would + won",
+[
+"What will you do if you won a million?",
+"What would you do if you will win a million?"
+]
+],
+[
+980805,
+"If I knew the answer, I would tell you.",
+"Javobni bilganimda, aytardim.",
+"🤷",
+"If + knew",
+[
+"If I know the answer, I would tell you.",
+"If I knew the answer, I will tell you."
+]
+],
+[
+980806,
+"I wouldn't do that.",
+"Men bunday qilmasdim.",
+"🙅",
+"inkor → wouldn't",
+[
+"I won't did that.",
+"I wouldn't did that."
+]
+],
+[
+980807,
+"If I were a bird, I would fly.",
+"Qush bo'lganimda, uchardim.",
+"🐦",
+"xayol",
+[
+"If I am a bird, I will fly.",
+"If I would be a bird, I flew."
+]
+],
+[
+980808,
+"She would be happy if he called.",
+"U qo'ng'iroq qilganida, u xursand bo'lardi.",
+"😊",
+"would + if called",
+[
+"She will be happy if he called.",
+"She would be happy if he will call."
+]
+],
+[
+980809,
+"If we lived in London, we would speak English.",
+"Londonda yashaganimizda, inglizcha gapirardik.",
+"🇬🇧",
+"If + lived",
+[
+"If we live in London, we would speak English.",
+"If we lived in London, we will speak English."
+]
+],
+[
+980810,
+"I'd help you if I could.",
+"Qo'limdan kelganida, yordam berardim.",
+"🤝",
+"could = o'tgan can",
+[
+"I'll help you if I could.",
+"I'd help you if I can would."
+]
+],
+[
+980811,
+"If he worked harder, he would earn more.",
+"Ko'proq ishlaganida, ko'proq topardi.",
+"💼",
+"If + worked",
+[
+"If he works harder, he would earn more.",
+"If he worked harder, he will earn more."
+]
+],
+[
+980812,
+"If it weren't so cold, we would go out.",
+"Bunchalik sovuq bo'lmaganida, chiqardik.",
+"🥶",
+"weren't",
+[
+"If it isn't so cold, we would go out.",
+"If it weren't so cold, we will go out."
+]
+]
+],
+"q": [
+[
+"If I ___ money, I would buy a car.",
+"had",
+"have",
+"would have",
+"If + o'tgan",
+"If I had money, I would buy a car.",
+"Pulim bo'lganida."
+],
+[
+"If I were you, I ___ call her.",
+"would",
+"will",
+"am",
+"natija → would",
+"If I were you, I would call her.",
+"Qo'ng'iroq qilardim."
+],
+[
+"If I ___ rich, I would travel.",
+"were",
+"am",
+"will be",
+"be → were",
+"If I were rich, I would travel.",
+"Boy bo'lganimda."
+],
+[
+"What would you do if you ___ a million?",
+"won",
+"win",
+"will win",
+"If + o'tgan",
+"What would you do if you won a million?",
+"Yutsang."
+],
+[
+"If I ___ the answer, I would tell you.",
+"knew",
+"know",
+"would know",
+"If + o'tgan",
+"If I knew the answer, I would tell you.",
+"Bilganimda."
+],
+[
+"I ___ do that.",
+"wouldn't",
+"won't did",
+"didn't would",
+"inkor → wouldn't",
+"I wouldn't do that.",
+"Qilmasdim."
+],
+[
+"If I were a bird, I ___ fly.",
+"would",
+"will",
+"can will",
+"natija → would",
+"If I were a bird, I would fly.",
+"Uchardim."
+],
+[
+"She would be happy if he ___.",
+"called",
+"calls",
+"will call",
+"If + o'tgan",
+"She would be happy if he called.",
+"Qo'ng'iroq qilganida."
+],
+[
+"I'd help you if I ___.",
+"could",
+"can",
+"will can",
+"can → could",
+"I'd help you if I could.",
+"Qo'limdan kelganida."
+],
+[
+"If it ___ so cold, we would go out.",
+"weren't",
+"isn't",
+"won't be",
+"be → weren't",
+"If it weren't so cold, we would go out.",
+"Sovuq bo'lmaganida."
+]
+],
+"bins": [
+[
+"b",
+"✅",
+"1-shart (real): will"
+],
+[
+"y",
+"💭",
+"2-shart (xayol): would"
+]
+],
+"box": [
+[
+"Ertaga yomg'ir yog'sa…",
+0,
+"mumkin",
+"will"
+],
+[
+"Lotereya yutganimda…",
+1,
+"orzu",
+"would"
+],
+[
+"Imtihondan o'tsam…",
+0,
+"mumkin",
+"will"
+],
+[
+"Qush bo'lganimda…",
+1,
+"xayol",
+"would"
+],
+[
+"Vaqting bo'lsa, kel",
+0,
+"mumkin",
+"real"
+],
+[
+"Sening o'rningda bo'lsam…",
+1,
+"xayol",
+"would"
+],
+[
+"Avtobus kechiksa…",
+0,
+"mumkin",
+"will"
+],
+[
+"Prezident bo'lganimda…",
+1,
+"xayol",
+"would"
+],
+[
+"Charchasang, dam ol",
+0,
+"mumkin",
+"real"
+],
+[
+"Uchishni bilganimda…",
+1,
+"xayol",
+"would"
+],
+[
+"U kelsa, aytaman",
+0,
+"mumkin",
+"will"
+],
+[
+"Londonda yashaganimda…",
+1,
+"hozir yashamayman",
+"would"
+],
+[
+"Pul topsam, olaman",
+0,
+"mumkin",
+"will"
+],
+[
+"Million dollarim bo'lganida…",
+1,
+"orzu",
+"would"
+],
+[
+"Shoshilmasang, kechikasan",
+0,
+"mumkin",
+"will"
+],
+[
+"Ko'rinmas bo'lganimda…",
+1,
+"xayol",
+"would"
+],
+[
+"Do'kon ochiq bo'lsa…",
+0,
+"mumkin",
+"will"
+],
+[
+"Javobni bilganimda (bilmayman)…",
+1,
+"xayol",
+"would"
+],
+[
+"Kerak bo'lsa, qo'ng'iroq qil",
+0,
+"mumkin",
+"real"
+],
+[
+"Yoshroq bo'lganimda…",
+1,
+"xayol",
+"would"
+]
+]
 }
 ]
 }
