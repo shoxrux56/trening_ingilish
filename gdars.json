@@ -8488,6 +8488,547 @@
 ]
 ]
 ]
+},
+{
+"id": "en-a2-7",
+"lv": "A2",
+"o": 7,
+"t": "Grammatika: I am going to…",
+"s": "Reja va niyat: «…moqchiman», «Ertaga onamga borishni rejalashtirganman», «Yomg'ir yog'adi (ko'rinib turibdi)»",
+"rule": [
+[
+"b",
+"I + am going to + fe'l",
+"I'm going to study.",
+"I'm going to buy a car."
+],
+[
+"r",
+"he · she · it + is going to",
+"She's going to travel.",
+"It's going to rain."
+],
+[
+"y",
+"you · we · they + are going to",
+"We're going to move.",
+"They're going to marry."
+],
+[
+"g",
+"inkor / savol",
+"not going to · Are you going to…?",
+"Are you going to come?"
+]
+],
+"rnote": "going to = oldindan qaror qilingan reja yoki ko'rinib turgan kelajak (bulutlar → yomg'ir yog'adi)",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "🗓️",
+"t": "My plans"
+},
+"say": "Salom! Lola yangi yil rejalarini yozyapti: «Ingliz tilini o'rganmoqchiman. Yozda Turkiyaga bormoqchimiz. Akam uylanmoqchi». O'zbekchadagi **-moqchi** ga eng yaqin narsa — **going to**. Rejalar haqida gapirishning eng tabiiy usuli!"
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"o'qi[moqchiman]",
+"o'zbekcha: -moqchi",
+"b"
+],
+"b": [
+"I'm [going to] study",
+"inglizcha: am going to + fe'l",
+"r"
+]
+},
+"say": "Tuzilishi: **am/is/are + going to + fe'l**: **I'm going to study English** — ingliz tilini o'rganmoqchiman. **We're going to visit Samarkand** — Samarqandga bormoqchimiz. Fe'l doim toza: **going to buy**, **going to work**.",
+"ask": {
+"q": "«Mashina sotib olmoqchiman»?",
+"o": [
+"I'm going to buy a car.",
+"I going to buy a car.",
+"I'm going to bought a car."
+],
+"ok": "Barakalla! am going to buy.",
+"no": "I'm going to + toza fe'l: buy."
+}
+},
+{
+"v": {
+"k": "boxes",
+"b": [
+[
+"b",
+"🙋",
+"am going to",
+"I"
+],
+[
+"r",
+"👤",
+"is going to",
+"he, she, it"
+],
+[
+"y",
+"👥",
+"are going to",
+"you, we, they"
+]
+],
+"fly": [
+"[my brother]",
+"r",
+"is"
+]
+},
+"say": "Yana o'sha eski do'stlarimiz: **I — am**, **he, she, it — is**, **you, we, they — are**. **My brother is going to get married** — akam uylanmoqchi. **They are going to move** — ular ko'chmoqchi.",
+"ask": {
+"q": "My sister ___ going to study in London.",
+"o": [
+"is",
+"are",
+"am"
+],
+"ok": "Zo'r! sister = she → is.",
+"no": "Opam = she → is going to."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"☁️☁️ Look at the clouds!",
+"bulutlarga qara",
+"b"
+],
+"b": [
+"It's [going to] rain.",
+"yomg'ir yog'adi (ko'rinib turibdi)",
+"r"
+]
+},
+"say": "Ikkinchi ishlatilishi: kelajak ko'rinib turibdi. Bulutlar qora — **It's going to rain** — yomg'ir yog'adi. Bola yiqilay deb turibdi — **He's going to fall!** — yiqiladi! Belgilar bor — **going to**.",
+"ask": {
+"q": "Osmon qop-qora: «Yomg'ir yog'adi»",
+"o": [
+"It's going to rain.",
+"It going to rain.",
+"It's going to rains."
+],
+"ok": "Ajoyib! Belgilar bor — It's going to rain.",
+"no": "It's going to + rain."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"I'm [not] going to wait.",
+"kutmoqchi emasman",
+"r"
+],
+[
+"[Are] you going to come?",
+"kelmoqchimisan?",
+"g"
+],
+[
+"What [are] you going to do?",
+"nima qilmoqchisan?",
+"g"
+]
+]
+},
+"say": "Inkor — **not**: **I'm not going to wait** — kutmoqchi emasman. Savol — **am/is/are** oldinga: **Are you going to come?** — kelmoqchimisan? **What are you going to do tomorrow?** — ertaga nima qilmoqchisan?",
+"ask": {
+"q": "«Ertaga nima qilmoqchisan?»",
+"o": [
+"What are you going to do tomorrow?",
+"What you are going to do tomorrow?",
+"What do you going to do tomorrow?"
+],
+"ok": "Qoyil! are oldinga.",
+"no": "What are you going to do tomorrow?"
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: reja, niyat — **am/is/are + going to + fe'l**: I'm going to study. Ko'rinib turgan kelajak — **It's going to rain**. Inkor — **not going to**, savol — **Are you going to…?** Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+970701,
+"I'm going to study English.",
+"Ingliz tilini o'rganmoqchiman.",
+"📘",
+"I → am going to",
+[
+"I going to study English.",
+"I'm going to studying English."
+]
+],
+[
+970702,
+"We're going to visit Samarkand.",
+"Samarqandga bormoqchimiz.",
+"🕌",
+"we → are going to",
+[
+"We is going to visit Samarkand.",
+"We going to visit Samarkand."
+]
+],
+[
+970703,
+"It's going to rain.",
+"Yomg'ir yog'adi.",
+"🌧️",
+"belgilar → going to",
+[
+"It going to rain.",
+"It's going to rains."
+]
+],
+[
+970704,
+"My brother is going to get married.",
+"Akam uylanmoqchi.",
+"💍",
+"he → is going to",
+[
+"My brother are going to get married.",
+"My brother going to get married."
+]
+],
+[
+970705,
+"I'm not going to wait.",
+"Kutmoqchi emasman.",
+"🙅",
+"inkor → not",
+[
+"I'm no going to wait.",
+"I don't going to wait."
+]
+],
+[
+970706,
+"Are you going to come?",
+"Kelmoqchimisan?",
+"❓",
+"savol → Are you",
+[
+"You are going to come?",
+"Do you going to come?"
+]
+],
+[
+970707,
+"She's going to buy a dress.",
+"U ko'ylak sotib olmoqchi.",
+"👗",
+"she → is going to",
+[
+"She's going to bought a dress.",
+"She going to buy a dress."
+]
+],
+[
+970708,
+"They are going to move.",
+"Ular ko'chmoqchi.",
+"📦",
+"they → are going to",
+[
+"They is going to move.",
+"They are going to moving."
+]
+],
+[
+970709,
+"What are you going to do?",
+"Nima qilmoqchisan?",
+"🤔",
+"What + are + you",
+[
+"What you are going to do?",
+"What do you going to do?"
+]
+],
+[
+970710,
+"Be careful! You're going to fall!",
+"Ehtiyot bo'l! Yiqilasan!",
+"⚠️",
+"ko'rinib turibdi",
+[
+"Be careful! You going to fall!",
+"Be careful! You're going to falls!"
+]
+],
+[
+970711,
+"I'm going to call her tonight.",
+"Bugun kechqurun unga qo'ng'iroq qilmoqchiman.",
+"📞",
+"reja → going to",
+[
+"I'm going to called her tonight.",
+"I going to call her tonight."
+]
+],
+[
+970712,
+"He isn't going to help us.",
+"U bizga yordam bermoqchi emas.",
+"🚫",
+"inkor → isn't going to",
+[
+"He not going to help us.",
+"He doesn't going to help us."
+]
+]
+],
+"q": [
+[
+"I'm going to ___ English.",
+"study",
+"studying",
+"studied",
+"going to + toza",
+"I'm going to study English.",
+"O'rganmoqchiman."
+],
+[
+"We ___ going to visit Samarkand.",
+"are",
+"is",
+"am",
+"we → are",
+"We are going to visit Samarkand.",
+"Bormoqchimiz."
+],
+[
+"It's going to ___.",
+"rain",
+"rains",
+"raining",
+"going to + toza",
+"It's going to rain.",
+"Yomg'ir yog'adi."
+],
+[
+"My brother ___ going to get married.",
+"is",
+"are",
+"am",
+"he → is",
+"My brother is going to get married.",
+"Akam uylanmoqchi."
+],
+[
+"I'm ___ going to wait.",
+"not",
+"no",
+"don't",
+"inkor → not",
+"I'm not going to wait.",
+"Kutmoqchi emasman."
+],
+[
+"___ you going to come?",
+"Are",
+"Do",
+"Is",
+"savol → Are",
+"Are you going to come?",
+"Kelmoqchimisan?"
+],
+[
+"She's going to ___ a dress.",
+"buy",
+"bought",
+"buying",
+"going to + toza",
+"She's going to buy a dress.",
+"Ko'ylak olmoqchi."
+],
+[
+"They ___ going to move.",
+"are",
+"is",
+"am",
+"they → are",
+"They are going to move.",
+"Ko'chmoqchi."
+],
+[
+"What are you going ___ do?",
+"to",
+"for",
+"—",
+"going to",
+"What are you going to do?",
+"Nima qilmoqchisan?"
+],
+[
+"He ___ going to help us.",
+"isn't",
+"doesn't",
+"aren't",
+"he → isn't",
+"He isn't going to help us.",
+"Yordam bermoqchi emas."
+]
+],
+"bins": [
+[
+"b",
+"🙋",
+"am going to"
+],
+[
+"r",
+"👤",
+"is going to"
+],
+[
+"y",
+"👥",
+"are going to"
+]
+],
+"box": [
+[
+"I … study",
+0,
+"o'qimoqchiman",
+"I → am"
+],
+[
+"she … travel",
+1,
+"sayohat qilmoqchi",
+"she → is"
+],
+[
+"we … move",
+2,
+"ko'chmoqchimiz",
+"we → are"
+],
+[
+"it … rain",
+1,
+"yog'adi",
+"it → is"
+],
+[
+"they … marry",
+2,
+"turmush qurmoqchi",
+"they → are"
+],
+[
+"I … call her",
+0,
+"qo'ng'iroq qilmoqchiman",
+"I → am"
+],
+[
+"my brother … buy a car",
+1,
+"akam",
+"= he"
+],
+[
+"you … fall!",
+2,
+"yiqilasan",
+"you → are"
+],
+[
+"my parents … visit us",
+2,
+"ota-onam",
+"= they"
+],
+[
+"I … cook plov",
+0,
+"palov pishirmoqchiman",
+"I → am"
+],
+[
+"Lola … learn French",
+1,
+"Lola",
+"= she"
+],
+[
+"Ali and I … play",
+2,
+"Ali va men",
+"= we"
+],
+[
+"the baby … cry",
+1,
+"chaqaloq",
+"= it"
+],
+[
+"I … sleep early",
+0,
+"erta uxlamoqchiman",
+"I → am"
+],
+[
+"the students … pass",
+2,
+"talabalar",
+"= they"
+],
+[
+"he … win",
+1,
+"yutadi",
+"he → is"
+],
+[
+"I … not wait",
+0,
+"kutmoqchi emasman",
+"I → am"
+],
+[
+"my friends … come",
+2,
+"do'stlarim",
+"= they"
+],
+[
+"the shop … close",
+1,
+"do'kon",
+"= it"
+],
+[
+"you … be late",
+2,
+"kechikasan",
+"you → are"
+]
+]
 }
 ]
 }
