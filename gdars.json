@@ -10861,7 +10861,7 @@
 "o": [
 "I don't have much time.",
 "I don't have many time.",
-"I don't have many times money."
+"I don't have a lot time."
 ],
 "ok": "Qoyil! time — sanalmaydi: much.",
 "no": "time sanalmaydi — much: I don't have much time."
@@ -11242,6 +11242,608 @@
 3,
 "sanalmaydi",
 "much"
+]
+]
+},
+{
+"id": "en-a2-12",
+"lv": "A2",
+"o": 12,
+"t": "Grammatika: should, must, have to",
+"s": "Maslahat va majburiyat: «…ganing ma'qul», «…shing shart», «…shim kerak»",
+"rule": [
+[
+"g",
+"maslahat: …ganing yaxshi",
+"should · shouldn't",
+"You should rest."
+],
+[
+"r",
+"qat'iy qoida, ichki majburiyat",
+"must · mustn't",
+"You must stop."
+],
+[
+"b",
+"tashqi majburiyat (ish, qoida)",
+"have to · has to",
+"I have to work."
+],
+[
+"y",
+"shart emas",
+"don't have to",
+"You don't have to pay."
+]
+],
+"rnote": "should, must + toza fe'l (to yo'q!). have to — he bilan has to. mustn't = mumkin emas, don't have to = shart emas",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "🩺",
+"t": "You should rest"
+},
+"say": "Salom! Ali shifokorga bordi. Shifokor: «Dam olishingiz kerak. Chekishni albatta tashlashingiz shart. Bu dorini har kuni ichishingiz kerak». Maslahat va majburiyat uchun inglizchada uchta asosiy so'z bor: **should, must, have to**."
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"dam ol[ganing yaxshi]",
+"maslahat",
+"b"
+],
+"b": [
+"You [should] rest.",
+"should + fe'l",
+"g"
+]
+},
+"say": "**should** — maslahat, «…ganing ma'qul»: **You should rest** — dam olganing yaxshi. **You should see a doctor** — shifokorga ko'rinishing kerak. Inkor — **shouldn't**: **You shouldn't eat so much sugar**. Fe'l doim toza, **to** yo'q!",
+"ask": {
+"q": "«Ko'proq suv ichganing yaxshi»?",
+"o": [
+"You should drink more water.",
+"You should to drink more water.",
+"You should drinks more water."
+],
+"ok": "Barakalla! should + drink.",
+"no": "should + toza fe'l: You should drink."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"You [must] stop smoking.",
+"albatta, qat'iy",
+"r"
+],
+"b": [
+"You [mustn't] smoke here.",
+"bu yerda chekish MUMKIN EMAS",
+"r"
+]
+},
+"say": "**must** — kuchli: shart, albatta: **You must stop smoking** — chekishni albatta tashlashingiz shart. **mustn't** — taqiq: **You mustn't smoke here** — bu yerda chekish mumkin emas. Belgi va qoidalarda ko'p uchraydi.",
+"ask": {
+"q": "Kutubxonada: «Bu yerda gapirish mumkin emas»",
+"o": [
+"You mustn't talk here.",
+"You don't must talk here.",
+"You mustn't to talk here."
+],
+"ok": "Zo'r! Taqiq — mustn't.",
+"no": "Mumkin emas — mustn't talk."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"I [have to] work on Saturday.",
+"ishlashim kerak (ish qoidasi)",
+"b"
+],
+"b": [
+"She [has to] wear a uniform.",
+"he/she/it → has to",
+"b"
+]
+},
+"say": "**have to** — tashqaridan majburiyat: ish, qoida, sharoit. **I have to work on Saturday** — shanba ishlashim kerak (boshliq shunday dedi). He, she bilan — **has to**: **She has to wear a uniform**. O'tgan zamonda — **had to**: **I had to wait** — kutishimga to'g'ri keldi.",
+"ask": {
+"q": "My father ___ get up at six.",
+"o": [
+"has to",
+"have to",
+"must to"
+],
+"ok": "Ajoyib! father = he → has to.",
+"no": "he bilan — has to."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"You [mustn't] pay.",
+"to'lash MUMKIN EMAS",
+"r"
+],
+"b": [
+"You [don't have to] pay.",
+"to'lash SHART EMAS (bepul)",
+"y"
+]
+},
+"say": "Eng muhim farq! **mustn't** — mumkin emas, taqiq. **don't have to** — shart emas, xohlasang qil. **You don't have to pay, it's free** — to'lashing shart emas, bu bepul. **You don't have to come** — kelishing shart emas.",
+"ask": {
+"q": "«Ertaga yakshanba, erta turishim shart emas»?",
+"o": [
+"I don't have to get up early.",
+"I mustn't get up early.",
+"I shouldn't to get up early."
+],
+"ok": "Qoyil! Shart emas — don't have to.",
+"no": "Shart emas — don't have to."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: maslahat — **should**. Kuchli shart — **must**, taqiq — **mustn't**. Tashqi majburiyat — **have to / has to / had to**. Shart emas — **don't have to**. should va must dan keyin **to** yo'q! Endi mashq va tanlov o'yini!"
+}
+],
+"i": [
+[
+971201,
+"You should rest.",
+"Dam olganing yaxshi.",
+"🛌",
+"maslahat → should",
+[
+"You should to rest.",
+"You should rests."
+]
+],
+[
+971202,
+"You must stop smoking.",
+"Chekishni albatta tashlashing shart.",
+"🚭",
+"qat'iy → must",
+[
+"You must to stop smoking.",
+"You must stops smoking."
+]
+],
+[
+971203,
+"I have to work on Saturday.",
+"Shanba ishlashim kerak.",
+"💼",
+"tashqi majburiyat → have to",
+[
+"I have work on Saturday to.",
+"I has to work on Saturday."
+]
+],
+[
+971204,
+"You mustn't smoke here.",
+"Bu yerda chekish mumkin emas.",
+"🚫",
+"taqiq → mustn't",
+[
+"You don't must smoke here.",
+"You mustn't to smoke here."
+]
+],
+[
+971205,
+"You don't have to pay.",
+"To'lashing shart emas.",
+"🆓",
+"shart emas → don't have to",
+[
+"You mustn't pay, it's free.",
+"You haven't to pay."
+]
+],
+[
+971206,
+"She has to wear a uniform.",
+"U forma kiyishi kerak.",
+"👔",
+"she → has to",
+[
+"She have to wear a uniform.",
+"She has wear a uniform."
+]
+],
+[
+971207,
+"You shouldn't eat so much sugar.",
+"Shuncha ko'p shakar yemaganing yaxshi.",
+"🍬",
+"maslahat, inkor → shouldn't",
+[
+"You don't should eat so much sugar.",
+"You shouldn't to eat so much sugar."
+]
+],
+[
+971208,
+"I had to wait two hours.",
+"Ikki soat kutishimga to'g'ri keldi.",
+"⏳",
+"o'tgan → had to",
+[
+"I must waited two hours.",
+"I have to waited two hours."
+]
+],
+[
+971209,
+"Should I call him?",
+"Unga qo'ng'iroq qilsam bo'ladimi?",
+"📞",
+"maslahat so'rash → Should I",
+[
+"Do I should call him?",
+"Should I to call him?"
+]
+],
+[
+971210,
+"Do you have to work today?",
+"Bugun ishlashing kerakmi?",
+"❓",
+"savol → Do you have to",
+[
+"Have you to work today?",
+"Must you to work today?"
+]
+],
+[
+971211,
+"Students must listen to the teacher.",
+"Talabalar o'qituvchini tinglashi shart.",
+"👨‍🏫",
+"qoida → must",
+[
+"Students must to listen to the teacher.",
+"Students musts listen to the teacher."
+]
+],
+[
+971212,
+"He doesn't have to come.",
+"U kelishi shart emas.",
+"🙅",
+"he → doesn't have to",
+[
+"He don't have to come.",
+"He doesn't has to come."
+]
+]
+],
+"q": [
+[
+"You ___ rest. (maslahat)",
+"should",
+"must to",
+"have",
+"maslahat → should",
+"You should rest.",
+"Dam olganing yaxshi."
+],
+[
+"You must ___ smoking.",
+"stop",
+"to stop",
+"stops",
+"must + toza",
+"You must stop smoking.",
+"Chekishni tashla."
+],
+[
+"I ___ to work on Saturday.",
+"have",
+"has",
+"must",
+"I → have to",
+"I have to work on Saturday.",
+"Shanba ishlashim kerak."
+],
+[
+"You ___ smoke here. (mumkin emas)",
+"mustn't",
+"don't have to",
+"shouldn't to",
+"taqiq → mustn't",
+"You mustn't smoke here.",
+"Chekish mumkin emas."
+],
+[
+"You don't ___ to pay. (shart emas)",
+"have",
+"must",
+"should",
+"don't have to",
+"You don't have to pay.",
+"To'lash shart emas."
+],
+[
+"She ___ to wear a uniform.",
+"has",
+"have",
+"must",
+"she → has to",
+"She has to wear a uniform.",
+"Forma kiyishi kerak."
+],
+[
+"I ___ to wait two hours. (o'tgan)",
+"had",
+"have",
+"must",
+"o'tgan → had to",
+"I had to wait two hours.",
+"Kutishimga to'g'ri keldi."
+],
+[
+"___ I call him?",
+"Should",
+"Do",
+"Have",
+"maslahat so'rash",
+"Should I call him?",
+"Qo'ng'iroq qilaymi?"
+],
+[
+"He doesn't have to ___.",
+"come",
+"comes",
+"to come",
+"toza fe'l",
+"He doesn't have to come.",
+"Kelishi shart emas."
+],
+[
+"You ___ eat so much sugar.",
+"shouldn't",
+"don't should",
+"mustn't to",
+"maslahat inkor",
+"You shouldn't eat so much sugar.",
+"Ko'p shakar yema."
+]
+],
+"box": [
+[
+"You … rest (maslahat)",
+0,
+"…ganing yaxshi",
+"should",
+[
+"should",
+"must to",
+"has to"
+]
+],
+[
+"You … smoke here (taqiq)",
+0,
+"mumkin emas",
+"mustn't",
+[
+"mustn't",
+"don't have to",
+"should"
+]
+],
+[
+"It's free! You … pay",
+0,
+"shart emas",
+"don't have to",
+[
+"don't have to",
+"mustn't",
+"has to"
+]
+],
+[
+"I … work on Saturday (boshliq aytdi)",
+0,
+"tashqi majburiyat",
+"have to",
+[
+"have to",
+"has to",
+"should to"
+]
+],
+[
+"She … wear a uniform",
+0,
+"she",
+"has to",
+[
+"has to",
+"have to",
+"must to"
+]
+],
+[
+"Yesterday I … wait (to'g'ri keldi)",
+0,
+"o'tgan",
+"had to",
+[
+"had to",
+"have to",
+"must"
+]
+],
+[
+"You should … (drink)",
+0,
+"toza",
+"drink",
+[
+"drink",
+"to drink",
+"drinks"
+]
+],
+[
+"… I call him? (maslahat)",
+0,
+"so'rash",
+"Should",
+[
+"Should",
+"Do",
+"Must to"
+]
+],
+[
+"You … eat so much (maslahat, yo'q)",
+0,
+"…maganing yaxshi",
+"shouldn't",
+[
+"shouldn't",
+"don't should",
+"mustn't to"
+]
+],
+[
+"Drivers … stop at red light",
+0,
+"qat'iy qoida",
+"must",
+[
+"must",
+"should to",
+"has"
+]
+],
+[
+"He … come (shart emas)",
+0,
+"he",
+"doesn't have to",
+[
+"doesn't have to",
+"don't have to",
+"mustn't to"
+]
+],
+[
+"Do you … work today?",
+0,
+"savol",
+"have to",
+[
+"have to",
+"must",
+"should to"
+]
+],
+[
+"You must … (listen)",
+0,
+"toza",
+"listen",
+[
+"listen",
+"to listen",
+"listens"
+]
+],
+[
+"Children … play with fire",
+0,
+"taqiq",
+"mustn't",
+[
+"mustn't",
+"don't have to",
+"should"
+]
+],
+[
+"My dad … get up at 6",
+0,
+"he",
+"has to",
+[
+"has to",
+"have to",
+"must to"
+]
+],
+[
+"You … see a doctor (maslahat)",
+0,
+"maslahat",
+"should",
+[
+"should",
+"has to",
+"must to"
+]
+],
+[
+"We … hurry, there's time",
+0,
+"shart emas",
+"don't have to",
+[
+"don't have to",
+"mustn't",
+"should to"
+]
+],
+[
+"You … be late again! (qat'iy)",
+0,
+"taqiq",
+"mustn't",
+[
+"mustn't",
+"don't have to",
+"shouldn't to"
+]
+],
+[
+"I … study tonight, exam tomorrow",
+0,
+"majburiyat",
+"have to",
+[
+"have to",
+"has to",
+"should to"
+]
+],
+[
+"Maybe you … try again",
+0,
+"maslahat",
+"should",
+[
+"should",
+"must to",
+"has to"
+]
 ]
 ]
 }
