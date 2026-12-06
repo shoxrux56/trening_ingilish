@@ -34492,6 +34492,615 @@
 ]
 ]
 ]
+},
+{
+"id": "en-c1-8",
+"lv": "C1",
+"o": 8,
+"t": "Grammatika: had better, would rather, it's time",
+"s": "«…ganing ma'qul (bo'lmasa yomon bo'ladi)», «…ni afzal ko'raman», «…ish vaqti keldi»",
+"rule": [
+[
+"r",
+"kuchli maslahat, ogohlantirish",
+"had better + toza fe'l",
+"You'd better hurry."
+],
+[
+"b",
+"afzal ko'rmoq",
+"would rather + toza fe'l (than)",
+"I'd rather stay home."
+],
+[
+"y",
+"boshqa odam haqida afzallik",
+"would rather + ega + o'tgan",
+"I'd rather you didn't smoke."
+],
+[
+"g",
+"…ish vaqti keldi",
+"It's time + ega + o'tgan · It's time to",
+"It's time we left."
+]
+],
+"rnote": "had better — o'tmish emas, hozir/kelajak! Inkor: had better not. «You'd better to go» — xato",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "⚠️",
+"t": "You'd better…"
+},
+"say": "Salom! Soat to'qqiz. Lola: «Shoshilganing ma'qul, bo'lmasa kechikasan!» Ali: «Men taksiga o'tirgandan ko'ra yurib borishni afzal ko'raman». Lola: «Ketish vaqti keldi!» Uchta foydali ibora — va har birida kichik grammatik tuzoq bor. Ularni bugun yengamiz!"
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"You [should] hurry.",
+"maslahat",
+"b"
+],
+"b": [
+"You[’d better] hurry!",
+"kuchli: bo'lmasa yomon bo'ladi!",
+"r"
+]
+},
+"say": "**had better + toza fe'l** — kuchli maslahat, ogohlantirish: **You'd better hurry, or you'll miss the bus!** — shoshilganing ma'qul, bo'lmasa avtobusga ulgurmaysan! **had** — o'tmish emas, ma'no hozir! Inkor — **had better not**: **You'd better not tell her** — unga aytmaganing ma'qul.",
+"ask": {
+"q": "«Soyabon olganing ma'qul, yomg'ir yog'adi»",
+"o": [
+"You'd better take an umbrella.",
+"You'd better to take an umbrella.",
+"You'd better taking an umbrella."
+],
+"ok": "Barakalla! had better + take.",
+"no": "had better + toza fe'l: take."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"I prefer to stay home.",
+"oddiy",
+"b"
+],
+"b": [
+"I[’d rather] stay home [than] go out.",
+"would rather + toza fe'l",
+"b"
+]
+},
+"say": "**would rather + toza fe'l** — afzal ko'raman: **I'd rather stay home tonight** — bugun uyda qolishni afzal ko'raman. Taqqoslash — **than**: **I'd rather walk than take a taxi** — taksiga o'tirgandan ko'ra yurgan yaxshi. Inkor — **would rather not**: **I'd rather not talk about it**.",
+"ask": {
+"q": "«Bu haqda gapirmaganim ma'qul»",
+"o": [
+"I'd rather not talk about it.",
+"I'd rather don't talk about it.",
+"I'd rather not to talk about it."
+],
+"ok": "Zo'r! would rather not + talk.",
+"no": "would rather not + toza fe'l."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"I'd rather [you] [didn't] smoke here.",
+"boshqa odam → o'tgan zamon",
+"y"
+],
+"b": [
+"= Iltimos, bu yerda chekmasangiz",
+"muloyim iltimos",
+"y"
+]
+},
+"say": "Boshqa odam haqida — **would rather + ega + o'tgan zamon** (ma'no hozir!): **I'd rather you didn't smoke here** — bu yerda chekmasangiz yaxshi bo'lardi. **I'd rather you came tomorrow** — ertaga kelsangiz afzal edi. Juda muloyim iltimos!",
+"ask": {
+"q": "«U menga keyinroq qo'ng'iroq qilsa yaxshi bo'lardi»",
+"o": [
+"I'd rather he called me later.",
+"I'd rather he calls me later.",
+"I'd rather him to call me later."
+],
+"ok": "Ajoyib! he + called (o'tgan).",
+"no": "Boshqa odam → o'tgan: he called."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"It's time [to go].",
+"ketish vaqti",
+"g"
+],
+[
+"It's time we [left].",
+"ketish vaqtimiz keldi (allaqachon)",
+"g"
+],
+[
+"It's [high] time you [got] a job.",
+"ishga kirish vaqting allaqachon keldi!",
+"g"
+]
+]
+},
+"say": "**It's time to + fe'l** — …ish vaqti: **It's time to go**. Kuchliroq, «hatto kech qoldik» — **It's time + ega + o'tgan zamon**: **It's time we left** — ketish vaqtimiz keldi. **It's high time you got a job!** — ishga kirish vaqting allaqachon keldi (tanqid)!",
+"ask": {
+"q": "«Uxlash vaqting allaqachon keldi!» (tanqid)",
+"o": [
+"It's high time you went to bed!",
+"It's high time you go to bed!",
+"It's high time you to go to bed!"
+],
+"ok": "Qoyil! high time + went.",
+"no": "It's high time + o'tgan: went."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: kuchli maslahat — **had better (not) + toza fe'l**. Afzallik — **would rather (not) + toza fe'l (than)**. Boshqa odam — **would rather + ega + o'tgan**. Vaqt keldi — **It's time to…** yoki **It's (high) time + ega + o'tgan**. Endi mashq va tanlov o'yini!"
+}
+],
+"i": [
+[
+921801,
+"You'd better hurry.",
+"Shoshilganing ma'qul.",
+"🏃",
+"had better + toza",
+[
+"You'd better to hurry.",
+"You'd better hurrying."
+]
+],
+[
+921802,
+"I'd rather stay home.",
+"Uyda qolishni afzal ko'raman.",
+"🏠",
+"would rather + toza",
+[
+"I'd rather to stay home.",
+"I'd rather staying home."
+]
+],
+[
+921803,
+"I'd rather you didn't smoke here.",
+"Bu yerda chekmasangiz yaxshi bo'lardi.",
+"🚭",
+"rather + ega + o'tgan",
+[
+"I'd rather you don't smoke here.",
+"I'd rather you not to smoke here."
+]
+],
+[
+921804,
+"It's time we left.",
+"Ketish vaqtimiz keldi.",
+"⏰",
+"It's time + o'tgan",
+[
+"It's time we leave.",
+"It's time we to leave."
+]
+],
+[
+921805,
+"You'd better not tell her.",
+"Unga aytmaganing ma'qul.",
+"🤐",
+"had better not",
+[
+"You'd better don't tell her.",
+"You'd not better tell her."
+]
+],
+[
+921806,
+"I'd rather walk than take a taxi.",
+"Taksiga o'tirgandan ko'ra yurgan yaxshi.",
+"🚶",
+"rather … than",
+[
+"I'd rather walk than to take a taxi.",
+"I'd rather to walk than take a taxi."
+]
+],
+[
+921807,
+"It's high time you got a job!",
+"Ishga kirish vaqting allaqachon keldi!",
+"💼",
+"high time + o'tgan",
+[
+"It's high time you get a job!",
+"It's high time you to get a job!"
+]
+],
+[
+921808,
+"I'd rather not talk about it.",
+"Bu haqda gapirmaganim ma'qul.",
+"🙊",
+"would rather not",
+[
+"I'd rather don't talk about it.",
+"I'd rather not to talk about it."
+]
+],
+[
+921809,
+"You'd better take an umbrella.",
+"Soyabon olganing ma'qul.",
+"☂️",
+"had better + take",
+[
+"You'd better to take an umbrella.",
+"You'd better taking an umbrella."
+]
+],
+[
+921810,
+"It's time to go.",
+"Ketish vaqti.",
+"🚪",
+"It's time to",
+[
+"It's time going.",
+"It's time for go."
+]
+],
+[
+921811,
+"I'd rather he called me later.",
+"U keyinroq qo'ng'iroq qilsa yaxshi bo'lardi.",
+"📞",
+"rather + he + o'tgan",
+[
+"I'd rather he calls me later.",
+"I'd rather him to call me later."
+]
+],
+[
+921812,
+"We'd better leave now.",
+"Hozir ketganimiz ma'qul.",
+"🏃‍♀️",
+"had better + leave",
+[
+"We'd better to leave now.",
+"We'd better leaving now."
+]
+]
+],
+"q": [
+[
+"You'd better ___.",
+"hurry",
+"to hurry",
+"hurrying",
+"had better + toza",
+"You'd better hurry.",
+"Shoshil."
+],
+[
+"I'd rather ___ home.",
+"stay",
+"to stay",
+"staying",
+"would rather + toza",
+"I'd rather stay home.",
+"Uyda qolay."
+],
+[
+"I'd rather you ___ smoke here.",
+"didn't",
+"don't",
+"not to",
+"ega + o'tgan",
+"I'd rather you didn't smoke here.",
+"Chekmasangiz."
+],
+[
+"It's time we ___.",
+"left",
+"leave",
+"to leave",
+"It's time + o'tgan",
+"It's time we left.",
+"Ketish vaqti."
+],
+[
+"You'd better ___ tell her.",
+"not",
+"don't",
+"no",
+"had better not",
+"You'd better not tell her.",
+"Aytmaganing ma'qul."
+],
+[
+"I'd rather walk ___ take a taxi.",
+"than",
+"then",
+"to",
+"rather … than",
+"I'd rather walk than take a taxi.",
+"Yurgan yaxshi."
+],
+[
+"It's high time you ___ a job!",
+"got",
+"get",
+"to get",
+"high time + o'tgan",
+"It's high time you got a job!",
+"Ishga kir!"
+],
+[
+"I'd rather not ___ about it.",
+"talk",
+"to talk",
+"talking",
+"rather not + toza",
+"I'd rather not talk about it.",
+"Gapirmay."
+],
+[
+"It's time ___ go.",
+"to",
+"for",
+"—",
+"It's time to",
+"It's time to go.",
+"Ketish vaqti."
+],
+[
+"I'd rather he ___ me later.",
+"called",
+"calls",
+"call",
+"ega + o'tgan",
+"I'd rather he called me later.",
+"Keyin qo'ng'iroq qilsa."
+]
+],
+"box": [
+[
+"You'd better … (hurry)",
+0,
+"toza",
+"hurry",
+[
+"hurry",
+"to hurry",
+"hurrying"
+]
+],
+[
+"I'd rather … home (stay)",
+0,
+"toza",
+"stay",
+[
+"stay",
+"to stay",
+"staying"
+]
+],
+[
+"I'd rather you … smoke",
+0,
+"o'tgan inkor",
+"didn't",
+[
+"didn't",
+"don't",
+"not to"
+]
+],
+[
+"It's time we … (leave)",
+0,
+"o'tgan",
+"left",
+[
+"left",
+"leave",
+"to leave"
+]
+],
+[
+"You'd better … tell her",
+0,
+"inkor",
+"not",
+[
+"not",
+"don't",
+"no"
+]
+],
+[
+"I'd rather walk … take a taxi",
+0,
+"taqqoslash",
+"than",
+[
+"than",
+"then",
+"to"
+]
+],
+[
+"It's high time you … a job",
+0,
+"o'tgan",
+"got",
+[
+"got",
+"get",
+"to get"
+]
+],
+[
+"I'd rather not … about it",
+0,
+"toza",
+"talk",
+[
+"talk",
+"to talk",
+"talking"
+]
+],
+[
+"You'd better … an umbrella",
+0,
+"toza",
+"take",
+[
+"take",
+"to take",
+"taking"
+]
+],
+[
+"It's time … go",
+0,
+"to",
+"to",
+[
+"to",
+"for",
+"—"
+]
+],
+[
+"I'd rather he … later (call)",
+0,
+"o'tgan",
+"called",
+[
+"called",
+"calls",
+"call"
+]
+],
+[
+"We'd better … now (leave)",
+0,
+"toza",
+"leave",
+[
+"leave",
+"to leave",
+"leaving"
+]
+],
+[
+"Shoshilganing ma'qul: You'd …",
+0,
+"had better",
+"better hurry",
+[
+"better hurry",
+"rather hurry",
+"better to hurry"
+]
+],
+[
+"Uyda qolishni afzal: I'd …",
+0,
+"would rather",
+"rather stay",
+[
+"rather stay",
+"better stay",
+"rather to stay"
+]
+],
+[
+"Ketish vaqtimiz keldi: It's time we …",
+0,
+"o'tgan",
+"went",
+[
+"went",
+"go",
+"going"
+]
+],
+[
+"Ertaga kelsangiz afzal: I'd rather you …",
+0,
+"o'tgan",
+"came",
+[
+"came",
+"come",
+"will come"
+]
+],
+[
+"Kechikmaganing ma'qul: You'd better …",
+0,
+"inkor",
+"not be late",
+[
+"not be late",
+"don't be late",
+"not to be late"
+]
+],
+[
+"Choy ichishni afzal ko'raman: I'd rather …",
+0,
+"toza",
+"have tea",
+[
+"have tea",
+"to have tea",
+"having tea"
+]
+],
+[
+"Uylanish vaqting keldi!: It's high time you …",
+0,
+"o'tgan",
+"got married",
+[
+"got married",
+"get married",
+"to get married"
+]
+],
+[
+"Unga ishonmaganing ma'qul: You'd better …",
+0,
+"inkor",
+"not trust",
+[
+"not trust",
+"don't trust",
+"not to trust"
+]
+]
+]
 }
 ]
 }
