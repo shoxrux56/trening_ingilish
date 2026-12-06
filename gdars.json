@@ -9029,6 +9029,622 @@
 "you → are"
 ]
 ]
+},
+{
+"id": "en-a2-8",
+"lv": "A2",
+"o": 8,
+"t": "Grammatika: will — I'll help you",
+"s": "Kelasi zamon will: va'da, hozir qilingan qaror, taxmin. «Yordam beraman!», «Menimcha, u keladi»",
+"rule": [
+[
+"b",
+"hamma uchun bir xil: will + fe'l",
+"I'll · she'll · they'll",
+"I'll help you."
+],
+[
+"r",
+"inkor",
+"won't (= will not)",
+"I won't tell anyone."
+],
+[
+"y",
+"savol / iltimos",
+"Will you…?",
+"Will you help me?"
+],
+[
+"g",
+"going to — oldindan reja; will — hozir qaror, va'da, taxmin",
+"I think…will",
+"I think she'll win."
+]
+],
+"rnote": "will hech qachon o'zgarmaydi va fe'l doim toza: he will go (wills ✗, will goes ✗)",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "🤞",
+"t": "I'll help you!"
+},
+"say": "Salom! Lolaning qo'lidagi sumkalar og'ir. Ali darhol: «Men yordam beraman!» Bu — hozir, shu soniyada qilingan qaror. Inglizchada buning uchun **will** bor. U eng oson zamon: hamma uchun bir xil, hech qachon o'zgarmaydi!"
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"yordam ber[aman]!",
+"hozir qaror qildim",
+"b"
+],
+"b": [
+"I[’ll] help you!",
+"will + fe'l",
+"r"
+]
+},
+"say": "**will + toza fe'l**: **I will help you**, qisqasi **I'll help you**. Hamma uchun bir xil: **she'll come, they'll call**. Hech qanday -s yo'q! **It will be cold tomorrow** — ertaga sovuq bo'ladi.",
+"ask": {
+"q": "«U (erkak) ertaga keladi»?",
+"o": [
+"He will come tomorrow.",
+"He wills come tomorrow.",
+"He will comes tomorrow."
+],
+"ok": "Barakalla! will + come, o'zgarishsiz.",
+"no": "will o'zgarmaydi, fe'l toza: He will come."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"I'll call you!",
+"qo'ng'iroq qilaman! — va'da",
+"b"
+],
+[
+"I'll have tea.",
+"choy olaman — hozir qaror",
+"b"
+],
+[
+"I think she'll win.",
+"menimcha, u yutadi — taxmin",
+"g"
+]
+]
+},
+"say": "**will** uch joyda: va'da — **I'll call you tomorrow, I promise**. Hozir qilingan qaror — kafeda: **I'll have tea** — men choy olaman. Taxmin — **I think it will be fine** — menimcha, hammasi yaxshi bo'ladi.",
+"ask": {
+"q": "Kafeda, menyuni ko'rib: «Men qahva olaman»",
+"o": [
+"I'll have coffee.",
+"I have coffee will.",
+"I'll having coffee."
+],
+"ok": "Zo'r! Hozir qaror — I'll.",
+"no": "Shu zahoti qaror — will: I'll have coffee."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"I'm [going to] visit Rome.",
+"oldindan reja (chipta bor)",
+"y"
+],
+"b": [
+"OK, I[’ll] go with you!",
+"hozir qaror",
+"r"
+]
+},
+"say": "**going to** va **will** farqi: reja oldindan bo'lsa — **going to**: **I'm going to visit Rome, I have tickets**. Shu zahoti qaror qilsangiz — **will**: «Rimga borasanmi? Zo'r, men ham boraman!» — **I'll go with you!**",
+"ask": {
+"q": "Telefon jiringladi: «Men olaman!»",
+"o": [
+"I'll answer it!",
+"I answer will!",
+"I'll answering it!"
+],
+"ok": "Ajoyib! Shu zahoti — I'll.",
+"no": "Hozir qaror — I'll answer it!"
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"I [won't] tell anyone.",
+"hech kimga aytmayman",
+"r"
+],
+[
+"[Will] you help me?",
+"yordam berasanmi?",
+"y"
+],
+[
+"Yes, I [will]. · No, I [won't].",
+"qisqa javob",
+"g"
+]
+]
+},
+"say": "Inkor — **won't**: **I won't tell anyone** — hech kimga aytmayman. Savol va iltimos — **Will you help me?** — yordam berasanmi? **Will you marry me?** — menga turmushga chiqasanmi? Javob: **Yes, I will!**",
+"ask": {
+"q": "«Hech qachon unutmayman»?",
+"o": [
+"I won't ever forget.",
+"I willn't ever forget.",
+"I don't will forget."
+],
+"ok": "Qoyil! won't.",
+"no": "will not = won't: I won't ever forget."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: **will + toza fe'l** — hamma uchun bir xil: I'll help. Va'da, hozir qaror, taxmin — **will**. Oldindan reja — **going to**. Inkor — **won't**, savol — **Will you…?** Endi mashq va tanlov o'yini!"
+}
+],
+"i": [
+[
+970801,
+"I'll help you.",
+"Senga yordam beraman.",
+"🤝",
+"va'da → will",
+[
+"I help you will.",
+"I'll helps you."
+]
+],
+[
+970802,
+"He will come tomorrow.",
+"U ertaga keladi.",
+"📅",
+"will + come",
+[
+"He wills come tomorrow.",
+"He will comes tomorrow."
+]
+],
+[
+970803,
+"I won't tell anyone.",
+"Hech kimga aytmayman.",
+"🤐",
+"inkor → won't",
+[
+"I willn't tell anyone.",
+"I don't will tell anyone."
+]
+],
+[
+970804,
+"Will you help me?",
+"Yordam berasanmi?",
+"🙏",
+"savol → Will you",
+[
+"Do you will help me?",
+"You will help me?"
+]
+],
+[
+970805,
+"I think she'll win.",
+"Menimcha, u yutadi.",
+"🏆",
+"taxmin → will",
+[
+"I think she wins will.",
+"I think she'll wins."
+]
+],
+[
+970806,
+"I'll have tea, please.",
+"Choy olaman, iltimos.",
+"🍵",
+"hozir qaror",
+[
+"I have tea will, please.",
+"I'll having tea, please."
+]
+],
+[
+970807,
+"It will be cold tomorrow.",
+"Ertaga sovuq bo'ladi.",
+"🥶",
+"will be",
+[
+"It will cold tomorrow.",
+"It wills be cold tomorrow."
+]
+],
+[
+970808,
+"Don't worry, I'll call you.",
+"Xavotir olma, qo'ng'iroq qilaman.",
+"📞",
+"va'da",
+[
+"Don't worry, I call you will.",
+"Don't worry, I'll calling you."
+]
+],
+[
+970809,
+"They won't be late.",
+"Ular kechikmaydi.",
+"⏰",
+"inkor → won't",
+[
+"They willn't be late.",
+"They won't are late."
+]
+],
+[
+970810,
+"Maybe I'll go to the cinema.",
+"Balki kinoga borarman.",
+"🎬",
+"taxmin → will",
+[
+"Maybe I go will to the cinema.",
+"Maybe I'll going to the cinema."
+]
+],
+[
+970811,
+"Yes, I will.",
+"Ha, albatta.",
+"✅",
+"qisqa javob",
+[
+"Yes, I'll.",
+"Yes, I do will."
+]
+],
+[
+970812,
+"The shop will open at nine.",
+"Do'kon soat to'qqizda ochiladi.",
+"🏪",
+"will + open",
+[
+"The shop will opens at nine.",
+"The shop wills open at nine."
+]
+]
+],
+"q": [
+[
+"I'll ___ you.",
+"help",
+"helps",
+"helping",
+"will + toza",
+"I'll help you.",
+"Yordam beraman."
+],
+[
+"He ___ come tomorrow.",
+"will",
+"wills",
+"is will",
+"will o'zgarmaydi",
+"He will come tomorrow.",
+"Ertaga keladi."
+],
+[
+"I ___ tell anyone.",
+"won't",
+"willn't",
+"don't will",
+"inkor → won't",
+"I won't tell anyone.",
+"Hech kimga aytmayman."
+],
+[
+"___ you help me?",
+"Will",
+"Do",
+"Are",
+"iltimos → Will",
+"Will you help me?",
+"Yordam berasanmi?"
+],
+[
+"I think she'll ___.",
+"win",
+"wins",
+"won",
+"will + toza",
+"I think she'll win.",
+"Menimcha, yutadi."
+],
+[
+"It will ___ cold tomorrow.",
+"be",
+"is",
+"being",
+"will be",
+"It will be cold tomorrow.",
+"Sovuq bo'ladi."
+],
+[
+"They ___ be late.",
+"won't",
+"don't",
+"aren't",
+"inkor → won't",
+"They won't be late.",
+"Kechikmaydi."
+],
+[
+"Yes, I ___.",
+"will",
+"'ll",
+"do",
+"qisqa javob → will",
+"Yes, I will.",
+"Ha."
+],
+[
+"The shop will ___ at nine.",
+"open",
+"opens",
+"opened",
+"will + toza",
+"The shop will open at nine.",
+"Ochiladi."
+],
+[
+"Maybe I'll ___ to the cinema.",
+"go",
+"goes",
+"going",
+"will + toza",
+"Maybe I'll go to the cinema.",
+"Kinoga borarman."
+]
+],
+"box": [
+[
+"I … help you (hozir qaror)",
+0,
+"yordam beraman",
+"will",
+[
+"'ll",
+"am going to",
+"helps"
+]
+],
+[
+"She … come (ertaga)",
+0,
+"keladi",
+"will",
+[
+"will",
+"wills",
+"is will"
+]
+],
+[
+"I … tell (aytmayman)",
+0,
+"inkor",
+"won't",
+[
+"won't",
+"willn't",
+"don't will"
+]
+],
+[
+"… you marry me?",
+0,
+"savol",
+"Will",
+[
+"Will",
+"Do",
+"Are"
+]
+],
+[
+"He will … (win)",
+0,
+"toza",
+"win",
+[
+"win",
+"wins",
+"won"
+]
+],
+[
+"It will … cold",
+0,
+"be",
+"be",
+[
+"be",
+"is",
+"being"
+]
+],
+[
+"They … be late (kechikmaydi)",
+0,
+"inkor",
+"won't",
+[
+"won't",
+"don't",
+"aren't"
+]
+],
+[
+"Yes, I …",
+0,
+"javob",
+"will",
+[
+"will",
+"'ll",
+"do"
+]
+],
+[
+"I'll … tea (have)",
+0,
+"toza",
+"have",
+[
+"have",
+"has",
+"having"
+]
+],
+[
+"We will … (call)",
+0,
+"toza",
+"call",
+[
+"call",
+"calls",
+"called"
+]
+],
+[
+"Reja bor, chipta olingan: I … visit Rome",
+0,
+"oldindan reja",
+"am going to",
+[
+"am going to",
+"'ll",
+"visits"
+]
+],
+[
+"Telefon! I … answer it",
+0,
+"hozir qaror",
+"'ll",
+[
+"'ll",
+"am going to",
+"answers"
+]
+],
+[
+"I think it … be fine",
+0,
+"taxmin",
+"will",
+[
+"will",
+"wills",
+"is"
+]
+],
+[
+"Don't worry, I … call",
+0,
+"va'da",
+"'ll",
+[
+"'ll",
+"calls",
+"called"
+]
+],
+[
+"The train will … at 6",
+0,
+"toza",
+"leave",
+[
+"leave",
+"leaves",
+"left"
+]
+],
+[
+"… it rain tomorrow?",
+0,
+"savol",
+"Will",
+[
+"Will",
+"Does",
+"Is"
+]
+],
+[
+"No, it …",
+0,
+"javob",
+"won't",
+[
+"won't",
+"doesn't",
+"isn't"
+]
+],
+[
+"She'll … happy",
+0,
+"be",
+"be",
+[
+"be",
+"is",
+"was"
+]
+],
+[
+"Maybe they … come",
+0,
+"taxmin",
+"will",
+[
+"will",
+"wills",
+"are will"
+]
+],
+[
+"I … forget you (unutmayman)",
+0,
+"inkor",
+"won't",
+[
+"won't",
+"willn't",
+"not will"
+]
+]
+]
 }
 ]
 }
