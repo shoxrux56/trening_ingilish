@@ -20575,6 +20575,540 @@
 ]
 ]
 ]
+},
+{
+"id": "en-b1-16",
+"lv": "B1",
+"o": 16,
+"t": "Grammatika: too va enough",
+"s": "«Juda issiq (haddan tashqari)», «Yetarlicha katta emas», «Pulim yetarli emas»",
+"rule": [
+[
+"r",
+"haddan tashqari (yomon ma'noda)",
+"too + sifat",
+"too hot · too expensive"
+],
+[
+"g",
+"yetarli: sifatdan KEYIN",
+"sifat + enough",
+"old enough · big enough"
+],
+[
+"b",
+"yetarli: otdan OLDIN",
+"enough + ot",
+"enough money · enough time"
+],
+[
+"y",
+"…ish uchun",
+"too/enough + to + fe'l",
+"too young to drive"
+]
+],
+"rnote": "too = «haddan ortiq, shuning uchun bo'lmaydi». very = «juda» (yaxshi yoki yomon). Joy: old enough, enough money",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "🌡️",
+"t": "Too hot!"
+},
+"say": "Salom! Lola do'konda ko'ylak kiyib ko'ryapti: «Bu juda kichik, bu esa juda qimmat. Pulim yetmaydi!» Muammo bor: haddan ortiq yoki yetarli emas. Inglizchada buning uchun ikkita kichik so'z bor: **too** va **enough**."
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"[very] expensive",
+"juda qimmat (lekin olsa bo'ladi)",
+"b"
+],
+"b": [
+"[too] expensive",
+"haddan ortiq qimmat — ololmayman",
+"r"
+]
+},
+"say": "**very** — juda: **It's very expensive, but I'll buy it** — juda qimmat, lekin olaman. **too** — haddan ortiq, shuning uchun muammo: **It's too expensive, I can't buy it** — haddan tashqari qimmat, ololmayman. **too** doim salbiy natija beradi!",
+"ask": {
+"q": "«Choy haddan tashqari issiq, icholmayman»?",
+"o": [
+"The tea is too hot to drink.",
+"The tea is very hot to drink.",
+"The tea is hot too to drink."
+],
+"ok": "Barakalla! too hot — icholmayman.",
+"no": "Muammo — too: too hot."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"old [enough]",
+"sifatdan keyin",
+"g"
+],
+"b": [
+"[enough] money",
+"otdan oldin",
+"b"
+]
+},
+"say": "**enough** — yetarli. Joyi muhim: sifatdan **keyin**: **He's old enough** — u yetarlicha katta. **The room isn't big enough** — xona yetarlicha katta emas. Otdan **oldin**: **I don't have enough money** — pulim yetarli emas. **We have enough time** — vaqtimiz yetarli.",
+"ask": {
+"q": "«Men yetarlicha baland emasman»?",
+"o": [
+"I'm not tall enough.",
+"I'm not enough tall.",
+"I'm not too tall enough."
+],
+"ok": "Zo'r! tall enough — sifatdan keyin.",
+"no": "Sifat + enough: tall enough."
+}
+},
+{
+"v": {
+"k": "boxes",
+"b": [
+[
+"r",
+"⬆️",
+"too + sifat",
+"haddan ortiq"
+],
+[
+"g",
+"✅",
+"sifat + enough",
+"yetarli"
+],
+[
+"b",
+"💰",
+"enough + ot",
+"yetarli miqdor"
+]
+],
+"fly": [
+"money",
+"b",
+"enough money"
+]
+},
+"say": "Uchta quti: **too hot, too small, too late** — haddan ortiq. **big enough, fast enough, warm enough** — sifat + enough. **enough money, enough time, enough food** — enough + ot. Ot yoki sifat — shunga qarab joyini tanlang!",
+"ask": {
+"q": "«Hammaga yetarli ovqat bor»?",
+"o": [
+"There is enough food for everyone.",
+"There is food enough enough for everyone.",
+"There is too food for everyone."
+],
+"ok": "Ajoyib! enough + food.",
+"no": "Ot oldidan — enough food."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"He's [too young to] drive.",
+"haydash uchun juda yosh",
+"r"
+],
+"b": [
+"He's [old enough to] drive.",
+"haydash uchun yetarlicha katta",
+"g"
+]
+},
+"say": "**to + fe'l** bilan natijani aytamiz: **He's too young to drive** — mashina haydash uchun juda yosh. **She's old enough to vote** — u ovoz berish yoshida. **It's too late to call** — qo'ng'iroq qilish uchun juda kech.",
+"ask": {
+"q": "«Bu yerga yurib borish uchun juda uzoq»?",
+"o": [
+"It's too far to walk.",
+"It's very far enough to walk.",
+"It's far too enough to walk."
+],
+"ok": "Qoyil! too far to walk.",
+"no": "too + sifat + to: too far to walk."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: **too + sifat** — haddan ortiq, muammo: too hot. **sifat + enough** — yetarli: old enough. **enough + ot**: enough money. Natija — **to + fe'l**: too young to drive. **very** — shunchaki juda. Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+981601,
+"It's too expensive.",
+"Bu haddan tashqari qimmat.",
+"💸",
+"too + sifat",
+[
+"It's expensive too much.",
+"It's enough expensive."
+]
+],
+[
+981602,
+"I don't have enough money.",
+"Pulim yetarli emas.",
+"💰",
+"enough + ot",
+[
+"I don't have money enough enough.",
+"I don't have too money."
+]
+],
+[
+981603,
+"He's old enough to drive.",
+"U mashina haydash yoshida.",
+"🚗",
+"sifat + enough",
+[
+"He's enough old to drive.",
+"He's too old enough to drive."
+]
+],
+[
+981604,
+"The tea is too hot to drink.",
+"Choy ichish uchun juda issiq.",
+"🍵",
+"too + to",
+[
+"The tea is very hot to drink.",
+"The tea is enough hot to drink."
+]
+],
+[
+981605,
+"The room isn't big enough.",
+"Xona yetarlicha katta emas.",
+"🛋️",
+"big enough",
+[
+"The room isn't enough big.",
+"The room isn't too big enough."
+]
+],
+[
+981606,
+"We have enough time.",
+"Vaqtimiz yetarli.",
+"⏳",
+"enough + time",
+[
+"We have time too.",
+"We have too time."
+]
+],
+[
+981607,
+"She's too young to vote.",
+"U ovoz berish uchun juda yosh.",
+"🗳️",
+"too young to",
+[
+"She's very young enough to vote.",
+"She's young too to vote."
+]
+],
+[
+981608,
+"It's too late to call.",
+"Qo'ng'iroq qilish uchun juda kech.",
+"🌙",
+"too late to",
+[
+"It's late enough to call too.",
+"It's very late to call enough."
+]
+],
+[
+981609,
+"Is there enough food for everyone?",
+"Hammaga ovqat yetarlimi?",
+"🍽️",
+"enough + food",
+[
+"Is there food too for everyone?",
+"Is there too food for everyone?"
+]
+],
+[
+981610,
+"I'm not tall enough.",
+"Men yetarlicha baland emasman.",
+"📏",
+"tall enough",
+[
+"I'm not enough tall.",
+"I'm not too tall enough."
+]
+],
+[
+981611,
+"This box is too heavy to carry.",
+"Bu qutini ko'tarish uchun juda og'ir.",
+"📦",
+"too heavy to",
+[
+"This box is heavy enough too to carry.",
+"This box is very heavy enough to carry."
+]
+],
+[
+981612,
+"You aren't working fast enough.",
+"Yetarlicha tez ishlamayapsan.",
+"🐢",
+"fast enough",
+[
+"You aren't working enough fast.",
+"You aren't working too fast enough."
+]
+]
+],
+"q": [
+[
+"It's ___ expensive. I can't buy it.",
+"too",
+"very",
+"enough",
+"muammo → too",
+"It's too expensive.",
+"Haddan tashqari qimmat."
+],
+[
+"I don't have ___ money.",
+"enough",
+"too",
+"very",
+"ot oldidan → enough",
+"I don't have enough money.",
+"Pul yetarli emas."
+],
+[
+"He's old ___ to drive.",
+"enough",
+"too",
+"very",
+"sifatdan keyin → enough",
+"He's old enough to drive.",
+"Haydash yoshida."
+],
+[
+"The tea is too hot ___ drink.",
+"to",
+"for",
+"that",
+"too … to",
+"The tea is too hot to drink.",
+"Ichib bo'lmaydi."
+],
+[
+"The room isn't big ___.",
+"enough",
+"too",
+"very",
+"sifat + enough",
+"The room isn't big enough.",
+"Yetarli katta emas."
+],
+[
+"We have ___ time.",
+"enough",
+"too",
+"very",
+"enough + ot",
+"We have enough time.",
+"Vaqt yetarli."
+],
+[
+"She's ___ young to vote.",
+"too",
+"enough",
+"very enough",
+"too + sifat",
+"She's too young to vote.",
+"Juda yosh."
+],
+[
+"It's ___ late to call.",
+"too",
+"enough",
+"very enough",
+"too + sifat",
+"It's too late to call.",
+"Juda kech."
+],
+[
+"I'm not tall ___.",
+"enough",
+"too",
+"very",
+"sifat + enough",
+"I'm not tall enough.",
+"Yetarli baland emasman."
+],
+[
+"It's ___ cold, but I'll go out. (juda, lekin muammo emas)",
+"very",
+"too",
+"enough",
+"muammosiz → very",
+"It's very cold, but I'll go out.",
+"Juda sovuq, lekin chiqaman."
+]
+],
+"bins": [
+[
+"r",
+"⬆️",
+"too + sifat"
+],
+[
+"g",
+"✅",
+"sifat + enough"
+],
+[
+"b",
+"💰",
+"enough + ot"
+]
+],
+"box": [
+[
+"haddan ortiq qimmat",
+0,
+"muammo",
+"too expensive"
+],
+[
+"yetarlicha katta",
+1,
+"yetarli",
+"big enough"
+],
+[
+"yetarli pul",
+2,
+"ot",
+"enough money"
+],
+[
+"juda kech (endi bo'lmaydi)",
+0,
+"muammo",
+"too late"
+],
+[
+"yetarlicha issiq",
+1,
+"yetarli",
+"warm enough"
+],
+[
+"yetarli vaqt",
+2,
+"ot",
+"enough time"
+],
+[
+"haddan tashqari kichik",
+0,
+"muammo",
+"too small"
+],
+[
+"yetarlicha katta yoshda",
+1,
+"yetarli",
+"old enough"
+],
+[
+"yetarli ovqat",
+2,
+"ot",
+"enough food"
+],
+[
+"juda og'ir (ko'tarolmayman)",
+0,
+"muammo",
+"too heavy"
+],
+[
+"yetarlicha tez",
+1,
+"yetarli",
+"fast enough"
+],
+[
+"yetarli stul",
+2,
+"ot",
+"enough chairs"
+],
+[
+"juda yosh (haydolmaydi)",
+0,
+"muammo",
+"too young"
+],
+[
+"yetarlicha yaxshi",
+1,
+"yetarli",
+"good enough"
+],
+[
+"yetarli suv",
+2,
+"ot",
+"enough water"
+],
+[
+"juda shovqinli (uxlolmayman)",
+0,
+"muammo",
+"too noisy"
+],
+[
+"yetarlicha baland",
+1,
+"yetarli",
+"tall enough"
+],
+[
+"yetarli joy",
+2,
+"ot",
+"enough space"
+],
+[
+"juda uzoq (yurolmayman)",
+0,
+"muammo",
+"too far"
+],
+[
+"yetarlicha aqlli",
+1,
+"yetarli",
+"clever enough"
+]
+]
 }
 ]
 }
