@@ -22148,6 +22148,532 @@
 "read"
 ]
 ]
+},
+{
+"id": "en-b2-2",
+"lv": "B2",
+"o": 2,
+"t": "Grammatika: I had already left — Past Perfect",
+"s": "O'tmishdan oldingi o'tmish: «Men kelganimda, poyezd allaqachon ketib bo'lgan edi»",
+"rule": [
+[
+"b",
+"had + V3 (hamma uchun)",
+"had left · had eaten",
+"The train had left."
+],
+[
+"r",
+"ikki o'tgan voqea: qaysi biri oldin?",
+"oldingisi → had + V3",
+"When I arrived, he had gone."
+],
+[
+"y",
+"signal: already, before, by the time, after",
+"by the time …",
+"By the time we came, it had started."
+],
+[
+"g",
+"o'zbekcha: -gan edi",
+"ketgan edi = had gone",
+"U ketib bo'lgan edi."
+]
+],
+"rnote": "Voqealar ketma-ket aytilsa — oddiy Past: I came and ate. Tartib buzilsa — Past Perfect kerak",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "🚉",
+"t": "The train had left"
+},
+"say": "Salom! Ali vokzalga yugurib keldi, lekin… poyezd allaqachon ketib bo'lgan edi! Ikki voqea: Ali keldi va poyezd ketdi. Qaysi biri oldin? Poyezd! O'tmishdagi voqeadan ham oldin bo'lgan narsa uchun — **Past Perfect**. O'zbekchada **-gan edi**!"
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"ket[gan edi]",
+"o'zbekcha: -gan edi",
+"b"
+],
+"b": [
+"[had left]",
+"inglizcha: had + V3",
+"r"
+]
+},
+"say": "Tuzilishi oddiy: **had + V3**, hamma uchun bir xil: **When Ali arrived, the train had already left** — Ali kelganida, poyezd allaqachon ketib bo'lgan edi. **I had eaten before he came** — u kelishidan oldin yeb bo'lgan edim.",
+"ask": {
+"q": "«Men kelganimda, ular ketib bo'lgan edi»?",
+"o": [
+"When I came, they had left.",
+"When I came, they have left.",
+"When I had came, they left."
+],
+"ok": "Barakalla! Oldingisi — had left.",
+"no": "Oldin ketishgan — had left."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"1️⃣ film boshlandi",
+"oldin → had started",
+"r"
+],
+"b": [
+"2️⃣ biz keldik",
+"keyin → arrived",
+"b"
+]
+},
+"say": "Vaqt o'qini tasavvur qiling: **By the time we arrived, the film had started** — biz kelgunimizcha film boshlanib bo'lgan edi. Avval film (**had started**), keyin biz (**arrived**). Ikkinchi voqea oddiy Past Simple.",
+"ask": {
+"q": "«U uyg'onganida, onasi nonushta tayyorlab qo'ygan edi»?",
+"o": [
+"When she woke up, her mother had made breakfast.",
+"When she had woken up, her mother made breakfast.",
+"When she woke up, her mother has made breakfast."
+],
+"ok": "Zo'r! Oldin — had made.",
+"no": "Nonushta oldin tayyor — had made."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"[already]",
+"allaqachon",
+"y"
+],
+[
+"[by the time]",
+"…gunicha",
+"y"
+],
+[
+"[before] / [after]",
+"…dan oldin / keyin",
+"y"
+],
+[
+"[never … before]",
+"ilgari hech qachon",
+"y"
+]
+]
+},
+"say": "Signal so'zlar: **already, by the time, before, after, just, never … before**. **I had never seen snow before I went to Moscow** — Moskvaga borgunimcha hech qachon qor ko'rmagan edim. **After he had finished, he left** — tugatib bo'lgach, u ketdi.",
+"ask": {
+"q": "«Londonga borgunimcha hech qachon uchmagan edim»?",
+"o": [
+"I had never flown before I went to London.",
+"I never flew before I had gone to London.",
+"I have never flown before I went to London."
+],
+"ok": "Ajoyib! had never flown.",
+"no": "Oldingi tajriba — had never flown."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"I came and ate.",
+"ketma-ket — oddiy Past",
+"g"
+],
+"b": [
+"When I came, he had eaten.",
+"tartib boshqa — Past Perfect",
+"r"
+]
+},
+"say": "Qachon kerak emas? Voqealarni o'z tartibida aytsangiz — oddiy Past yetarli: **I came home, ate and slept**. Past Perfect faqat orqaga qaytish kerak bo'lganda: **When I came home, my brother had eaten everything!** — men kelganimda, akam hammasini yeb qo'ygan edi!",
+"ask": {
+"q": "Ketma-ket: «Uyg'ondim, yuvindim va chiqdim»",
+"o": [
+"I woke up, washed and went out.",
+"I had woken up, had washed and went out.",
+"I woke up, had washed and had gone out."
+],
+"ok": "Qoyil! Tartib to'g'ri — oddiy Past.",
+"no": "Ketma-ket — oddiy Past Simple."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: o'tmishdan oldingi o'tmish — **had + V3** (-gan edi): the train had left. Ikkinchi voqea — Past Simple. Signal: **already, by the time, before, after**. Tartib bo'yicha aytilsa — oddiy Past. Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+990201,
+"When Ali arrived, the train had left.",
+"Ali kelganida, poyezd ketib bo'lgan edi.",
+"🚉",
+"oldin → had left",
+[
+"When Ali arrived, the train has left.",
+"When Ali had arrived, the train left."
+]
+],
+[
+990202,
+"I had eaten before he came.",
+"U kelishidan oldin yeb bo'lgan edim.",
+"🍽️",
+"had eaten",
+[
+"I have eaten before he came.",
+"I had ate before he came."
+]
+],
+[
+990203,
+"By the time we arrived, the film had started.",
+"Biz kelgunimizcha film boshlangan edi.",
+"🎬",
+"by the time",
+[
+"By the time we arrived, the film has started.",
+"By the time we had arrived, the film started."
+]
+],
+[
+990204,
+"I had never seen snow before.",
+"Ilgari hech qachon qor ko'rmagan edim.",
+"❄️",
+"had never seen",
+[
+"I had never saw snow before.",
+"I have never seen snow before then."
+]
+],
+[
+990205,
+"She had already gone home.",
+"U allaqachon uyga ketib bo'lgan edi.",
+"🏠",
+"had already gone",
+[
+"She had already went home.",
+"She has already gone home then."
+]
+],
+[
+990206,
+"When I came home, my brother had eaten everything.",
+"Uyga kelganimda, akam hammasini yeb qo'ygan edi.",
+"😤",
+"oldin → had eaten",
+[
+"When I came home, my brother has eaten everything.",
+"When I had come home, my brother ate everything."
+]
+],
+[
+990207,
+"After he had finished, he left.",
+"Tugatib bo'lgach, u ketdi.",
+"✅",
+"after + had finished",
+[
+"After he has finished, he left.",
+"After he had finish, he left."
+]
+],
+[
+990208,
+"I woke up, washed and went out.",
+"Uyg'ondim, yuvindim va chiqdim.",
+"🌅",
+"ketma-ket → Past Simple",
+[
+"I had woken up, had washed and went out.",
+"I woke up, had washed and had gone out."
+]
+],
+[
+990209,
+"They had met before the party.",
+"Ular ziyofatdan oldin tanishgan edi.",
+"🎉",
+"had met",
+[
+"They had meet before the party.",
+"They have met before the party then."
+]
+],
+[
+990210,
+"Had you ever been abroad before?",
+"Ilgari hech chet elda bo'lganmiding?",
+"✈️",
+"savol → Had you",
+[
+"Did you had ever been abroad before?",
+"Have you ever been abroad before then?"
+]
+],
+[
+990211,
+"The shop had closed when we got there.",
+"Biz yetib borganimizda do'kon yopilgan edi.",
+"🔒",
+"had closed",
+[
+"The shop has closed when we got there.",
+"The shop had close when we got there."
+]
+],
+[
+990212,
+"He hadn't studied, so he failed.",
+"U o'qimagan edi, shuning uchun yiqildi.",
+"📉",
+"hadn't studied",
+[
+"He didn't had studied, so he failed.",
+"He hasn't studied, so he failed."
+]
+]
+],
+"q": [
+[
+"When Ali arrived, the train ___ left.",
+"had",
+"has",
+"was",
+"oldin → had",
+"When Ali arrived, the train had left.",
+"Ketib bo'lgan edi."
+],
+[
+"I had ___ before he came.",
+"eaten",
+"ate",
+"eat",
+"had + V3",
+"I had eaten before he came.",
+"Yeb bo'lgan edim."
+],
+[
+"By the time we arrived, the film had ___.",
+"started",
+"start",
+"starting",
+"had + V3",
+"By the time we arrived, the film had started.",
+"Boshlangan edi."
+],
+[
+"I had never ___ snow before.",
+"seen",
+"saw",
+"see",
+"had + V3",
+"I had never seen snow before.",
+"Qor ko'rmagan edim."
+],
+[
+"She had already ___ home.",
+"gone",
+"went",
+"go",
+"had + V3",
+"She had already gone home.",
+"Ketib bo'lgan edi."
+],
+[
+"After he had ___, he left.",
+"finished",
+"finish",
+"finishing",
+"had + V3",
+"After he had finished, he left.",
+"Tugatib bo'lgach."
+],
+[
+"I woke up, washed and ___ out. (ketma-ket)",
+"went",
+"had gone",
+"have gone",
+"ketma-ket → Past",
+"I woke up, washed and went out.",
+"Chiqdim."
+],
+[
+"___ you ever been abroad before?",
+"Had",
+"Did",
+"Were",
+"savol → Had",
+"Had you ever been abroad before?",
+"Bo'lganmiding?"
+],
+[
+"The shop had ___ when we got there.",
+"closed",
+"close",
+"closing",
+"had + V3",
+"The shop had closed when we got there.",
+"Yopilgan edi."
+],
+[
+"He ___ studied, so he failed.",
+"hadn't",
+"didn't",
+"hasn't",
+"inkor → hadn't",
+"He hadn't studied, so he failed.",
+"O'qimagan edi."
+]
+],
+"bins": [
+[
+"r",
+"1️⃣",
+"had + V3 (oldingi)"
+],
+[
+"b",
+"2️⃣",
+"Past Simple (keyingi)"
+]
+],
+"box": [
+[
+"poyezd ketib bo'lgan edi",
+0,
+"oldin",
+"had left"
+],
+[
+"Ali vokzalga keldi",
+1,
+"keyin",
+"arrived"
+],
+[
+"film boshlangan edi",
+0,
+"oldin",
+"had started"
+],
+[
+"biz kinoga keldik",
+1,
+"keyin",
+"arrived"
+],
+[
+"akam hammasini yeb qo'ygan edi",
+0,
+"oldin",
+"had eaten"
+],
+[
+"men uyga keldim",
+1,
+"keyin",
+"came"
+],
+[
+"do'kon yopilgan edi",
+0,
+"oldin",
+"had closed"
+],
+[
+"biz yetib bordik",
+1,
+"keyin",
+"got there"
+],
+[
+"onasi nonushta tayyorlagan edi",
+0,
+"oldin",
+"had made"
+],
+[
+"u uyg'ondi",
+1,
+"keyin",
+"woke up"
+],
+[
+"u o'qimagan edi",
+0,
+"oldin",
+"hadn't studied"
+],
+[
+"u imtihondan yiqildi",
+1,
+"keyin",
+"failed"
+],
+[
+"ular ilgari tanishgan edi",
+0,
+"oldin",
+"had met"
+],
+[
+"ziyofat bo'ldi",
+1,
+"keyin",
+"had a party"
+],
+[
+"kimdir kalitimni olgan edi",
+0,
+"oldin",
+"had taken"
+],
+[
+"men kalitni qidirdim",
+1,
+"keyin",
+"looked for"
+],
+[
+"yomg'ir to'xtagan edi",
+0,
+"oldin",
+"had stopped"
+],
+[
+"biz tashqariga chiqdik",
+1,
+"keyin",
+"went out"
+],
+[
+"mehmonlar ketib bo'lgan edi",
+0,
+"oldin",
+"had left"
+],
+[
+"men nihoyat yetib keldim",
+1,
+"keyin",
+"arrived"
+]
+]
 }
 ]
 }
