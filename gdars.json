@@ -10176,6 +10176,539 @@
 "more dangerous"
 ]
 ]
+},
+{
+"id": "en-a2-10",
+"lv": "A2",
+"o": 10,
+"t": "Grammatika: the biggest, the most beautiful",
+"s": "Orttirma daraja: «eng katta», «eng chiroyli», «eng yaxshi do'st»",
+"rule": [
+[
+"b",
+"qisqa sifat: the + -est",
+"the biggest · the cheapest",
+"the tallest man"
+],
+[
+"r",
+"uzun sifat: the most + sifat",
+"the most beautiful",
+"the most expensive"
+],
+[
+"y",
+"-y → -iest",
+"the happiest · the easiest",
+"the happiest day"
+],
+[
+"g",
+"maxsus",
+"the best · the worst",
+"my best friend"
+]
+],
+"rnote": "eng … = the …est / the most …. Doim «the» bilan! «in the world», «in my family», «of all»",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "🏆",
+"t": "The best!"
+},
+"say": "Salom! Lola: «Bu hayotimdagi eng baxtli kun! Bu eng chiroyli shahar! Sen mening eng yaxshi do'stimsan!» O'tgan darsda **-er** va **more** ni o'rgandik. Endi bir qadam yuqoriga — **eng**!"
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"[eng] katta",
+"o'zbekcha: eng",
+"b"
+],
+"b": [
+"[the] big[gest]",
+"inglizcha: the + -est",
+"r"
+]
+},
+"say": "Qisqa sifat: **the + -est**: **big — bigger — the biggest** — eng katta. **tall — the tallest**, **cheap — the cheapest**. Imlo xuddi -er dagidek: **big — biggest**, **happy — the happiest**. Va doim **the**!",
+"ask": {
+"q": "«Eng baland bino»?",
+"o": [
+"the tallest building",
+"the taller building",
+"the most tall building"
+],
+"ok": "Barakalla! the tallest.",
+"no": "Eng — the + -est: the tallest building."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"beautiful → [the most] beautiful",
+"eng chiroyli",
+"r"
+],
+[
+"expensive → [the most] expensive",
+"eng qimmat",
+"r"
+],
+[
+"interesting → [the most] interesting",
+"eng qiziq",
+"r"
+]
+]
+},
+"say": "Uzun sifatlar — **the most**: **the most beautiful city** — eng chiroyli shahar, **the most expensive car** — eng qimmat mashina. Mantiq o'sha: qisqa — -est, uzun — most.",
+"ask": {
+"q": "«Eng qiziq kitob»?",
+"o": [
+"the most interesting book",
+"the interestingest book",
+"the more interesting book"
+],
+"ok": "Zo'r! Uzun — the most.",
+"no": "interesting uzun — the most interesting."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"good → better → [the best]",
+"eng yaxshi",
+"g"
+],
+[
+"bad → worse → [the worst]",
+"eng yomon",
+"g"
+]
+]
+},
+"say": "Maxsuslar: **good — better — the best**: **You are my best friend** — sen mening eng yaxshi do'stimsan. **bad — worse — the worst**: **the worst day** — eng yomon kun. Bu ikkalasi juda ko'p ishlatiladi!",
+"ask": {
+"q": "«Bu eng yaxshi restoran»?",
+"o": [
+"This is the best restaurant.",
+"This is the goodest restaurant.",
+"This is the most good restaurant."
+],
+"ok": "Ajoyib! the best.",
+"no": "good — the best."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"…[in] the world",
+"dunyoda",
+"b"
+],
+"b": [
+"…[in] my family",
+"oilamda",
+"y"
+]
+},
+"say": "Qayerda eng? — **in**: **the tallest building in the world** — dunyodagi eng baland bino. **the youngest in my family** — oilamdagi eng kichigi. **the best day of my life** — hayotimdagi eng yaxshi kun.",
+"ask": {
+"q": "«Men oilamdagi eng kichikman»?",
+"o": [
+"I'm the youngest in my family.",
+"I'm the youngest of my family in.",
+"I'm youngest my family."
+],
+"ok": "Qoyil! the youngest in my family.",
+"no": "the youngest in my family."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: eng — qisqa sifat **the + -est**: the biggest, the happiest. Uzun — **the most**: the most beautiful. Maxsus: **the best, the worst**. Qayerda — **in the world, in my family**. Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+971001,
+"This is the tallest building.",
+"Bu eng baland bino.",
+"🏢",
+"tall → the tallest",
+[
+"This is the taller building.",
+"This is the most tall building."
+]
+],
+[
+971002,
+"You are my best friend.",
+"Sen mening eng yaxshi do'stimsan.",
+"🤝",
+"good → best",
+[
+"You are my goodest friend.",
+"You are my most good friend."
+]
+],
+[
+971003,
+"Samarkand is the most beautiful city.",
+"Samarqand eng chiroyli shahar.",
+"🕌",
+"beautiful → the most",
+[
+"Samarkand is the beautifulest city.",
+"Samarkand is most beautifuler city."
+]
+],
+[
+971004,
+"It was the worst day.",
+"Bu eng yomon kun edi.",
+"😫",
+"bad → the worst",
+[
+"It was the baddest day.",
+"It was the most bad day."
+]
+],
+[
+971005,
+"This is the cheapest phone.",
+"Bu eng arzon telefon.",
+"📱",
+"cheap → the cheapest",
+[
+"This is the most cheap phone.",
+"This is cheapest phone the."
+]
+],
+[
+971006,
+"I'm the youngest in my family.",
+"Oilamdagi eng kichigiman.",
+"👶",
+"young → the youngest",
+[
+"I'm the most young in my family.",
+"I'm youngest of my family in."
+]
+],
+[
+971007,
+"It's the happiest day of my life.",
+"Bu hayotimdagi eng baxtli kun.",
+"🥳",
+"happy → the happiest",
+[
+"It's the happyest day of my life.",
+"It's the most happy day of my life."
+]
+],
+[
+971008,
+"This is the most expensive car.",
+"Bu eng qimmat mashina.",
+"🏎️",
+"expensive → the most",
+[
+"This is the expensivest car.",
+"This is the more expensive car."
+]
+],
+[
+971009,
+"Everest is the highest mountain in the world.",
+"Everest dunyodagi eng baland tog'.",
+"🏔️",
+"high → the highest",
+[
+"Everest is the most high mountain in the world.",
+"Everest is the higher mountain in the world."
+]
+],
+[
+971010,
+"This is the biggest room.",
+"Bu eng katta xona.",
+"🛋️",
+"big → the biggest",
+[
+"This is the bigest room.",
+"This is the most big room."
+]
+],
+[
+971011,
+"She is the most interesting person.",
+"U eng qiziq odam.",
+"🌟",
+"interesting → the most",
+[
+"She is the interestingest person.",
+"She is the more interesting person."
+]
+],
+[
+971012,
+"What is the best way?",
+"Eng yaxshi yo'l qaysi?",
+"🧭",
+"good → the best",
+[
+"What is the goodest way?",
+"What is the most good way?"
+]
+]
+],
+"q": [
+[
+"This is the ___ building.",
+"tallest",
+"taller",
+"most tall",
+"the + -est",
+"This is the tallest building.",
+"Eng baland bino."
+],
+[
+"You are my ___ friend.",
+"best",
+"goodest",
+"better",
+"good → best",
+"You are my best friend.",
+"Eng yaxshi do'stim."
+],
+[
+"Samarkand is the ___ beautiful city.",
+"most",
+"more",
+"-est",
+"uzun → the most",
+"Samarkand is the most beautiful city.",
+"Eng chiroyli shahar."
+],
+[
+"It was the ___ day.",
+"worst",
+"baddest",
+"worse",
+"bad → the worst",
+"It was the worst day.",
+"Eng yomon kun."
+],
+[
+"This is the ___ phone.",
+"cheapest",
+"most cheap",
+"cheaper",
+"the + -est",
+"This is the cheapest phone.",
+"Eng arzon telefon."
+],
+[
+"I'm the youngest ___ my family.",
+"in",
+"of",
+"at",
+"qayerda → in",
+"I'm the youngest in my family.",
+"Oilamda eng kichik."
+],
+[
+"It's the ___ day of my life.",
+"happiest",
+"happyest",
+"most happy",
+"y → iest",
+"It's the happiest day of my life.",
+"Eng baxtli kun."
+],
+[
+"This is the most ___ car.",
+"expensive",
+"expensivest",
+"expensiver",
+"the most + sifat",
+"This is the most expensive car.",
+"Eng qimmat mashina."
+],
+[
+"This is the ___ room.",
+"biggest",
+"bigest",
+"most big",
+"g ikkilanadi",
+"This is the biggest room.",
+"Eng katta xona."
+],
+[
+"What is the ___ way?",
+"best",
+"goodest",
+"better",
+"good → best",
+"What is the best way?",
+"Eng yaxshi yo'l."
+]
+],
+"bins": [
+[
+"b",
+"🔝",
+"the …est"
+],
+[
+"y",
+"🔄",
+"the …iest"
+],
+[
+"r",
+"📏",
+"the most …"
+],
+[
+"g",
+"⭐",
+"best / worst"
+]
+],
+"box": [
+[
+"tall",
+0,
+"eng baland",
+"the tallest"
+],
+[
+"happy",
+1,
+"eng baxtli",
+"the happiest"
+],
+[
+"beautiful",
+2,
+"eng chiroyli",
+"the most beautiful"
+],
+[
+"good",
+3,
+"eng yaxshi",
+"the best"
+],
+[
+"cheap",
+0,
+"eng arzon",
+"the cheapest"
+],
+[
+"easy",
+1,
+"eng oson",
+"the easiest"
+],
+[
+"expensive",
+2,
+"eng qimmat",
+"the most expensive"
+],
+[
+"bad",
+3,
+"eng yomon",
+"the worst"
+],
+[
+"big",
+0,
+"eng katta",
+"the biggest"
+],
+[
+"funny",
+1,
+"eng kulgili",
+"the funniest"
+],
+[
+"interesting",
+2,
+"eng qiziq",
+"the most interesting"
+],
+[
+"young",
+0,
+"eng yosh",
+"the youngest"
+],
+[
+"busy",
+1,
+"eng band",
+"the busiest"
+],
+[
+"important",
+2,
+"eng muhim",
+"the most important"
+],
+[
+"old",
+0,
+"eng qari",
+"the oldest"
+],
+[
+"heavy",
+1,
+"eng og'ir",
+"the heaviest"
+],
+[
+"dangerous",
+2,
+"eng xavfli",
+"the most dangerous"
+],
+[
+"fast",
+0,
+"eng tez",
+"the fastest"
+],
+[
+"popular",
+2,
+"eng mashhur",
+"the most popular"
+],
+[
+"high",
+0,
+"eng baland",
+"the highest"
+]
+]
 }
 ]
 }
