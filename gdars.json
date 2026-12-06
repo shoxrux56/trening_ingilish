@@ -9645,6 +9645,537 @@
 ]
 ]
 ]
+},
+{
+"id": "en-a2-9",
+"lv": "A2",
+"o": 9,
+"t": "Grammatika: bigger, more beautiful, than",
+"s": "Taqqoslash: «kattaroq», «chiroyliroq», «Toshkent Buxorodan katta», «yaxshiroq»",
+"rule": [
+[
+"b",
+"qisqa sifat: + er",
+"bigger · cheaper",
+"Tashkent is bigger."
+],
+[
+"r",
+"uzun sifat: more + sifat",
+"more beautiful",
+"more expensive"
+],
+[
+"y",
+"…dan: than",
+"than",
+"older than me"
+],
+[
+"g",
+"maxsus",
+"good → better · bad → worse",
+"This is better."
+]
+],
+"rnote": "1 bo'g'in — -er; 3+ bo'g'in — more; -y bilan tugasa — -ier: happy → happier",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "⚖️",
+"t": "Bigger? Better?"
+},
+"say": "Salom! Lola ikkita kvartira ko'ryapti: «Bu kattaroq, lekin u arzonroq. Bu esa chiroyliroq». O'zbekchada **-roq** qo'shamiz. Inglizchada ikki xil usul bor — so'z qisqami yoki uzunmi, shunga qarab."
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"arzon[roq]",
+"o'zbekcha: -roq",
+"b"
+],
+"b": [
+"cheap[er]",
+"qisqa so'z: -er",
+"r"
+]
+},
+"say": "Qisqa sifatlar — bir bo'g'inli — **-er** oladi: **cheap — cheaper** — arzonroq, **old — older**, **tall — taller**. Imlo: **big — bigger** (undosh ikkilanadi), **nice — nicer**, **happy — happier** (y → ier).",
+"ask": {
+"q": "«Kattaroq» (big)?",
+"o": [
+"bigger",
+"biger",
+"more big"
+],
+"ok": "Barakalla! g ikkilanadi: bigger.",
+"no": "big — bigger (g ikkilanadi)."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"[more] beautiful",
+"uzun so'z: more",
+"r"
+],
+"b": [
+"beautifuler ✗",
+"xato!",
+"b"
+]
+},
+"say": "Uzun sifatlar — **more** oldiga qo'yiladi: **beautiful — more beautiful**, **expensive — more expensive** — qimmatroq, **interesting — more interesting**. «Beautifuler» deyish juda qiyin, shuning uchun **more**!",
+"ask": {
+"q": "«Qimmatroq» (expensive)?",
+"o": [
+"more expensive",
+"expensiver",
+"more expensiver"
+],
+"ok": "Zo'r! Uzun so'z — more.",
+"no": "expensive uzun — more expensive."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"Ali Lola[dan] katta.",
+"o'zbekcha: -dan",
+"b"
+],
+"b": [
+"Ali is older [than] Lola.",
+"inglizcha: than",
+"y"
+]
+},
+"say": "**-dan** uchun **than**: **Ali is older than Lola** — Ali Loladan katta. **Tashkent is bigger than Bukhara**. **A car is more expensive than a bike** — mashina velosipeddan qimmatroq.",
+"ask": {
+"q": "«Toshkent Samarqanddan kattaroq»?",
+"o": [
+"Tashkent is bigger than Samarkand.",
+"Tashkent is bigger that Samarkand.",
+"Tashkent is more big than Samarkand."
+],
+"ok": "Ajoyib! bigger than.",
+"no": "-dan — than: bigger than Samarkand."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"good → [better]",
+"yaxshiroq",
+"g"
+],
+[
+"bad → [worse]",
+"yomonroq",
+"g"
+],
+[
+"far → [farther]",
+"uzoqroq",
+"g"
+]
+]
+},
+"say": "Maxsuslari — yodlanadi: **good — better** — yaxshiroq, **bad — worse** — yomonroq, **far — farther** — uzoqroq. **This phone is better than that one** — bu telefon anavinisidan yaxshiroq. **I feel worse today** — bugun ahvolim yomonroq.",
+"ask": {
+"q": "«Bu yaxshiroq»?",
+"o": [
+"This is better.",
+"This is gooder.",
+"This is more good."
+],
+"ok": "Qoyil! good → better.",
+"no": "good — better."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: qisqa — **-er**: cheaper, bigger, happier. Uzun — **more**: more beautiful. …dan — **than**. Maxsus: **better, worse**. Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+970901,
+"Tashkent is bigger than Bukhara.",
+"Toshkent Buxorodan katta.",
+"🏙️",
+"big → bigger than",
+[
+"Tashkent is biger than Bukhara.",
+"Tashkent is more big than Bukhara."
+]
+],
+[
+970902,
+"This phone is cheaper.",
+"Bu telefon arzonroq.",
+"📱",
+"cheap → cheaper",
+[
+"This phone is more cheap.",
+"This phone is cheapper."
+]
+],
+[
+970903,
+"A car is more expensive than a bike.",
+"Mashina velosipeddan qimmat.",
+"🚗",
+"expensive → more",
+[
+"A car is expensiver than a bike.",
+"A car is more expensiver than a bike."
+]
+],
+[
+970904,
+"Ali is older than Lola.",
+"Ali Loladan katta.",
+"👦",
+"old → older than",
+[
+"Ali is more old than Lola.",
+"Ali is older that Lola."
+]
+],
+[
+970905,
+"This is better.",
+"Bu yaxshiroq.",
+"👍",
+"good → better",
+[
+"This is gooder.",
+"This is more good."
+]
+],
+[
+970906,
+"I feel worse today.",
+"Bugun ahvolim yomonroq.",
+"🤒",
+"bad → worse",
+[
+"I feel badder today.",
+"I feel more bad today."
+]
+],
+[
+970907,
+"She is happier now.",
+"U hozir baxtliroq.",
+"😊",
+"happy → happier",
+[
+"She is happyer now.",
+"She is more happy now than."
+]
+],
+[
+970908,
+"This book is more interesting.",
+"Bu kitob qiziqroq.",
+"📖",
+"interesting → more",
+[
+"This book is interestinger.",
+"This book is more interestinger."
+]
+],
+[
+970909,
+"My brother is taller than me.",
+"Akam mendan baland.",
+"📏",
+"tall → taller than",
+[
+"My brother is more tall than me.",
+"My brother is taller then me."
+]
+],
+[
+970910,
+"Today is hotter than yesterday.",
+"Bugun kechagidan issiqroq.",
+"☀️",
+"hot → hotter",
+[
+"Today is hoter than yesterday.",
+"Today is more hot than yesterday."
+]
+],
+[
+970911,
+"Your English is better than mine.",
+"Ingliz tiling menikidan yaxshi.",
+"🗣️",
+"good → better than",
+[
+"Your English is gooder than mine.",
+"Your English is better that mine."
+]
+],
+[
+970912,
+"Life in the city is more difficult.",
+"Shahardagi hayot qiyinroq.",
+"🌆",
+"difficult → more",
+[
+"Life in the city is difficulter.",
+"Life in the city is more difficulter."
+]
+]
+],
+"q": [
+[
+"Tashkent is ___ than Bukhara.",
+"bigger",
+"biger",
+"more big",
+"big → bigger",
+"Tashkent is bigger than Bukhara.",
+"Toshkent kattaroq."
+],
+[
+"This phone is ___.",
+"cheaper",
+"more cheap",
+"cheapper",
+"cheap → cheaper",
+"This phone is cheaper.",
+"Arzonroq."
+],
+[
+"A car is ___ expensive than a bike.",
+"more",
+"most",
+"-er",
+"uzun → more",
+"A car is more expensive than a bike.",
+"Qimmatroq."
+],
+[
+"Ali is older ___ Lola.",
+"than",
+"that",
+"then",
+"-dan → than",
+"Ali is older than Lola.",
+"Ali Loladan katta."
+],
+[
+"This is ___. (good)",
+"better",
+"gooder",
+"more good",
+"good → better",
+"This is better.",
+"Yaxshiroq."
+],
+[
+"I feel ___ today. (bad)",
+"worse",
+"badder",
+"more bad",
+"bad → worse",
+"I feel worse today.",
+"Yomonroq."
+],
+[
+"She is ___ now. (happy)",
+"happier",
+"happyer",
+"more happy",
+"y → ier",
+"She is happier now.",
+"Baxtliroq."
+],
+[
+"This book is more ___.",
+"interesting",
+"interestinger",
+"interested",
+"more + sifat",
+"This book is more interesting.",
+"Qiziqroq."
+],
+[
+"Today is ___ than yesterday. (hot)",
+"hotter",
+"hoter",
+"more hot",
+"t ikkilanadi",
+"Today is hotter than yesterday.",
+"Issiqroq."
+],
+[
+"My brother is ___ than me. (tall)",
+"taller",
+"more tall",
+"taler",
+"tall → taller",
+"My brother is taller than me.",
+"Balandroq."
+]
+],
+"bins": [
+[
+"b",
+"➕",
+"-er"
+],
+[
+"y",
+"🔄",
+"-ier"
+],
+[
+"r",
+"📏",
+"more …"
+],
+[
+"g",
+"⭐",
+"maxsus"
+]
+],
+"box": [
+[
+"cheap",
+0,
+"arzon",
+"cheaper"
+],
+[
+"happy",
+1,
+"baxtli",
+"happier"
+],
+[
+"beautiful",
+2,
+"chiroyli",
+"more beautiful"
+],
+[
+"good",
+3,
+"yaxshi",
+"better"
+],
+[
+"old",
+0,
+"qari, eski",
+"older"
+],
+[
+"easy",
+1,
+"oson",
+"easier"
+],
+[
+"expensive",
+2,
+"qimmat",
+"more expensive"
+],
+[
+"bad",
+3,
+"yomon",
+"worse"
+],
+[
+"tall",
+0,
+"baland",
+"taller"
+],
+[
+"busy",
+1,
+"band",
+"busier"
+],
+[
+"interesting",
+2,
+"qiziq",
+"more interesting"
+],
+[
+"far",
+3,
+"uzoq",
+"farther"
+],
+[
+"fast",
+0,
+"tez",
+"faster"
+],
+[
+"funny",
+1,
+"kulgili",
+"funnier"
+],
+[
+"difficult",
+2,
+"qiyin",
+"more difficult"
+],
+[
+"young",
+0,
+"yosh",
+"younger"
+],
+[
+"heavy",
+1,
+"og'ir",
+"heavier"
+],
+[
+"important",
+2,
+"muhim",
+"more important"
+],
+[
+"cold",
+0,
+"sovuq",
+"colder"
+],
+[
+"dangerous",
+2,
+"xavfli",
+"more dangerous"
+]
+]
 }
 ]
 }
