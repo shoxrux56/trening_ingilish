@@ -21632,6 +21632,522 @@
 "such"
 ]
 ]
+},
+{
+"id": "en-b2-1",
+"lv": "B2",
+"o": 1,
+"t": "Grammatika: I have been waiting",
+"s": "Present Perfect Continuous: «Ikki soatdan beri kutyapman», «Nega ko'zing qizil? — Yig'laganman»",
+"rule": [
+[
+"b",
+"have/has + been + -ing",
+"have been working",
+"I've been waiting for an hour."
+],
+[
+"r",
+"jarayon davomiyligi: how long?",
+"for · since",
+"How long have you been learning?"
+],
+[
+"y",
+"hozirgi iz: nima qilayotganding?",
+"You've been crying!",
+"Why are you wet? — I've been swimming."
+],
+[
+"g",
+"natija / necha marta → oddiy PP",
+"I've written 3 letters.",
+"I've been writing (jarayon)."
+]
+],
+"rnote": "know, like, want, have (ega) -ing olmaydi: I've known him for years (I've been knowing ✗)",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "⏳",
+"t": "I've been waiting!"
+},
+"say": "Salom! B2 ga xush kelibsiz! Lola kafeda Alini kutyapti. Ali nihoyat keldi. Lola: «Men bir soatdan beri kutyapman!» Jarayon o'tmishda boshlangan, hozir ham davom etyapti va uning davomiyligi muhim. Buning uchun **Present Perfect Continuous** bor."
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"bir soatdan beri kut[yapman]",
+"o'zbekcha: hozirgi zamon",
+"b"
+],
+"b": [
+"I've [been waiting] for an hour.",
+"have been + -ing",
+"r"
+]
+},
+"say": "Tuzilishi: **have/has + been + -ing**: **I've been waiting for an hour** — bir soatdan beri kutyapman. **She's been working here since 2020** — u bu yerda 2020-yildan beri ishlayapti. Jarayon va uzoqlik ta'kidlanadi.",
+"ask": {
+"q": "«Ikki soatdan beri o'qiyapman»?",
+"o": [
+"I've been studying for two hours.",
+"I study for two hours.",
+"I've been study for two hours."
+],
+"ok": "Barakalla! have been + studying.",
+"no": "have been + -ing: I've been studying."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"Why are you wet?",
+"nega ho'lsan?",
+"b"
+],
+"b": [
+"I've [been swimming].",
+"suzgan edim (iz qoldi)",
+"y"
+]
+},
+"say": "Ikkinchi ishlatilishi — hozir ko'rinib turgan iz: **Your eyes are red. Have you been crying?** — ko'zing qizil, yig'laganmisan? **I'm tired because I've been running** — charchadim, chunki yugurayotgan edim. Jarayon tugagan bo'lishi mumkin, lekin izi hozir!",
+"ask": {
+"q": "Qo'llari bo'yoq: «Nima qilayotganding?»",
+"o": [
+"What have you been doing?",
+"What have you done since?",
+"What are you been doing?"
+],
+"ok": "Zo'r! Iz bor — have you been doing.",
+"no": "Iz bor — What have you been doing?"
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"I've [been writing] letters all day.",
+"jarayon — kun bo'yi",
+"b"
+],
+"b": [
+"I've [written] three letters.",
+"natija — uchta xat",
+"r"
+]
+},
+"say": "Oddiy Present Perfect bilan farqi: jarayon, qancha vaqt — **Continuous**: **I've been writing letters all day**. Natija, necha marta, nechta — **oddiy PP**: **I've written three letters**. Raqam bor — oddiy PP!",
+"ask": {
+"q": "«Bugun beshta xat yozdim»?",
+"o": [
+"I've written five letters today.",
+"I've been writing five letters today.",
+"I've been wrote five letters today."
+],
+"ok": "Ajoyib! Natija, raqam — oddiy PP.",
+"no": "Raqam bor (natija) — I've written five letters."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"I've [known] him for years.",
+"know — -ing olmaydi",
+"g"
+],
+[
+"She's [had] this car since 2015.",
+"have (ega) — -ing olmaydi",
+"g"
+]
+]
+},
+"say": "Esingizdami: his-holat fe'llari **-ing** olmaydi: **know, like, love, want, believe, have** (egalik). Shuning uchun: **I've known him for years** — uni yillardan beri taniyman («I've been knowing» — xato).",
+"ask": {
+"q": "«Uni bolaligimdan beri taniyman»?",
+"o": [
+"I've known her since childhood.",
+"I've been knowing her since childhood.",
+"I know her since childhood."
+],
+"ok": "Qoyil! know — oddiy PP.",
+"no": "know — -ing olmaydi: I've known."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: **have/has been + -ing** — jarayon davomiyligi (for, since, all day) va hozirgi iz (Why are you wet?). Natija, raqam — oddiy PP: I've written 3. **know, like, have** — -ing siz. Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+990101,
+"I've been waiting for an hour.",
+"Bir soatdan beri kutyapman.",
+"⏳",
+"have been + -ing",
+[
+"I wait for an hour.",
+"I've been wait for an hour."
+]
+],
+[
+990102,
+"She's been working here since 2020.",
+"U 2020-yildan beri shu yerda ishlayapti.",
+"💼",
+"has been + -ing",
+[
+"She works here since 2020.",
+"She's been work here since 2020."
+]
+],
+[
+990103,
+"Have you been crying?",
+"Yig'laganmisan?",
+"😢",
+"iz → been crying",
+[
+"Did you been crying?",
+"Have you been cry?"
+]
+],
+[
+990104,
+"I've been studying for two hours.",
+"Ikki soatdan beri o'qiyapman.",
+"📚",
+"for two hours",
+[
+"I study for two hours.",
+"I've been studied for two hours."
+]
+],
+[
+990105,
+"I've written three letters.",
+"Uchta xat yozdim.",
+"✉️",
+"raqam → oddiy PP",
+[
+"I've been writing three letters.",
+"I've been wrote three letters."
+]
+],
+[
+990106,
+"I've known him for years.",
+"Uni yillardan beri taniyman.",
+"🤝",
+"know → -ing yo'q",
+[
+"I've been knowing him for years.",
+"I know him for years."
+]
+],
+[
+990107,
+"It's been raining all day.",
+"Kun bo'yi yomg'ir yog'yapti.",
+"🌧️",
+"all day → jarayon",
+[
+"It rains all day since.",
+"It's been rain all day."
+]
+],
+[
+990108,
+"What have you been doing?",
+"Nima qilayotganding?",
+"🎨",
+"iz → been doing",
+[
+"What are you been doing?",
+"What did you been doing?"
+]
+],
+[
+990109,
+"How long have you been learning English?",
+"Ingliz tilini qancha vaqtdan beri o'rganyapsan?",
+"🇬🇧",
+"How long + been + -ing",
+[
+"How long do you learn English?",
+"How long are you learning English since?"
+]
+],
+[
+990110,
+"I'm tired because I've been running.",
+"Charchadim, chunki yugurayotgan edim.",
+"🏃",
+"iz → been running",
+[
+"I'm tired because I run.",
+"I'm tired because I've been run."
+]
+],
+[
+990111,
+"They've been living in Tashkent for ten years.",
+"Ular o'n yildan beri Toshkentda yashaydi.",
+"🏙️",
+"for ten years",
+[
+"They live in Tashkent for ten years.",
+"They've been live in Tashkent for ten years."
+]
+],
+[
+990112,
+"She's had this car since 2015.",
+"Bu mashina unda 2015-yildan beri bor.",
+"🚗",
+"have (ega) → -ing yo'q",
+[
+"She's been having this car since 2015.",
+"She has this car since 2015."
+]
+]
+],
+"q": [
+[
+"I've been ___ for an hour.",
+"waiting",
+"wait",
+"waited",
+"been + -ing",
+"I've been waiting for an hour.",
+"Bir soatdan beri kutyapman."
+],
+[
+"She's ___ working here since 2020.",
+"been",
+"being",
+"be",
+"has been",
+"She's been working here since 2020.",
+"2020-dan beri ishlayapti."
+],
+[
+"Have you ___ crying?",
+"been",
+"being",
+"be",
+"iz → been",
+"Have you been crying?",
+"Yig'laganmisan?"
+],
+[
+"I've ___ three letters. (natija)",
+"written",
+"been writing",
+"wrote",
+"raqam → PP",
+"I've written three letters.",
+"Uchta xat yozdim."
+],
+[
+"I've ___ him for years.",
+"known",
+"been knowing",
+"know",
+"know → oddiy PP",
+"I've known him for years.",
+"Yillardan beri taniyman."
+],
+[
+"It's been ___ all day.",
+"raining",
+"rain",
+"rained",
+"been + -ing",
+"It's been raining all day.",
+"Kun bo'yi yog'yapti."
+],
+[
+"What have you been ___?",
+"doing",
+"do",
+"done",
+"been + -ing",
+"What have you been doing?",
+"Nima qilayotganding?"
+],
+[
+"How long have you been ___ English?",
+"learning",
+"learn",
+"learned",
+"been + -ing",
+"How long have you been learning English?",
+"Qancha vaqtdan beri?"
+],
+[
+"They've been living here ___ ten years.",
+"for",
+"since",
+"during",
+"muddat → for",
+"They've been living here for ten years.",
+"O'n yildan beri."
+],
+[
+"She's ___ this car since 2015.",
+"had",
+"been having",
+"having",
+"have → oddiy PP",
+"She's had this car since 2015.",
+"2015-dan beri bor."
+]
+],
+"bins": [
+[
+"b",
+"⏳",
+"have been …ing (jarayon)"
+],
+[
+"r",
+"✅",
+"have + V3 (natija)"
+]
+],
+"box": [
+[
+"kun bo'yi xat yozyapman",
+0,
+"jarayon",
+"been writing"
+],
+[
+"uchta xat yozdim",
+1,
+"natija",
+"written"
+],
+[
+"ikki soatdan beri kutyapman",
+0,
+"davomiylik",
+"been waiting"
+],
+[
+"filmni uch marta ko'rganman",
+1,
+"necha marta",
+"seen"
+],
+[
+"ertalabdan beri yomg'ir yog'yapti",
+0,
+"jarayon",
+"been raining"
+],
+[
+"kalitimni yo'qotdim",
+1,
+"natija",
+"lost"
+],
+[
+"ko'zing qizil — yig'laganmisan?",
+0,
+"iz",
+"been crying"
+],
+[
+"uni yillardan beri taniyman",
+1,
+"know",
+"known"
+],
+[
+"bir yildan beri o'rganyapman",
+0,
+"davomiylik",
+"been learning"
+],
+[
+"10 kg yo'qotdim",
+1,
+"raqam",
+"lost"
+],
+[
+"ho'lsan — suzgan edingmi?",
+0,
+"iz",
+"been swimming"
+],
+[
+"mashinam 2015-dan beri bor",
+1,
+"have (ega)",
+"had"
+],
+[
+"oylardan beri ta'mirlayapmiz",
+0,
+"jarayon",
+"been repairing"
+],
+[
+"ta'mirni tugatdik",
+1,
+"natija",
+"finished"
+],
+[
+"charchadim — yugurayotgan edim",
+0,
+"iz",
+"been running"
+],
+[
+"hech qachon uchmaganman",
+1,
+"tajriba",
+"flown"
+],
+[
+"ertalabdan beri ishlayapman",
+0,
+"davomiylik",
+"been working"
+],
+[
+"ishni tugatdim",
+1,
+"natija",
+"finished"
+],
+[
+"qo'lingda bo'yoq — bo'yayotgan edingmi?",
+0,
+"iz",
+"been painting"
+],
+[
+"to'rtta kitob o'qidim",
+1,
+"raqam",
+"read"
+]
+]
 }
 ]
 }
