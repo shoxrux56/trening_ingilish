@@ -27589,6 +27589,534 @@
 "the"
 ]
 ]
+},
+{
+"id": "en-b2-12",
+"lv": "B2",
+"o": 12,
+"t": "Grammatika: although, despite, however",
+"s": "Qarama-qarshilik: «Charchagan bo'lsa ham ishladi», «Yomg'irga qaramay», «Biroq…»",
+"rule": [
+[
+"b",
+"-sa ham + to'liq gap",
+"although / even though + gap",
+"Although it rained, we went out."
+],
+[
+"r",
+"…ga qaramay + ot / -ing",
+"despite / in spite of + ot",
+"Despite the rain, we went out."
+],
+[
+"y",
+"biroq (ikki gap orasida)",
+"However, …",
+"It was cold. However, we swam."
+],
+[
+"g",
+"lekin (bitta gap ichida)",
+"but",
+"It was cold, but we swam."
+]
+],
+"rnote": "although + kim + fe'l. despite + ot yoki -ing (despite of ✗!). However — nuqtadan keyin, vergul bilan",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "⚡",
+"t": "Although…"
+},
+"say": "Salom! Ali charchagan edi, lekin baribir ishladi. Yomg'ir yog'di, ammo biz sayrga chiqdik. Qarama-qarshilikni ifodalashning bir nechta usuli bor: **although, despite, however**. Ular rasmiy matn va IELTS insholari uchun juda muhim!"
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"Yomg'ir yog'[sa ham], chiqdik.",
+"-sa ham + gap",
+"b"
+],
+"b": [
+"[Although] it rained, we went out.",
+"although + to'liq gap",
+"b"
+]
+},
+"say": "**although / even though** — …sa ham, …ga qaramay, keyin TO'LIQ gap (kim + fe'l): **Although it rained, we went out** — yomg'ir yog'sa ham, chiqdik. **Even though he was tired, he worked** — charchagan bo'lsa ham ishladi. **even though** — kuchliroq.",
+"ask": {
+"q": "«U boy bo'lsa ham, baxtli emas»?",
+"o": [
+"Although he is rich, he isn't happy.",
+"Despite he is rich, he isn't happy.",
+"Although rich, he isn't happy is."
+],
+"ok": "Barakalla! although + he is.",
+"no": "To'liq gap — although: Although he is rich."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"Yomg'ir[ga qaramay]…",
+"…ga qaramay + ot",
+"b"
+],
+"b": [
+"[Despite] the rain, …",
+"despite + ot / -ing",
+"r"
+]
+},
+"say": "**despite / in spite of** — keyin OT yoki **-ing**, gap emas: **Despite the rain, we went out** — yomg'irga qaramay chiqdik. **Despite being tired, he worked** — charchaganiga qaramay ishladi. Tuzoq: «despite of» — xato! Faqat **despite** yoki **in spite of**.",
+"ask": {
+"q": "«Charchaganiga qaramay, u ishladi»?",
+"o": [
+"Despite being tired, he worked.",
+"Despite of being tired, he worked.",
+"Despite he was tired, he worked."
+],
+"ok": "Zo'r! despite + being.",
+"no": "despite + -ing: Despite being tired."
+}
+},
+{
+"v": {
+"k": "boxes",
+"b": [
+[
+"b",
+"📝",
+"although + gap",
+"kim + fe'l"
+],
+[
+"r",
+"📦",
+"despite + ot/-ing",
+"the rain, being"
+]
+],
+"fly": [
+"the cold weather",
+"r",
+"despite"
+]
+},
+"say": "Ikkita quti, bitta savol: keyin nima keladi? **Kim + fe'l** (it rained, he was tired) — **although**. **Ot yoki -ing** (the rain, his age, being tired) — **despite**. Ma'no bir xil, faqat grammatika farqli!",
+"ask": {
+"q": "___ his age, he runs every day.",
+"o": [
+"Despite",
+"Although",
+"However"
+],
+"ok": "Ajoyib! his age — ot: despite.",
+"no": "Keyin ot (his age) — despite."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"It was cold, [but] we swam.",
+"bitta gap ichida — but",
+"g"
+],
+"b": [
+"It was cold. [However], we swam.",
+"ikki gap — However,",
+"y"
+]
+},
+"say": "**but** — bitta gap ichida, vergul bilan. **However** — rasmiyroq, odatda nuqtadan keyin yangi gap boshida va vergul bilan: **The plan was good. However, it failed** — reja yaxshi edi. Biroq u muvaffaqiyatsiz bo'ldi. Insholarda **However** juda chiroyli!",
+"ask": {
+"q": "Rasmiy: «Narx yuqori. Biroq, sifat a'lo»",
+"o": [
+"The price is high. However, the quality is excellent.",
+"The price is high. Despite, the quality is excellent.",
+"The price is high. Although, the quality is excellent."
+],
+"ok": "Qoyil! However, …",
+"no": "Yangi gap boshida — However,"
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: **although / even though + to'liq gap**: Although it rained. **despite / in spite of + ot yoki -ing**: Despite the rain, despite being tired (despite of ✗). **However,** — yangi gapda. **but** — bitta gapda. Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+991201,
+"Although it rained, we went out.",
+"Yomg'ir yog'sa ham, chiqdik.",
+"☔",
+"although + gap",
+[
+"Despite it rained, we went out.",
+"Although the rain, we went out."
+]
+],
+[
+991202,
+"Despite the rain, we went out.",
+"Yomg'irga qaramay chiqdik.",
+"🌧️",
+"despite + ot",
+[
+"Despite of the rain, we went out.",
+"Although the rain, we went out."
+]
+],
+[
+991203,
+"Despite being tired, he worked.",
+"Charchaganiga qaramay ishladi.",
+"😓",
+"despite + -ing",
+[
+"Despite of being tired, he worked.",
+"Despite he was tired, he worked."
+]
+],
+[
+991204,
+"Even though he is rich, he isn't happy.",
+"Boy bo'lsa ham, baxtli emas.",
+"💰",
+"even though + gap",
+[
+"Even though rich, he isn't happy is.",
+"Despite he is rich, he isn't happy."
+]
+],
+[
+991205,
+"The plan was good. However, it failed.",
+"Reja yaxshi edi. Biroq, u muvaffaqiyatsiz bo'ldi.",
+"📉",
+"However,",
+[
+"The plan was good. Despite, it failed.",
+"The plan was good. Although, it failed."
+]
+],
+[
+991206,
+"Despite his age, he runs every day.",
+"Yoshiga qaramay, u har kuni yuguradi.",
+"🏃‍♂️",
+"despite + ot",
+[
+"Although his age, he runs every day.",
+"Despite of his age, he runs every day."
+]
+],
+[
+991207,
+"In spite of the traffic, we arrived on time.",
+"Tirbandlikka qaramay vaqtida keldik.",
+"🚗",
+"in spite of + ot",
+[
+"In spite the traffic, we arrived on time.",
+"Although the traffic, we arrived on time."
+]
+],
+[
+991208,
+"It was cold, but we swam.",
+"Sovuq edi, lekin suzdik.",
+"🏊",
+"but — bitta gap",
+[
+"It was cold, however we swam despite.",
+"It was cold, despite we swam."
+]
+],
+[
+991209,
+"Although she studied hard, she failed.",
+"Qattiq o'qigan bo'lsa ham, yiqildi.",
+"📚",
+"although + gap",
+[
+"Despite she studied hard, she failed.",
+"Although studying hard she failed was."
+]
+],
+[
+991210,
+"Despite having little money, they were happy.",
+"Pullari kam bo'lishiga qaramay, baxtli edilar.",
+"😊",
+"despite + -ing",
+[
+"Despite they had little money, they were happy.",
+"Despite of having little money, they were happy."
+]
+],
+[
+991211,
+"The hotel was cheap. However, it was very clean.",
+"Mehmonxona arzon edi. Biroq, juda toza edi.",
+"🏨",
+"However,",
+[
+"The hotel was cheap. Although, it was very clean.",
+"The hotel was cheap. Despite, it was very clean."
+]
+],
+[
+991212,
+"Even though I was ill, I went to work.",
+"Kasal bo'lsam ham, ishga bordim.",
+"🤒",
+"even though + gap",
+[
+"Even though ill, I went to work was.",
+"Despite I was ill, I went to work."
+]
+]
+],
+"q": [
+[
+"___ it rained, we went out.",
+"Although",
+"Despite",
+"However",
+"+ gap → although",
+"Although it rained, we went out.",
+"Yog'sa ham chiqdik."
+],
+[
+"___ the rain, we went out.",
+"Despite",
+"Although",
+"Despite of",
+"+ ot → despite",
+"Despite the rain, we went out.",
+"Yomg'irga qaramay."
+],
+[
+"Despite ___ tired, he worked.",
+"being",
+"he was",
+"be",
+"despite + -ing",
+"Despite being tired, he worked.",
+"Charchaganiga qaramay."
+],
+[
+"___ he is rich, he isn't happy.",
+"Even though",
+"Despite",
+"In spite of",
+"+ gap",
+"Even though he is rich, he isn't happy.",
+"Boy bo'lsa ham."
+],
+[
+"The plan was good. ___, it failed.",
+"However",
+"Although",
+"Despite",
+"yangi gap → However",
+"The plan was good. However, it failed.",
+"Biroq."
+],
+[
+"___ his age, he runs every day.",
+"Despite",
+"Although",
+"Even though",
+"+ ot",
+"Despite his age, he runs every day.",
+"Yoshiga qaramay."
+],
+[
+"In spite ___ the traffic, we arrived.",
+"of",
+"—",
+"that",
+"in spite of",
+"In spite of the traffic, we arrived.",
+"Tirbandlikka qaramay."
+],
+[
+"It was cold, ___ we swam.",
+"but",
+"despite",
+"however of",
+"bitta gap → but",
+"It was cold, but we swam.",
+"Lekin suzdik."
+],
+[
+"___ she studied hard, she failed.",
+"Although",
+"Despite",
+"In spite of",
+"+ gap",
+"Although she studied hard, she failed.",
+"O'qigan bo'lsa ham."
+],
+[
+"Despite ___ little money, they were happy.",
+"having",
+"they had",
+"have",
+"despite + -ing",
+"Despite having little money, they were happy.",
+"Pul kam bo'lsa ham."
+]
+],
+"bins": [
+[
+"b",
+"📝",
+"although (+ gap)"
+],
+[
+"r",
+"📦",
+"despite (+ ot / -ing)"
+],
+[
+"y",
+"⏭️",
+"However, (yangi gap)"
+]
+],
+"box": [
+[
+"… it rained, we went out",
+0,
+"+ gap",
+"Although"
+],
+[
+"… the rain, we went out",
+1,
+"+ ot",
+"Despite"
+],
+[
+"It rained. …, we went out",
+2,
+"yangi gap",
+"However"
+],
+[
+"… he was tired, he worked",
+0,
+"+ gap",
+"Although"
+],
+[
+"… being tired, he worked",
+1,
+"+ -ing",
+"Despite"
+],
+[
+"He was tired. …, he worked",
+2,
+"yangi gap",
+"However"
+],
+[
+"… she is old, she dances",
+0,
+"+ gap",
+"Even though"
+],
+[
+"… her age, she dances",
+1,
+"+ ot",
+"Despite"
+],
+[
+"The plan was good. …, it failed",
+2,
+"yangi gap",
+"However"
+],
+[
+"… we had little money, we were happy",
+0,
+"+ gap",
+"Although"
+],
+[
+"… having little money, …",
+1,
+"+ -ing",
+"Despite"
+],
+[
+"The hotel was cheap. …, it was clean",
+2,
+"yangi gap",
+"However"
+],
+[
+"… I was ill, I went to work",
+0,
+"+ gap",
+"Even though"
+],
+[
+"… the traffic, we arrived",
+1,
+"+ ot",
+"In spite of"
+],
+[
+"The food was bad. …, the view was great",
+2,
+"yangi gap",
+"However"
+],
+[
+"… he studied, he failed",
+0,
+"+ gap",
+"Although"
+],
+[
+"… the cold weather, we swam",
+1,
+"+ ot",
+"Despite"
+],
+[
+"Prices rose. …, sales grew",
+2,
+"yangi gap",
+"However"
+],
+[
+"… it was late, they kept talking",
+0,
+"+ gap",
+"Although"
+],
+[
+"… the noise, I slept well",
+1,
+"+ ot",
+"Despite"
+]
+]
 }
 ]
 }
