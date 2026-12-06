@@ -19360,6 +19360,610 @@
 "must be"
 ]
 ]
+},
+{
+"id": "en-b1-14",
+"lv": "B1",
+"o": 14,
+"t": "Grammatika: had to, will have to, didn't need to",
+"s": "Majburiyat boshqa zamonlarda: «…ishga to'g'ri keldi», «…ishga to'g'ri keladi», «…ish shart emas edi»",
+"rule": [
+[
+"b",
+"o'tgan: …ishimga to'g'ri keldi",
+"had to + fe'l",
+"I had to wait."
+],
+[
+"y",
+"kelasi: …ishimga to'g'ri keladi",
+"will have to + fe'l",
+"You'll have to pay."
+],
+[
+"g",
+"shart emas edi",
+"didn't have to · didn't need to",
+"I didn't have to work."
+],
+[
+"r",
+"must ning o'tgani yo'q!",
+"must → had to",
+"I must go → I had to go"
+]
+],
+"rnote": "must faqat hozir/kelajak. O'tganda — had to, kelasida — will have to",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "⛓️",
+"t": "I had to…"
+},
+"say": "Salom! Ali kechagi kunidan shikoyat qilyapti: «Ikki soat avtobus kutishimga to'g'ri keldi! Ertaga ham erta turishimga to'g'ri keladi». A2 da **must** va **have to** ni o'rgandik. Endi ularni o'tmish va kelajakka ko'chiramiz."
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"kutish[imga to'g'ri keldi]",
+"o'zbekcha: majbur bo'ldim",
+"b"
+],
+"b": [
+"I [had to] wait.",
+"had to + fe'l",
+"r"
+]
+},
+"say": "O'tgan zamon — **had to**: **I had to wait two hours** — ikki soat kutishimga to'g'ri keldi. **She had to work on Sunday** — u yakshanba ishlashga majbur bo'ldi. Hamma shaxs uchun bir xil: **had to**.",
+"ask": {
+"q": "«Kecha taksi olishga majbur bo'ldik»?",
+"o": [
+"We had to take a taxi yesterday.",
+"We must take a taxi yesterday.",
+"We have to took a taxi yesterday."
+],
+"ok": "Barakalla! had to + take.",
+"no": "O'tgan majburiyat — had to take."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"I [must] go.",
+"hozir: ketishim kerak",
+"y"
+],
+"b": [
+"I [had to] go.",
+"o'tgan: ketishimga to'g'ri keldi",
+"r"
+]
+},
+"say": "Muhim: **must** ning o'tgan shakli yo'q! «I musted» — bunday so'z yo'q. O'tmishda doim **had to**: **I must go → Yesterday I had to go early** — kecha erta ketishimga to'g'ri keldi.",
+"ask": {
+"q": "Kecha: «Shifokorga borishim kerak edi»",
+"o": [
+"I had to see a doctor.",
+"I must see a doctor yesterday.",
+"I have to saw a doctor."
+],
+"ok": "Zo'r! O'tgan — had to.",
+"no": "must ning o'tgani — had to."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"You'll [have to] pay.",
+"to'lashingga to'g'ri keladi",
+"y"
+],
+[
+"We'll [have to] wait.",
+"kutishimizga to'g'ri keladi",
+"y"
+]
+]
+},
+"say": "Kelasi zamon — **will have to**: **If you lose the card, you'll have to pay** — kartani yo'qotsang, to'lashingga to'g'ri keladi. **We'll have to wait for the next bus** — keyingi avtobusni kutishimizga to'g'ri keladi.",
+"ask": {
+"q": "«Ertaga erta turishimga to'g'ri keladi»?",
+"o": [
+"I'll have to get up early tomorrow.",
+"I'll must get up early tomorrow.",
+"I have to will get up early tomorrow."
+],
+"ok": "Ajoyib! will have to.",
+"no": "Kelasi — will have to: I'll have to get up early."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"I [didn't have to] work.",
+"ishlashim shart emas edi",
+"g"
+],
+"b": [
+"I [didn't need to] hurry.",
+"shoshilishim shart emas edi",
+"g"
+]
+},
+"say": "Shart emas edi — **didn't have to** yoki **didn't need to**: **It was Sunday, so I didn't have to work** — yakshanba edi, ishlashim shart emas edi. **I didn't need to hurry, there was time** — shoshilmasam ham bo'lardi, vaqt bor edi.",
+"ask": {
+"q": "«Bepul edi, to'lashimiz shart emas edi»?",
+"o": [
+"It was free, so we didn't have to pay.",
+"It was free, so we mustn't pay.",
+"It was free, so we hadn't to paid."
+],
+"ok": "Qoyil! didn't have to.",
+"no": "Shart emas edi — didn't have to pay."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: o'tgan majburiyat — **had to**. Kelasi — **will have to**. Shart emas edi — **didn't have to / didn't need to**. **must** faqat hozir, o'tgani yo'q! Endi mashq va tanlov o'yini!"
+}
+],
+"i": [
+[
+981401,
+"I had to wait two hours.",
+"Ikki soat kutishimga to'g'ri keldi.",
+"⏳",
+"had to + wait",
+[
+"I must wait two hours yesterday.",
+"I had to waited two hours."
+]
+],
+[
+981402,
+"She had to work on Sunday.",
+"U yakshanba ishlashga majbur bo'ldi.",
+"💼",
+"had to",
+[
+"She has to worked on Sunday.",
+"She musted work on Sunday."
+]
+],
+[
+981403,
+"You'll have to pay.",
+"To'lashingga to'g'ri keladi.",
+"💳",
+"will have to",
+[
+"You'll must pay.",
+"You have to will pay."
+]
+],
+[
+981404,
+"I didn't have to work.",
+"Ishlashim shart emas edi.",
+"🛋️",
+"didn't have to",
+[
+"I hadn't to work.",
+"I didn't had to work."
+]
+],
+[
+981405,
+"We had to take a taxi.",
+"Taksi olishga majbur bo'ldik.",
+"🚕",
+"had to + take",
+[
+"We had to took a taxi.",
+"We must took a taxi."
+]
+],
+[
+981406,
+"I didn't need to hurry.",
+"Shoshilishim shart emas edi.",
+"🐢",
+"didn't need to",
+[
+"I didn't needed to hurry.",
+"I needn't to hurried."
+]
+],
+[
+981407,
+"We'll have to wait for the next bus.",
+"Keyingi avtobusni kutishimizga to'g'ri keladi.",
+"🚌",
+"will have to",
+[
+"We'll must wait for the next bus.",
+"We will have wait for the next bus."
+]
+],
+[
+981408,
+"Did you have to wear a uniform?",
+"Forma kiyishing kerakmidi?",
+"👔",
+"savol → Did you have to",
+[
+"Had you to wear a uniform?",
+"Did you had to wear a uniform?"
+]
+],
+[
+981409,
+"He had to sell his car.",
+"U mashinasini sotishga majbur bo'ldi.",
+"🚗",
+"had to",
+[
+"He must sold his car.",
+"He had to sold his car."
+]
+],
+[
+981410,
+"You won't have to cook today.",
+"Bugun ovqat pishirishing shart bo'lmaydi.",
+"🍽️",
+"won't have to",
+[
+"You won't must cook today.",
+"You don't will have to cook today."
+]
+],
+[
+981411,
+"It was free, so we didn't have to pay.",
+"Bepul edi, to'lashimiz shart emas edi.",
+"🆓",
+"didn't have to",
+[
+"It was free, so we mustn't pay.",
+"It was free, so we hadn't to pay."
+]
+],
+[
+981412,
+"I'll have to get up early tomorrow.",
+"Ertaga erta turishimga to'g'ri keladi.",
+"⏰",
+"will have to",
+[
+"I'll must get up early tomorrow.",
+"I have to will get up early tomorrow."
+]
+]
+],
+"q": [
+[
+"Yesterday I ___ to wait two hours.",
+"had",
+"must",
+"have",
+"o'tgan → had to",
+"Yesterday I had to wait two hours.",
+"Kutishimga to'g'ri keldi."
+],
+[
+"You'll ___ to pay.",
+"have",
+"must",
+"had",
+"will have to",
+"You'll have to pay.",
+"To'lashingga to'g'ri keladi."
+],
+[
+"I ___ have to work. (shart emas edi)",
+"didn't",
+"don't",
+"hadn't",
+"o'tgan inkor",
+"I didn't have to work.",
+"Ishlash shart emas edi."
+],
+[
+"We had to ___ a taxi.",
+"take",
+"took",
+"taken",
+"had to + toza",
+"We had to take a taxi.",
+"Taksi olishga majbur bo'ldik."
+],
+[
+"I didn't ___ to hurry.",
+"need",
+"needed",
+"needs",
+"didn't + toza",
+"I didn't need to hurry.",
+"Shoshilish shart emas edi."
+],
+[
+"___ you have to wear a uniform?",
+"Did",
+"Had",
+"Must",
+"o'tgan savol → Did",
+"Did you have to wear a uniform?",
+"Forma kerakmidi?"
+],
+[
+"He had to ___ his car.",
+"sell",
+"sold",
+"selling",
+"had to + toza",
+"He had to sell his car.",
+"Sotishga majbur bo'ldi."
+],
+[
+"You won't have to ___ today.",
+"cook",
+"cooked",
+"cooking",
+"won't have to + toza",
+"You won't have to cook today.",
+"Pishirish shart bo'lmaydi."
+],
+[
+"I'll have to ___ up early.",
+"get",
+"got",
+"getting",
+"will have to + toza",
+"I'll have to get up early.",
+"Erta turishim kerak bo'ladi."
+],
+[
+"She ___ to work on Sunday. (o'tgan)",
+"had",
+"must",
+"has",
+"o'tgan → had",
+"She had to work on Sunday.",
+"Ishlashga majbur bo'ldi."
+]
+],
+"box": [
+[
+"Kecha kutishimga to'g'ri keldi: I … wait",
+0,
+"o'tgan",
+"had to",
+[
+"had to",
+"must",
+"have to"
+]
+],
+[
+"Ertaga to'lashingga to'g'ri keladi: You … pay",
+0,
+"kelasi",
+"'ll have to",
+[
+"'ll have to",
+"'ll must",
+"had to"
+]
+],
+[
+"Shart emas edi: I … work",
+0,
+"o'tgan inkor",
+"didn't have to",
+[
+"didn't have to",
+"mustn't",
+"hadn't to"
+]
+],
+[
+"Hozir: I … go now (qat'iy)",
+0,
+"hozir",
+"must",
+[
+"must",
+"had to",
+"musted"
+]
+],
+[
+"Kecha taksi olishga majbur bo'ldik",
+0,
+"o'tgan",
+"had to",
+[
+"had to",
+"must",
+"will have to"
+]
+],
+[
+"Shoshilish shart emas edi",
+0,
+"o'tgan inkor",
+"didn't need to",
+[
+"didn't need to",
+"needn't to",
+"mustn't"
+]
+],
+[
+"Keyingi avtobusni kutishimizga to'g'ri keladi",
+0,
+"kelasi",
+"'ll have to",
+[
+"'ll have to",
+"had to",
+"'ll must"
+]
+],
+[
+"Forma kiyishing kerakmidi? … you have to…",
+0,
+"o'tgan savol",
+"Did",
+[
+"Did",
+"Had",
+"Must"
+]
+],
+[
+"U mashinasini sotishga majbur bo'ldi",
+0,
+"o'tgan",
+"had to",
+[
+"had to",
+"must",
+"has to"
+]
+],
+[
+"Bugun pishirishing shart bo'lmaydi",
+0,
+"kelasi inkor",
+"won't have to",
+[
+"won't have to",
+"mustn't",
+"didn't have to"
+]
+],
+[
+"Erta turishim kerak bo'ladi (ertaga)",
+0,
+"kelasi",
+"'ll have to",
+[
+"'ll have to",
+"had to",
+"must to"
+]
+],
+[
+"Bepul edi — to'lash shart emas edi",
+0,
+"o'tgan inkor",
+"didn't have to",
+[
+"didn't have to",
+"mustn't",
+"don't have to"
+]
+],
+[
+"Kecha ishlashim kerak edi",
+0,
+"o'tgan",
+"had to",
+[
+"had to",
+"must",
+"should to"
+]
+],
+[
+"Agar kechiksang, kutishingga to'g'ri keladi",
+0,
+"kelasi",
+"'ll have to",
+[
+"'ll have to",
+"had to",
+"must to"
+]
+],
+[
+"Hozir ketishim kerak",
+0,
+"hozir",
+"have to",
+[
+"have to",
+"had to",
+"will had to"
+]
+],
+[
+"U uch marta qo'ng'iroq qilishga majbur bo'ldi",
+0,
+"o'tgan",
+"had to",
+[
+"had to",
+"must",
+"has to"
+]
+],
+[
+"Biz uyni sotishga majbur bo'lmadik",
+0,
+"o'tgan inkor",
+"didn't have to",
+[
+"didn't have to",
+"hadn't",
+"mustn't"
+]
+],
+[
+"Sen ko'proq o'qishingga to'g'ri keladi",
+0,
+"kelasi",
+"'ll have to",
+[
+"'ll have to",
+"had to",
+"must to"
+]
+],
+[
+"Kecha nima qilishing kerak edi? What … you have to do?",
+0,
+"o'tgan savol",
+"did",
+[
+"did",
+"had",
+"must"
+]
+],
+[
+"Men kutishim shart emas edi",
+0,
+"o'tgan inkor",
+"didn't need to",
+[
+"didn't need to",
+"mustn't",
+"don't need"
+]
+]
+]
 }
 ]
 }
