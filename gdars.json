@@ -22674,6 +22674,539 @@
 "arrived"
 ]
 ]
+},
+{
+"id": "en-b2-3",
+"lv": "B2",
+"o": 3,
+"t": "Grammatika: If I had known, I would have…",
+"s": "3-shart gap: o'tmishdagi afsus. «Bilganimda, aytgan bo'lardim», «Erta turganimda, kechikmasdim»",
+"rule": [
+[
+"b",
+"If + had + V3",
+"If I had known…",
+"If you had called…"
+],
+[
+"r",
+"…, would have + V3",
+"…I would have told you.",
+"…we would have come."
+],
+[
+"y",
+"faqat o'tmish, o'zgartirib bo'lmaydi",
+"afsus, tanqid",
+"If she had studied, she'd have passed."
+],
+[
+"g",
+"inkor",
+"hadn't · wouldn't have",
+"If I hadn't missed the bus…"
+]
+],
+"rnote": "1-shart: real kelajak. 2-shart: hozirgi xayol. 3-shart: o'tmishdagi xayol (endi kech!)",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "😔",
+"t": "If only…"
+},
+"say": "Salom! Ali imtihondan yiqildi: «Agar ko'proq o'qiganimda, o'tgan bo'lardim». Lekin endi kech — imtihon o'tib ketdi. O'tmishdagi afsus va «agar shunday bo'lganida edi» — bu **3-shart gap**. Uchta shart gapning eng «qayg'uli»si!"
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"bil[ganimda], ayt[gan bo'lardim]",
+"o'zbekcha: -ganimda, -gan bo'lardim",
+"b"
+],
+"b": [
+"If I [had known], I [would have told] you.",
+"had + V3, would have + V3",
+"r"
+]
+},
+"say": "Tuzilishi: **If + had + V3, would have + V3**: **If I had known, I would have told you** — bilganimda, senga aytgan bo'lardim (lekin bilmadim). **If you had called, I would have come** — qo'ng'iroq qilganingda, kelgan bo'lardim.",
+"ask": {
+"q": "«Ko'proq o'qiganida, o'tgan bo'lardi»?",
+"o": [
+"If he had studied more, he would have passed.",
+"If he studied more, he would pass.",
+"If he had studied more, he would passed."
+],
+"ok": "Barakalla! had studied, would have passed.",
+"no": "O'tmish afsus — had studied, would have passed."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"1: If it [rains], I [will] stay.",
+"real kelajak",
+"g"
+],
+[
+"2: If I [had] money, I [would] buy.",
+"hozirgi xayol",
+"y"
+],
+[
+"3: If I [had had] money, I [would have] bought.",
+"o'tmish xayol",
+"r"
+]
+]
+},
+"say": "Uchala shart yonma-yon: 1 — mumkin: **will**. 2 — hozir xayol: **would**. 3 — o'tmishda bo'lmadi, endi kech: **would have + V3**. **If I had had money last year, I would have bought a car** — o'tgan yili pulim bo'lganida, mashina olgan bo'lardim.",
+"ask": {
+"q": "O'tgan yil haqida: «Vaqtim bo'lganida, sizga tashrif buyurgan bo'lardim»",
+"o": [
+"If I had had time, I would have visited you.",
+"If I had time, I would visit you.",
+"If I have time, I will visit you."
+],
+"ok": "Zo'r! O'tmish — 3-shart.",
+"no": "O'tmish — had had, would have visited."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"If I [hadn't] missed the bus…",
+"avtobusdan qolmaganimda…",
+"r"
+],
+"b": [
+"…I [wouldn't have] been late.",
+"…kechikmagan bo'lardim",
+"r"
+]
+},
+"say": "Inkor: **hadn't** va **wouldn't have**: **If I hadn't missed the bus, I wouldn't have been late** — avtobusdan qolmaganimda, kechikmagan bo'lardim. Og'zaki qisqa: **I'd have** = I would have, **If I'd known** = If I had known.",
+"ask": {
+"q": "«Yomg'ir yog'maganida, piknikka borgan bo'lardik»?",
+"o": [
+"If it hadn't rained, we would have gone on a picnic.",
+"If it didn't rain, we would go on a picnic.",
+"If it hadn't rained, we would went on a picnic."
+],
+"ok": "Ajoyib! hadn't rained, would have gone.",
+"no": "hadn't rained, would have gone."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"I [would have] helped.",
+"yordam bergan bo'lardim",
+"b"
+],
+[
+"You [could have] died!",
+"o'lishing mumkin edi!",
+"y"
+],
+[
+"You [should have] told me!",
+"menga aytishing kerak edi!",
+"r"
+]
+]
+},
+"say": "Bonus: **would have, could have, should have + V3** — o'tmish haqida his: **You should have told me!** — menga aytishing kerak edi! **You could have died!** — o'lishing mumkin edi! **I would have helped** — yordam bergan bo'lardim. Kundalik nutqda juda ko'p!",
+"ask": {
+"q": "«Menga aytishing kerak edi!»",
+"o": [
+"You should have told me!",
+"You should told me!",
+"You should have tell me!"
+],
+"ok": "Qoyil! should have told.",
+"no": "O'tmish tanqid — should have + V3."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: o'tmish afsus — **If + had + V3, would have + V3**: If I had known, I would have told you. Inkor — **hadn't, wouldn't have**. Bonus: **should have, could have**. Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+990301,
+"If I had known, I would have told you.",
+"Bilganimda, senga aytgan bo'lardim.",
+"🤐",
+"had known, would have told",
+[
+"If I knew, I would have told you.",
+"If I had known, I would told you."
+]
+],
+[
+990302,
+"If he had studied more, he would have passed.",
+"Ko'proq o'qiganida, o'tgan bo'lardi.",
+"📚",
+"had studied, would have passed",
+[
+"If he studied more, he would pass.",
+"If he had studied more, he would passed."
+]
+],
+[
+990303,
+"If you had called, I would have come.",
+"Qo'ng'iroq qilganingda, kelgan bo'lardim.",
+"📞",
+"had called",
+[
+"If you called, I would have come.",
+"If you had called, I will come."
+]
+],
+[
+990304,
+"If I hadn't missed the bus, I wouldn't have been late.",
+"Avtobusdan qolmaganimda, kechikmagan bo'lardim.",
+"🚌",
+"hadn't, wouldn't have",
+[
+"If I didn't miss the bus, I wouldn't be late.",
+"If I hadn't missed the bus, I wouldn't been late."
+]
+],
+[
+990305,
+"You should have told me!",
+"Menga aytishing kerak edi!",
+"😠",
+"should have + V3",
+[
+"You should told me!",
+"You should have tell me!"
+]
+],
+[
+990306,
+"You could have died!",
+"O'lishing mumkin edi!",
+"⚠️",
+"could have + V3",
+[
+"You could died!",
+"You could have die!"
+]
+],
+[
+990307,
+"If it hadn't rained, we would have gone on a picnic.",
+"Yomg'ir yog'maganida, piknikka borgan bo'lardik.",
+"🧺",
+"hadn't rained",
+[
+"If it didn't rain, we would go on a picnic.",
+"If it hadn't rained, we would went on a picnic."
+]
+],
+[
+990308,
+"I would have helped you.",
+"Senga yordam bergan bo'lardim.",
+"🤝",
+"would have helped",
+[
+"I would helped you.",
+"I would have help you."
+]
+],
+[
+990309,
+"If she had left earlier, she would have caught the train.",
+"Ertaroq chiqqanida, poyezdga ulgurgan bo'lardi.",
+"🚆",
+"had left, would have caught",
+[
+"If she left earlier, she would catch the train.",
+"If she had left earlier, she would have catch the train."
+]
+],
+[
+990310,
+"If I'd known you were coming, I'd have cooked.",
+"Kelishingni bilganimda, ovqat pishirgan bo'lardim.",
+"🍲",
+"I'd known, I'd have",
+[
+"If I'd know you were coming, I'd cook.",
+"If I knew you were coming, I'd have cooked."
+]
+],
+[
+990311,
+"We wouldn't have won without you.",
+"Sizsiz yutmagan bo'lardik.",
+"🏆",
+"wouldn't have won",
+[
+"We wouldn't won without you.",
+"We won't have won without you."
+]
+],
+[
+990312,
+"If they had asked, I would have said yes.",
+"So'rashganida, ha degan bo'lardim.",
+"✅",
+"had asked, would have said",
+[
+"If they asked, I would have said yes.",
+"If they had asked, I would said yes."
+]
+]
+],
+"q": [
+[
+"If I had ___, I would have told you.",
+"known",
+"knew",
+"know",
+"had + V3",
+"If I had known, I would have told you.",
+"Bilganimda."
+],
+[
+"If he had studied, he would ___ passed.",
+"have",
+"had",
+"has",
+"would have",
+"If he had studied, he would have passed.",
+"O'tgan bo'lardi."
+],
+[
+"If you ___ called, I would have come.",
+"had",
+"have",
+"would",
+"If + had",
+"If you had called, I would have come.",
+"Qo'ng'iroq qilganingda."
+],
+[
+"If I hadn't missed the bus, I ___ have been late.",
+"wouldn't",
+"won't",
+"didn't",
+"wouldn't have",
+"If I hadn't missed the bus, I wouldn't have been late.",
+"Kechikmagan bo'lardim."
+],
+[
+"You should have ___ me!",
+"told",
+"tell",
+"telling",
+"should have + V3",
+"You should have told me!",
+"Aytishing kerak edi!"
+],
+[
+"You could have ___!",
+"died",
+"die",
+"dying",
+"could have + V3",
+"You could have died!",
+"O'lishing mumkin edi!"
+],
+[
+"If it ___ rained, we would have gone.",
+"hadn't",
+"didn't",
+"wouldn't",
+"If + hadn't",
+"If it hadn't rained, we would have gone.",
+"Yog'maganida."
+],
+[
+"I would have ___ you.",
+"helped",
+"help",
+"helping",
+"would have + V3",
+"I would have helped you.",
+"Yordam bergan bo'lardim."
+],
+[
+"If she had left earlier, she would have ___ the train.",
+"caught",
+"catch",
+"catched",
+"would have + V3",
+"If she had left earlier, she would have caught the train.",
+"Ulgurgan bo'lardi."
+],
+[
+"We ___ have won without you.",
+"wouldn't",
+"won't",
+"didn't",
+"wouldn't have",
+"We wouldn't have won without you.",
+"Yutmagan bo'lardik."
+]
+],
+"bins": [
+[
+"g",
+"1️⃣",
+"1: will (real)"
+],
+[
+"y",
+"2️⃣",
+"2: would (hozir xayol)"
+],
+[
+"r",
+"3️⃣",
+"3: would have (o'tmish)"
+]
+],
+"box": [
+[
+"Ertaga yomg'ir yog'sa, qolaman",
+0,
+"real",
+"will"
+],
+[
+"Pulim bo'lganida (hozir yo'q)…",
+1,
+"hozir xayol",
+"would"
+],
+[
+"Kecha bilganimda, aytgan bo'lardim",
+2,
+"o'tmish",
+"would have"
+],
+[
+"Vaqting bo'lsa, kel",
+0,
+"real",
+"1"
+],
+[
+"Qush bo'lganimda, uchardim",
+1,
+"hozir xayol",
+"would"
+],
+[
+"O'tgan yil o'qiganimda, o'tgan bo'lardim",
+2,
+"o'tmish",
+"would have"
+],
+[
+"Avtobusdan qolsang, kechikasan",
+0,
+"real",
+"will"
+],
+[
+"Sening o'rningda bo'lsam…",
+1,
+"hozir xayol",
+"would"
+],
+[
+"Avtobusdan qolmaganimda, kechikmasdim (kecha)",
+2,
+"o'tmish",
+"would have"
+],
+[
+"Imtihondan o'tsam, nishonlayman",
+0,
+"real",
+"will"
+],
+[
+"Boy bo'lganimda, sayohat qilardim",
+1,
+"hozir xayol",
+"would"
+],
+[
+"Qo'ng'iroq qilganingda, kelgan bo'lardim (kecha)",
+2,
+"o'tmish",
+"would have"
+],
+[
+"U kelsa, aytaman",
+0,
+"real",
+"will"
+],
+[
+"Javobni bilganimda (hozir)…",
+1,
+"hozir xayol",
+"would"
+],
+[
+"Yomg'ir yog'maganida, borgan bo'lardik (o'tgan hafta)",
+2,
+"o'tmish",
+"would have"
+],
+[
+"Charchasang, dam ol",
+0,
+"real",
+"1"
+],
+[
+"Londonda yashaganimda…",
+1,
+"hozir xayol",
+"would"
+],
+[
+"Kelishingni bilganimda, pishirgan bo'lardim",
+2,
+"o'tmish",
+"would have"
+],
+[
+"Do'kon ochiq bo'lsa, olaman",
+0,
+"real",
+"will"
+],
+[
+"Sensiz yutmagan bo'lardik (o'yin tugadi)",
+2,
+"o'tmish",
+"would have"
+]
+]
 }
 ]
 }
