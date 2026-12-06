@@ -35101,6 +35101,553 @@
 ]
 ]
 ]
+},
+{
+"id": "en-c1-9",
+"lv": "C1",
+"o": 9,
+"t": "Grammatika: needn't have, didn't need to, should have",
+"s": "O'tmishga baho: «…masam ham bo'lardi (lekin qildim)», «…shim shart emas edi», «…shim kerak edi»",
+"rule": [
+[
+"b",
+"qildim, lekin shart emas ekan",
+"needn't have + V3",
+"I needn't have cooked — they ate out."
+],
+[
+"r",
+"shart emas edi (va qilmadim)",
+"didn't need to + fe'l",
+"I didn't need to cook, so I rested."
+],
+[
+"y",
+"qilish kerak edi (qilmadim)",
+"should have + V3",
+"I should have studied."
+],
+[
+"g",
+"qilmaslik kerak edi (qildim)",
+"shouldn't have + V3",
+"You shouldn't have said that."
+]
+],
+"rnote": "needn't have + V3 — ish QILINGAN, lekin befoyda. didn't need to — odatda QILINMAGAN",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "🤦",
+"t": "I needn't have…"
+},
+"say": "Salom! Lola mehmonlar uchun palov pishirdi. Mehmonlar keldi: «Biz restoranda ovqatlanib keldik». Lola: «Pishirmasam ham bo'lar ekan!» O'tmishdagi harakatlarga baho berish — C1 ning nozik mavzusi. Ikki gap juda o'xshash, lekin ma'no farqli: **needn't have cooked** va **didn't need to cook**."
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"I [needn't have] cooked.",
+"pishirdim, lekin shart emas ekan",
+"b"
+],
+"b": [
+"I [didn't need to] cook.",
+"pishirish shart emas edi (pishirmadim)",
+"r"
+]
+},
+"say": "**needn't have + V3** — ish qilingan, lekin befoyda bo'lib chiqdi: **I needn't have cooked — they had already eaten** — pishirmasam ham bo'lardi, ular yeb kelishgan ekan. **didn't need to + fe'l** — shart emas edi, odatda qilinmagan: **I didn't need to cook, so I went for a walk** — pishirishim shart emas edi, sayrga chiqdim.",
+"ask": {
+"q": "Soyabon oldim, yomg'ir yog'madi: «Soyabon olmasam ham bo'lardi»",
+"o": [
+"I needn't have taken an umbrella.",
+"I didn't need take an umbrella.",
+"I needn't took an umbrella."
+],
+"ok": "Barakalla! Oldim, lekin befoyda — needn't have taken.",
+"no": "Qilingan, befoyda — needn't have + V3."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"I [should have] studied.",
+"o'qishim kerak edi (o'qimadim)",
+"y"
+],
+"b": [
+"You [shouldn't have] said that.",
+"buni aytmasliging kerak edi (aytding)",
+"g"
+]
+},
+"say": "Afsus va tanqid — **should have + V3**: **I should have studied harder** — ko'proq o'qishim kerak edi (o'qimadim). **shouldn't have + V3**: **You shouldn't have said that** — buni aytmasliging kerak edi (aytding). Sovg'a olganda ham: **Oh, you shouldn't have!** — voy, ovora bo'libsiz-da!",
+"ask": {
+"q": "«Unga aytishim kerak edi (aytmadim)»",
+"o": [
+"I should have told her.",
+"I should told her.",
+"I should have tell her."
+],
+"ok": "Zo'r! should have told.",
+"no": "Kerak edi — should have + V3: told."
+}
+},
+{
+"v": {
+"k": "boxes",
+"b": [
+[
+"b",
+"🙃",
+"needn't have V3",
+"qildim — befoyda"
+],
+[
+"r",
+"🛋️",
+"didn't need to",
+"shart emas edi"
+],
+[
+"y",
+"😔",
+"should have V3",
+"kerak edi (qilmadim)"
+],
+[
+"g",
+"🤦",
+"shouldn't have V3",
+"qilmaslik kerak edi"
+]
+],
+"fly": [
+"You … eaten so much!",
+"g",
+"shouldn't have"
+]
+},
+"say": "To'rt quti — to'rt baho: befoyda qilingan — **needn't have**. Shart emas edi — **didn't need to**. Qilish kerak edi — **should have**. Qilmaslik kerak edi — **shouldn't have**. Har biri o'tmishga «hakam» kabi qaraydi!",
+"ask": {
+"q": "Oshqozoni og'riyapti: «Shuncha ko'p yemasligim kerak edi»",
+"o": [
+"I shouldn't have eaten so much.",
+"I needn't have eaten so much.",
+"I didn't need eat so much."
+],
+"ok": "Ajoyib! Qilmaslik kerak edi — shouldn't have.",
+"no": "Xato qildim — shouldn't have eaten."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"You [needn't have] bought flowers!",
+"gul olmasang ham bo'lardi! (lekin rahmat)",
+"b"
+],
+[
+"You [shouldn't have]!",
+"ovora bo'libsiz-da!",
+"g"
+]
+]
+},
+"say": "Odob: sovg'a olganda inglizlar «**Oh, you shouldn't have!**» yoki «**You needn't have bought me flowers!**» deydi — bu tanqid emas, minnatdorchilik: «ovora bo'libsiz-da, rahmat!» O'zbekchadagi «Nimaga ovora bo'ldingiz?» ning o'zi!",
+"ask": {
+"q": "Sovg'a oldingiz: «Ovora bo'libsiz-da!»",
+"o": [
+"Oh, you shouldn't have!",
+"Oh, you didn't need!",
+"Oh, you needn't!"
+],
+"ok": "Qoyil! Oh, you shouldn't have!",
+"no": "Odobli ibora — Oh, you shouldn't have!"
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: **needn't have + V3** — qildim, lekin befoyda. **didn't need to** — shart emas edi. **should have + V3** — kerak edi (qilmadim). **shouldn't have + V3** — qilmaslik kerak edi. Sovg'aga — **You shouldn't have!** Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+921901,
+"I needn't have cooked — they had eaten.",
+"Pishirmasam ham bo'lardi — ular yeb kelishgan.",
+"🍲",
+"needn't have + V3",
+[
+"I needn't cooked — they had eaten.",
+"I didn't need have cooked — they had eaten."
+]
+],
+[
+921902,
+"I didn't need to cook, so I rested.",
+"Pishirish shart emas edi, dam oldim.",
+"🛋️",
+"didn't need to",
+[
+"I needn't have to cook, so I rested.",
+"I didn't need cook, so I rested."
+]
+],
+[
+921903,
+"I should have studied harder.",
+"Ko'proq o'qishim kerak edi.",
+"📚",
+"should have + V3",
+[
+"I should studied harder.",
+"I should have study harder."
+]
+],
+[
+921904,
+"You shouldn't have said that.",
+"Buni aytmasliging kerak edi.",
+"🤐",
+"shouldn't have + V3",
+[
+"You shouldn't said that.",
+"You shouldn't have say that."
+]
+],
+[
+921905,
+"I needn't have taken an umbrella.",
+"Soyabon olmasam ham bo'lardi.",
+"☂️",
+"needn't have taken",
+[
+"I needn't took an umbrella.",
+"I didn't need take an umbrella."
+]
+],
+[
+921906,
+"Oh, you shouldn't have!",
+"Voy, ovora bo'libsiz-da!",
+"🎁",
+"odobli ibora",
+[
+"Oh, you didn't need!",
+"Oh, you needn't!"
+]
+],
+[
+921907,
+"I shouldn't have eaten so much.",
+"Shuncha ko'p yemasligim kerak edi.",
+"🤢",
+"shouldn't have eaten",
+[
+"I needn't have eaten so much.",
+"I shouldn't ate so much."
+]
+],
+[
+921908,
+"We should have left earlier.",
+"Ertaroq chiqishimiz kerak edi.",
+"⏰",
+"should have left",
+[
+"We should left earlier.",
+"We should have leave earlier."
+]
+],
+[
+921909,
+"You needn't have bought flowers!",
+"Gul olmasang ham bo'lardi!",
+"💐",
+"needn't have bought",
+[
+"You needn't bought flowers!",
+"You didn't need have bought flowers!"
+]
+],
+[
+921910,
+"He didn't need to wait — the bus came.",
+"U kutishi shart emas edi — avtobus keldi.",
+"🚌",
+"didn't need to wait",
+[
+"He needn't to wait — the bus came.",
+"He didn't need wait — the bus came."
+]
+],
+[
+921911,
+"I should have told her the truth.",
+"Unga haqiqatni aytishim kerak edi.",
+"💬",
+"should have told",
+[
+"I should told her the truth.",
+"I should have tell her the truth."
+]
+],
+[
+921912,
+"They shouldn't have driven so fast.",
+"Ular bunchalik tez haydamasligi kerak edi.",
+"🚗",
+"shouldn't have driven",
+[
+"They shouldn't drove so fast.",
+"They shouldn't have drive so fast."
+]
+]
+],
+"q": [
+[
+"I ___ have cooked — they had eaten.",
+"needn't",
+"didn't need",
+"shouldn't to",
+"befoyda → needn't have",
+"I needn't have cooked.",
+"Pishirmasam ham bo'lardi."
+],
+[
+"I didn't need ___ cook, so I rested.",
+"to",
+"have",
+"—",
+"didn't need to",
+"I didn't need to cook.",
+"Shart emas edi."
+],
+[
+"I should have ___ harder.",
+"studied",
+"study",
+"studying",
+"should have + V3",
+"I should have studied harder.",
+"O'qishim kerak edi."
+],
+[
+"You shouldn't have ___ that.",
+"said",
+"say",
+"saying",
+"shouldn't have + V3",
+"You shouldn't have said that.",
+"Aytmasliging kerak edi."
+],
+[
+"I needn't have ___ an umbrella.",
+"taken",
+"took",
+"take",
+"needn't have + V3",
+"I needn't have taken an umbrella.",
+"Olmasam ham bo'lardi."
+],
+[
+"Oh, you ___ have!",
+"shouldn't",
+"needn't to",
+"didn't",
+"odobli ibora",
+"Oh, you shouldn't have!",
+"Ovora bo'libsiz!"
+],
+[
+"I ___ have eaten so much.",
+"shouldn't",
+"needn't",
+"didn't need",
+"xato → shouldn't have",
+"I shouldn't have eaten so much.",
+"Ko'p yemasligim kerak edi."
+],
+[
+"We should have ___ earlier.",
+"left",
+"leave",
+"leaving",
+"should have + V3",
+"We should have left earlier.",
+"Ertaroq chiqishimiz kerak edi."
+],
+[
+"He didn't ___ to wait.",
+"need",
+"needn't",
+"needed",
+"didn't need to",
+"He didn't need to wait.",
+"Kutishi shart emas edi."
+],
+[
+"They shouldn't have ___ so fast.",
+"driven",
+"drove",
+"drive",
+"shouldn't have + V3",
+"They shouldn't have driven so fast.",
+"Tez haydamasligi kerak edi."
+]
+],
+"bins": [
+[
+"b",
+"🙃",
+"needn't have (befoyda qildim)"
+],
+[
+"r",
+"🛋️",
+"didn't need to (shart emas edi)"
+],
+[
+"y",
+"😔",
+"should have (kerak edi)"
+],
+[
+"g",
+"🤦",
+"shouldn't have (qilmaslik kerak edi)"
+]
+],
+"box": [
+[
+"Pishirdim — ular yeb kelishgan ekan",
+0,
+"befoyda",
+"needn't have cooked"
+],
+[
+"Pishirish shart emas edi, dam oldim",
+1,
+"shart emas",
+"didn't need to cook"
+],
+[
+"Ko'proq o'qishim kerak edi",
+2,
+"afsus",
+"should have studied"
+],
+[
+"Buni aytmasliging kerak edi",
+3,
+"tanqid",
+"shouldn't have said"
+],
+[
+"Soyabon oldim — yomg'ir yog'madi",
+0,
+"befoyda",
+"needn't have taken"
+],
+[
+"Kutish shart emas edi — avtobus keldi",
+1,
+"shart emas",
+"didn't need to wait"
+],
+[
+"Ertaroq chiqishimiz kerak edi",
+2,
+"afsus",
+"should have left"
+],
+[
+"Ko'p yemasligim kerak edi",
+3,
+"tanqid",
+"shouldn't have eaten"
+],
+[
+"Gul olding — ovora bo'libsan",
+0,
+"befoyda (odob)",
+"needn't have bought"
+],
+[
+"Taksi shart emas edi — Ali olib ketdi",
+1,
+"shart emas",
+"didn't need to"
+],
+[
+"Unga haqiqatni aytishim kerak edi",
+2,
+"afsus",
+"should have told"
+],
+[
+"Tez haydamasligi kerak edi",
+3,
+"tanqid",
+"shouldn't have driven"
+],
+[
+"Shoshildim — poyezd kechikkan ekan",
+0,
+"befoyda",
+"needn't have hurried"
+],
+[
+"Ish yo'q edi, erta turish shart emas edi",
+1,
+"shart emas",
+"didn't need to get up"
+],
+[
+"Shifokorga borishing kerak edi",
+2,
+"afsus",
+"should have gone"
+],
+[
+"Unga ishonmasligim kerak edi",
+3,
+"tanqid",
+"shouldn't have trusted"
+],
+[
+"Uni yuvdim — toza ekan",
+0,
+"befoyda",
+"needn't have washed"
+],
+[
+"Pul to'lash shart emas edi — bepul ekan",
+1,
+"shart emas",
+"didn't need to pay"
+],
+[
+"Kechirim so'rashim kerak edi",
+2,
+"afsus",
+"should have apologised"
+],
+[
+"Shuncha pul sarflamasligim kerak edi",
+3,
+"tanqid",
+"shouldn't have spent"
+]
+]
 }
 ]
 }
