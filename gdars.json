@@ -25922,6 +25922,531 @@
 "might have"
 ]
 ]
+},
+{
+"id": "en-b2-9",
+"lv": "B2",
+"o": 9,
+"t": "Grammatika: will be doing, will have done",
+"s": "Kelasi zamonning ikki nozik shakli: «Ertaga soat 5 da uchayotgan bo'laman», «Yilning oxiriga qadar tugatgan bo'laman»",
+"rule": [
+[
+"b",
+"kelajakdagi lahzada jarayon",
+"will be + -ing",
+"At 5 tomorrow I'll be flying."
+],
+[
+"r",
+"kelajakdagi muddatgacha tugagan",
+"will have + V3",
+"By June I'll have finished."
+],
+[
+"y",
+"signal: at this time tomorrow",
+"Future Continuous",
+"This time next week I'll be lying on a beach."
+],
+[
+"g",
+"signal: by + vaqt",
+"Future Perfect",
+"By 2030 she will have graduated."
+]
+],
+"rnote": "-yotgan bo'laman = will be -ing. -gan bo'laman = will have + V3. by = …gacha (shu vaqtgacha)",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "🔭",
+"t": "This time tomorrow…"
+},
+"say": "Salom! Lola ertangi kunni tasavvur qilyapti: «Ertaga shu vaqtda men samolyotda uchayotgan bo'laman. Iyungacha esa o'qishni tugatgan bo'laman». Kelajakdagi aniq lahzaga «sakrab» qarash — buning uchun ikkita maxsus shakl bor. O'zbekchada ham ular bor: **-yotgan bo'laman** va **-gan bo'laman**!"
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"uch[ayotgan bo'laman]",
+"o'zbekcha: -yotgan bo'laman",
+"b"
+],
+"b": [
+"I'll [be flying].",
+"will be + -ing",
+"b"
+]
+},
+"say": "Kelajakdagi aniq lahzada davom etayotgan jarayon — **will be + -ing**: **At 5 o'clock tomorrow I'll be flying to London** — ertaga soat beshda Londonga uchayotgan bo'laman. **This time next week I'll be lying on a beach** — keyingi hafta shu vaqtda plyajda yotgan bo'laman!",
+"ask": {
+"q": "«Ertaga soat 10 da ishlayotgan bo'laman»?",
+"o": [
+"At 10 tomorrow I'll be working.",
+"At 10 tomorrow I'll work been.",
+"At 10 tomorrow I'm going to worked."
+],
+"ok": "Barakalla! will be working.",
+"no": "Lahzada jarayon — will be working."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"tugat[gan bo'laman]",
+"o'zbekcha: -gan bo'laman",
+"r"
+],
+"b": [
+"I'll [have finished].",
+"will have + V3",
+"r"
+]
+},
+"say": "Kelajakdagi muddatgacha tugab bo'lgan ish — **will have + V3**: **By June I'll have finished my studies** — iyungacha o'qishimni tugatgan bo'laman. **by** — …gacha, shu vaqtga qadar. **By the time you arrive, I'll have cooked dinner** — sen kelgunicha ovqat pishirgan bo'laman.",
+"ask": {
+"q": "«2030-yilgacha u universitetni bitirgan bo'ladi»?",
+"o": [
+"By 2030 she will have graduated.",
+"By 2030 she will be graduated.",
+"By 2030 she will graduating."
+],
+"ok": "Zo'r! will have graduated.",
+"no": "by + vaqt → will have + V3."
+}
+},
+{
+"v": {
+"k": "boxes",
+"b": [
+[
+"b",
+"🎞️",
+"will be -ing",
+"lahzada jarayon"
+],
+[
+"r",
+"✅",
+"will have V3",
+"…gacha tugagan"
+]
+],
+"fly": [
+"by Friday",
+"r",
+"will have"
+]
+},
+"say": "Ikki quti, ikki signal: **at 5 tomorrow, this time next week** — lahza, jarayon: **will be -ing**. **by Friday, by 2030, by the time…** — muddat, natija: **will have + V3**. Signal so'zni toping!",
+"ask": {
+"q": "«Jumagacha hisobotni yozib bo'laman»?",
+"o": [
+"I'll have written the report by Friday.",
+"I'll be writing the report by Friday done.",
+"I'll write the report have by Friday."
+],
+"ok": "Ajoyib! by Friday → will have written.",
+"no": "by Friday — will have written."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"[Will you be using] the car tonight?",
+"bugun mashinadan foydalanasizmi? (muloyim)",
+"g"
+],
+[
+"Don't call at 8 — I'll [be sleeping].",
+"8 da qo'ng'iroq qilma — uxlayotgan bo'laman",
+"b"
+]
+]
+},
+"say": "Bonus: **will be -ing** muloyim savol uchun ham: **Will you be using the car tonight?** — bugun kechqurun mashinadan foydalanasizmi? (Men olsam maylimi, degan ma'noda). Va ogohlantirish: **Don't call at 8, I'll be sleeping** — 8 da qo'ng'iroq qilma, uxlayotgan bo'laman.",
+"ask": {
+"q": "«Soat 9 da qo'ng'iroq qilma — dars o'tayotgan bo'laman»",
+"o": [
+"Don't call at 9 — I'll be teaching.",
+"Don't call at 9 — I'll have teach.",
+"Don't call at 9 — I teach will."
+],
+"ok": "Qoyil! I'll be teaching.",
+"no": "Lahzada jarayon — I'll be teaching."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: kelajak lahzasida jarayon — **will be + -ing** (at 5 tomorrow, this time next week). Muddatgacha tugagan — **will have + V3** (by June, by the time). Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+990901,
+"At 5 tomorrow I'll be flying to London.",
+"Ertaga soat 5 da Londonga uchayotgan bo'laman.",
+"✈️",
+"will be + -ing",
+[
+"At 5 tomorrow I'll fly been to London.",
+"At 5 tomorrow I'll have flying to London."
+]
+],
+[
+990902,
+"By June I'll have finished my studies.",
+"Iyungacha o'qishimni tugatgan bo'laman.",
+"🎓",
+"will have + V3",
+[
+"By June I'll be finish my studies.",
+"By June I'll have finish my studies."
+]
+],
+[
+990903,
+"This time next week I'll be lying on a beach.",
+"Keyingi hafta shu vaqtda plyajda yotgan bo'laman.",
+"🏖️",
+"this time next week",
+[
+"This time next week I'll have lie on a beach.",
+"This time next week I'll lying on a beach."
+]
+],
+[
+990904,
+"By 2030 she will have graduated.",
+"2030-yilgacha u bitirgan bo'ladi.",
+"🏛️",
+"by 2030 → will have",
+[
+"By 2030 she will be graduate.",
+"By 2030 she will graduating."
+]
+],
+[
+990905,
+"Don't call at 8 — I'll be sleeping.",
+"8 da qo'ng'iroq qilma — uxlayotgan bo'laman.",
+"😴",
+"will be sleeping",
+[
+"Don't call at 8 — I'll have sleep.",
+"Don't call at 8 — I'll sleeping."
+]
+],
+[
+990906,
+"By the time you arrive, I'll have cooked dinner.",
+"Sen kelgunicha kechki ovqat pishirgan bo'laman.",
+"🍲",
+"by the time → will have",
+[
+"By the time you arrive, I'll be cook dinner.",
+"By the time you will arrive, I'll have cooked dinner."
+]
+],
+[
+990907,
+"Will you be using the car tonight?",
+"Bugun kechqurun mashinadan foydalanasizmi?",
+"🚗",
+"muloyim savol",
+[
+"Will you using the car tonight?",
+"Will you have use the car tonight?"
+]
+],
+[
+990908,
+"I'll have written the report by Friday.",
+"Jumagacha hisobotni yozib bo'laman.",
+"📄",
+"by Friday → will have",
+[
+"I'll be write the report by Friday.",
+"I'll have wrote the report by Friday."
+]
+],
+[
+990909,
+"At midnight we'll be dancing.",
+"Yarim tunda raqs tushayotgan bo'lamiz.",
+"💃",
+"at midnight → will be",
+[
+"At midnight we'll have dance.",
+"At midnight we'll dancing."
+]
+],
+[
+990910,
+"They will have left by then.",
+"Ungacha ular ketib bo'lgan bo'ladi.",
+"🚪",
+"by then → will have",
+[
+"They will be leave by then.",
+"They will have leaved by then."
+]
+],
+[
+990911,
+"Next year I'll be working in Tashkent.",
+"Keyingi yil Toshkentda ishlayotgan bo'laman.",
+"🏙️",
+"jarayon → will be working",
+[
+"Next year I'll have work in Tashkent.",
+"Next year I'll working in Tashkent."
+]
+],
+[
+990912,
+"Will you have finished by six?",
+"Soat oltigacha tugatgan bo'lasanmi?",
+"⏰",
+"savol → will you have",
+[
+"Will you be finish by six?",
+"Will you have finish by six?"
+]
+]
+],
+"q": [
+[
+"At 5 tomorrow I'll be ___ to London.",
+"flying",
+"fly",
+"flown",
+"will be + -ing",
+"At 5 tomorrow I'll be flying to London.",
+"Uchayotgan bo'laman."
+],
+[
+"By June I'll have ___ my studies.",
+"finished",
+"finish",
+"finishing",
+"will have + V3",
+"By June I'll have finished my studies.",
+"Tugatgan bo'laman."
+],
+[
+"This time next week I'll ___ lying on a beach.",
+"be",
+"have",
+"been",
+"will be + -ing",
+"This time next week I'll be lying on a beach.",
+"Yotgan bo'laman."
+],
+[
+"By 2030 she will ___ graduated.",
+"have",
+"be",
+"has",
+"by → will have",
+"By 2030 she will have graduated.",
+"Bitirgan bo'ladi."
+],
+[
+"Don't call at 8 — I'll be ___.",
+"sleeping",
+"sleep",
+"slept",
+"will be + -ing",
+"Don't call at 8 — I'll be sleeping.",
+"Uxlayotgan bo'laman."
+],
+[
+"By the time you arrive, I'll have ___ dinner.",
+"cooked",
+"cook",
+"cooking",
+"will have + V3",
+"By the time you arrive, I'll have cooked dinner.",
+"Pishirgan bo'laman."
+],
+[
+"Will you be ___ the car tonight?",
+"using",
+"use",
+"used",
+"will be + -ing",
+"Will you be using the car tonight?",
+"Foydalanasizmi?"
+],
+[
+"I'll have ___ the report by Friday.",
+"written",
+"wrote",
+"writing",
+"will have + V3",
+"I'll have written the report by Friday.",
+"Yozib bo'laman."
+],
+[
+"They will have ___ by then.",
+"left",
+"leave",
+"leaving",
+"will have + V3",
+"They will have left by then.",
+"Ketib bo'lgan bo'ladi."
+],
+[
+"Next year I'll be ___ in Tashkent.",
+"working",
+"work",
+"worked",
+"will be + -ing",
+"Next year I'll be working in Tashkent.",
+"Ishlayotgan bo'laman."
+]
+],
+"bins": [
+[
+"b",
+"🎞️",
+"will be -ing (lahza)"
+],
+[
+"r",
+"✅",
+"will have V3 (…gacha)"
+]
+],
+"box": [
+[
+"ertaga soat 5 da (uchayotgan bo'laman)",
+0,
+"lahza",
+"will be flying"
+],
+[
+"iyungacha (tugatgan bo'laman)",
+1,
+"muddat",
+"will have finished"
+],
+[
+"keyingi hafta shu vaqtda (yotgan bo'laman)",
+0,
+"lahza",
+"will be lying"
+],
+[
+"2030-yilgacha (bitirgan bo'ladi)",
+1,
+"muddat",
+"will have graduated"
+],
+[
+"8 da (uxlayotgan bo'laman)",
+0,
+"lahza",
+"will be sleeping"
+],
+[
+"sen kelgunicha (pishirgan bo'laman)",
+1,
+"muddat",
+"will have cooked"
+],
+[
+"yarim tunda (raqs tushayotgan bo'lamiz)",
+0,
+"lahza",
+"will be dancing"
+],
+[
+"jumagacha (yozib bo'laman)",
+1,
+"muddat",
+"will have written"
+],
+[
+"ertaga shu paytda (imtihon topshirayotgan bo'laman)",
+0,
+"lahza",
+"will be taking"
+],
+[
+"ungacha (ketib bo'lgan bo'ladi)",
+1,
+"muddat",
+"will have left"
+],
+[
+"keyingi yil (ishlayotgan bo'laman)",
+0,
+"jarayon",
+"will be working"
+],
+[
+"soat oltigacha (tugatgan bo'lasanmi?)",
+1,
+"muddat",
+"will have finished"
+],
+[
+"soat 3 da (uchrashuvda o'tirgan bo'laman)",
+0,
+"lahza",
+"will be sitting"
+],
+[
+"yil oxirigacha (100 kitob o'qigan bo'laman)",
+1,
+"muddat",
+"will have read"
+],
+[
+"ertaga ertalab (yo'lda ketayotgan bo'lamiz)",
+0,
+"lahza",
+"will be driving"
+],
+[
+"50 yoshgacha (uy qurgan bo'laman)",
+1,
+"muddat",
+"will have built"
+],
+[
+"kechqurun 7 da (ovqatlanayotgan bo'lamiz)",
+0,
+"lahza",
+"will be having"
+],
+[
+"sentyabrgacha (ko'chib bo'lgan bo'lamiz)",
+1,
+"muddat",
+"will have moved"
+],
+[
+"dushanba kuni tushda (dars o'tayotgan bo'laman)",
+0,
+"lahza",
+"will be teaching"
+],
+[
+"ertagacha (qaror qilgan bo'laman)",
+1,
+"muddat",
+"will have decided"
+]
+]
 }
 ]
 }
