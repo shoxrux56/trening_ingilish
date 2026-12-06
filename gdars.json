@@ -35648,6 +35648,544 @@
 "shouldn't have spent"
 ]
 ]
+},
+{
+"id": "en-c1-10",
+"lv": "C1",
+"o": 10,
+"t": "Grammatika: What I need is… — ot vazifasidagi gaplar",
+"s": "what / whether / that / how bilan butun gap ot o'rnida: «Menga kerak bo'lgan narsa…», «…mi-yo'qmi bilmayman»",
+"rule": [
+[
+"b",
+"«…gan narsa»",
+"what + ega + fe'l",
+"What I need is time."
+],
+[
+"r",
+"«…mi yo'qmi»",
+"whether / if + darak tartib",
+"I don't know whether he'll come."
+],
+[
+"y",
+"«…ligi» (fakt)",
+"that + gap",
+"The fact that he lied hurts."
+],
+[
+"g",
+"savol so'zi + darak tartib",
+"how/where/why + ega + fe'l",
+"I wonder where she lives."
+]
+],
+"rnote": "Ichki gapda savol tartibi YO'Q: I know where she lives (where does she live — xato). Gap boshida faqat whether (if emas)",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "🧩",
+"t": "What I need is…"
+},
+"say": "Salom! Bugun butun gapni bitta «ot» kabi ishlatamiz. **What I need is a holiday** — menga kerak bo'lgan narsa — dam olish. **I don't know whether he'll come** — u keladimi-yo'qmi bilmayman. Bu gaplar ega yoki to'ldiruvchi bo'lib keladi. C1 nutqi aynan shunday quriladi!"
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"I need [time].",
+"oddiy ot",
+"b"
+],
+"b": [
+"[What I need] is time.",
+"what-gap = ot",
+"b"
+]
+},
+"say": "**what + ega + fe'l** = «…gan narsa»: **What she said surprised me** — uning aytgani meni hayratga soldi. **I'll do what I can** — qo'limdan kelganini qilaman. **What** bu yerda savol emas, «narsa» ma'nosida!",
+"ask": {
+"q": "«Uning aytgani meni hayratga soldi»",
+"o": [
+"What she said surprised me.",
+"What did she say surprised me.",
+"That she said surprised me."
+],
+"ok": "Barakalla! What she said — darak tartib.",
+"no": "«…gan narsa» — what + ega + fe'l: What she said."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"Where [does she live]?",
+"to'g'ri savol",
+"r"
+],
+"b": [
+"I wonder where [she lives].",
+"ichki gap — darak tartib",
+"g"
+]
+},
+"say": "Eng ko'p xato: ichki gapda savol tartibi qolmaydi! **Where does she live?** — to'g'ri savol. Lekin: **I wonder where she lives**, **Do you know why he left?**, **Tell me how it works**. Ichki gapda **do/does/did** yo'q, ega fe'ldan oldin!",
+"ask": {
+"q": "«U nega ketganini bilasizmi?»",
+"o": [
+"Do you know why he left?",
+"Do you know why did he leave?",
+"Do you know why left he?"
+],
+"ok": "Zo'r! why he left — darak tartib.",
+"no": "Ichki gapda: why + he + left."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"I don't know [whether/if] he'll come.",
+"«…mi yo'qmi»",
+"r"
+],
+[
+"[Whether] we go depends on the weather.",
+"gap boshida — faqat whether",
+"r"
+],
+[
+"It depends on [whether] …",
+"predlogdan keyin — faqat whether",
+"r"
+]
+]
+},
+"say": "Ha/yo'q savoli ichki gapga aylanganda — **whether** yoki **if**: **I don't know whether he'll come**. Lekin gap boshida va predlogdan keyin faqat **whether**: **Whether we go depends on the weather**. **or not** qo'shish mumkin: **whether or not you agree**.",
+"ask": {
+"q": "«Boramizmi-yo'qmi — ob-havoga bog'liq»",
+"o": [
+"Whether we go depends on the weather.",
+"If we go depends on the weather.",
+"Do we go depends on the weather."
+],
+"ok": "Ajoyib! Gap boshida — Whether.",
+"no": "Gap boshida faqat whether."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"[The fact that] he lied hurts me.",
+"uning yolg'on gapirgani",
+"y"
+],
+[
+"[It's surprising that] she left.",
+"uning ketgani ajablanarli",
+"y"
+],
+[
+"I'm sure [that] you're right.",
+"that — tushib qolishi mumkin",
+"y"
+]
+]
+},
+"say": "**that**-gap — faktni ot qiladi. Gap boshida odatda **The fact that…** yoki **It…that**: **The fact that he lied hurts** yoki **It's surprising that she left**. Fe'l va sifatdan keyin **that** ko'pincha tushadi: **I'm sure you're right**.",
+"ask": {
+"q": "«Uning yolg'on gapirgani meni xafa qiladi»",
+"o": [
+"The fact that he lied hurts me.",
+"The fact what he lied hurts me.",
+"The fact whether he lied hurts me."
+],
+"ok": "Qoyil! The fact that…",
+"no": "Fakt — The fact that."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: **what** — «…gan narsa». **whether/if** — «…mi yo'qmi», gap boshida faqat whether. **that** — fakt, **The fact that…**. Savol so'zidan keyin darak tartib: **I wonder where she lives**. Endi mashq va o'yin!"
+}
+],
+"i": [
+[
+922001,
+"What I need is a holiday.",
+"Menga kerak narsa — dam olish.",
+"🏖️",
+"what-gap ega",
+[
+"What do I need is a holiday.",
+"That I need is a holiday."
+]
+],
+[
+922002,
+"What she said surprised me.",
+"Uning aytgani meni hayratga soldi.",
+"😮",
+"what + ega + fe'l",
+[
+"What did she say surprised me.",
+"That she said surprised me."
+]
+],
+[
+922003,
+"I wonder where she lives.",
+"U qayerda yashashini bilmoqchiman.",
+"🏡",
+"darak tartib",
+[
+"I wonder where does she live.",
+"I wonder where lives she."
+]
+],
+[
+922004,
+"Do you know why he left?",
+"U nega ketganini bilasizmi?",
+"🚪",
+"why he left",
+[
+"Do you know why did he leave?",
+"Do you know why left he?"
+]
+],
+[
+922005,
+"I don't know whether he'll come.",
+"U keladimi-yo'qmi bilmayman.",
+"🤷",
+"whether",
+[
+"I don't know will he come.",
+"I don't know that he'll come."
+]
+],
+[
+922006,
+"Whether we go depends on the weather.",
+"Boramizmi-yo'qmi ob-havoga bog'liq.",
+"🌦️",
+"gap boshida whether",
+[
+"If we go depends on the weather.",
+"Do we go depends on the weather."
+]
+],
+[
+922007,
+"The fact that he lied hurts me.",
+"Uning yolg'on gapirgani meni xafa qiladi.",
+"💔",
+"The fact that",
+[
+"The fact what he lied hurts me.",
+"The fact whether he lied hurts me."
+]
+],
+[
+922008,
+"I'll do what I can.",
+"Qo'limdan kelganini qilaman.",
+"💪",
+"what I can",
+[
+"I'll do that I can.",
+"I'll do what can I."
+]
+],
+[
+922009,
+"Tell me how it works.",
+"Qanday ishlashini ayting.",
+"⚙️",
+"how it works",
+[
+"Tell me how does it work.",
+"Tell me how works it."
+]
+],
+[
+922010,
+"It's surprising that she left.",
+"Uning ketgani ajablanarli.",
+"😲",
+"It's … that",
+[
+"It's surprising what she left.",
+"It's surprising whether she left."
+]
+],
+[
+922011,
+"It depends on whether you agree.",
+"Rozi bo'lishingizga bog'liq.",
+"🤝",
+"predlog + whether",
+[
+"It depends on if you agree.",
+"It depends on do you agree."
+]
+],
+[
+922012,
+"Can you tell me what time it is?",
+"Soat necha ekanini ayta olasizmi?",
+"🕒",
+"what time it is",
+[
+"Can you tell me what time is it?",
+"Can you tell me what is the time it?"
+]
+]
+],
+"q": [
+[
+"___ I need is a holiday.",
+"What",
+"That",
+"Which",
+"«…gan narsa» — what",
+"What I need is a holiday.",
+"Kerak narsa — dam."
+],
+[
+"I wonder where she ___.",
+"lives",
+"does live",
+"live",
+"darak tartib",
+"I wonder where she lives.",
+"Qayerda yashaydi."
+],
+[
+"Do you know why ___?",
+"he left",
+"did he leave",
+"left he",
+"darak tartib",
+"Do you know why he left?",
+"Nega ketdi."
+],
+[
+"I don't know ___ he'll come.",
+"whether",
+"that",
+"what",
+"mi-yo'qmi → whether",
+"I don't know whether he'll come.",
+"Keladimi."
+],
+[
+"___ we go depends on the weather.",
+"Whether",
+"If",
+"Do",
+"gap boshida whether",
+"Whether we go depends on the weather.",
+"Boramizmi."
+],
+[
+"The fact ___ he lied hurts me.",
+"that",
+"what",
+"whether",
+"fakt → that",
+"The fact that he lied hurts me.",
+"Yolg'on gapirgani."
+],
+[
+"I'll do ___ I can.",
+"what",
+"that",
+"which",
+"what I can",
+"I'll do what I can.",
+"Kelganini qilaman."
+],
+[
+"Tell me how it ___.",
+"works",
+"does work",
+"work",
+"darak tartib",
+"Tell me how it works.",
+"Qanday ishlaydi."
+],
+[
+"It depends on ___ you agree.",
+"whether",
+"if",
+"that",
+"predlog + whether",
+"It depends on whether you agree.",
+"Rozi bo'lishingizga."
+],
+[
+"Can you tell me what time ___?",
+"it is",
+"is it",
+"it does",
+"darak tartib",
+"Can you tell me what time it is?",
+"Soat necha."
+]
+],
+"bins": [
+[
+"b",
+"🧩",
+"what (…gan narsa)"
+],
+[
+"r",
+"🤷",
+"whether/if (…mi yo'qmi)"
+],
+[
+"y",
+"📌",
+"that (fakt)"
+],
+[
+"g",
+"❓",
+"how/where/why"
+]
+],
+"box": [
+[
+"Menga kerak narsa — vaqt",
+0,
+"narsa",
+"What I need is time."
+],
+[
+"U keladimi-yo'qmi bilmayman",
+1,
+"mi-yo'qmi",
+"whether he'll come"
+],
+[
+"Uning yolg'on gapirgani",
+2,
+"fakt",
+"The fact that he lied"
+],
+[
+"U qayerda yashashini",
+3,
+"joy",
+"where she lives"
+],
+[
+"Uning aytgani meni hayratga soldi",
+0,
+"narsa",
+"What she said"
+],
+[
+"Boramizmi-yo'qmi — ob-havoga bog'liq",
+1,
+"mi-yo'qmi",
+"Whether we go"
+],
+[
+"Uning ketgani ajablanarli",
+2,
+"fakt",
+"It's surprising that she left"
+],
+[
+"U nega ketganini bilasizmi?",
+3,
+"sabab",
+"why he left"
+],
+[
+"Qo'limdan kelganini qilaman",
+0,
+"narsa",
+"what I can"
+],
+[
+"Rozi bo'lishingizga bog'liq",
+1,
+"mi-yo'qmi",
+"on whether you agree"
+],
+[
+"Haq ekaningizga ishonaman",
+2,
+"fakt",
+"I'm sure (that) you're right"
+],
+[
+"Qanday ishlashini ayting",
+3,
+"usul",
+"how it works"
+],
+[
+"U nima istayotganini tushunmayman",
+0,
+"narsa",
+"what he wants"
+],
+[
+"Bu to'g'rimi-yo'qmi so'radi",
+1,
+"mi-yo'qmi",
+"whether/if it was true"
+],
+[
+"U kelgani yaxshi",
+2,
+"fakt",
+"It's good that he came"
+],
+[
+"Qachon boshlanishini bilmayman",
+3,
+"vaqt",
+"when it starts"
+],
+[
+"Menga yoqqani — uning tabassumi",
+0,
+"narsa",
+"What I liked was…"
+],
+[
+"Ishlaydimi-yo'qmi tekshiring",
+1,
+"mi-yo'qmi",
+"whether it works"
+],
+[
+"Biz yutganimiz — haqiqat",
+2,
+"fakt",
+"The fact that we won"
+],
+[
+"Soat necha ekanini",
+3,
+"savol so'zi",
+"what time it is"
+]
+]
 }
 ]
 }
