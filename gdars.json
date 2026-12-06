@@ -18832,6 +18832,534 @@
 ]
 ]
 ]
+},
+{
+"id": "en-b1-13",
+"lv": "B1",
+"o": 13,
+"t": "Grammatika: might, may, could — balki",
+"s": "Ehtimol: «Balki yomg'ir yog'ar», «U uyda bo'lishi mumkin», «Kelmasligim ham mumkin»",
+"rule": [
+[
+"y",
+"balki, ehtimol (50% yoki kamroq)",
+"might · may · could + fe'l",
+"It might rain."
+],
+[
+"r",
+"balki …mas",
+"might not · may not",
+"I might not come."
+],
+[
+"b",
+"ancha aniq: must / can't",
+"must be · can't be",
+"He must be tired."
+],
+[
+"g",
+"will — aniq, might — balki",
+"will vs might",
+"I'll come. / I might come."
+]
+],
+"rnote": "might/may/could + toza fe'l, to yo'q, -s yo'q: She might come (mights ✗, might to ✗)",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "🤔",
+"t": "Maybe…"
+},
+"say": "Salom! Lola rejasini aytyapti: «Ertaga balki Samarqandga borarman. Yomg'ir yog'ishi mumkin. Ali ham kelishi mumkin, aniq bilmayman». Ishonch yo'q, faqat ehtimol. Inglizchada buning uchun uchta so'z bor: **might, may, could**."
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"yomg'ir yog'[ar] (balki)",
+"o'zbekcha: -ar, balki",
+"b"
+],
+"b": [
+"It [might] rain.",
+"might + fe'l",
+"y"
+]
+},
+"say": "**might + toza fe'l** — balki, ehtimol: **It might rain** — yomg'ir yog'ishi mumkin. **I might go to Samarkand** — balki Samarqandga borarman. **may** va **could** — deyarli bir xil: **She may be at home**, **It could be true**.",
+"ask": {
+"q": "«U kechikishi mumkin»?",
+"o": [
+"He might be late.",
+"He might to be late.",
+"He mights be late."
+],
+"ok": "Barakalla! might + be.",
+"no": "might + toza fe'l: He might be late."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"I [will] come.",
+"100% — aniq kelaman",
+"g"
+],
+[
+"I [might] come.",
+"50% — balki kelarman",
+"y"
+],
+[
+"I [might not] come.",
+"balki kelmasman",
+"r"
+]
+]
+},
+"say": "Ishonch shkalasi: **will** — aniq: **I'll come**. **might** — balki: **I might come**. **might not** — balki yo'q: **I might not come, I'm very busy** — balki kelolmasman, juda bandman. Muloyim rad etishning ajoyib usuli!",
+"ask": {
+"q": "«Balki bugun kechqurun chiqmasman»?",
+"o": [
+"I might not go out tonight.",
+"I might don't go out tonight.",
+"I don't might go out tonight."
+],
+"ok": "Zo'r! might not.",
+"no": "Inkor — might not."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"He [must] be tired.",
+"charchagan bo'lsa kerak (deyarli aniq)",
+"b"
+],
+"b": [
+"It [can't] be true!",
+"rost bo'lishi mumkin emas!",
+"r"
+]
+},
+"say": "Mantiqiy xulosa: **must be** — albatta shunday, ishonaman: **He worked 12 hours. He must be tired** — 12 soat ishladi, charchagan bo'lsa kerak. **can't be** — bo'lishi mumkin emas: **It can't be true!** — bu rost bo'lishi mumkin emas!",
+"ask": {
+"q": "U 3 kun uxlamadi: «U juda charchagan bo'lsa kerak»",
+"o": [
+"She must be very tired.",
+"She might to be very tired.",
+"She can't be very tired."
+],
+"ok": "Ajoyib! Ishonch — must be.",
+"no": "Deyarli aniq xulosa — must be."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"[May] I come in?",
+"kirsam maylimi? — ruxsat",
+"g"
+],
+[
+"You [may] sit here.",
+"shu yerda o'tirishingiz mumkin",
+"g"
+]
+]
+},
+"say": "Bonus: **may** ruxsat so'rashda ham — **Can** ning muloyimroq shakli: **May I come in?** — kirsam maylimi? **May I ask a question?** — savol bersam maylimi? Rasmiy joylarda juda chiroyli eshitiladi!",
+"ask": {
+"q": "Muloyim: «Telefoningizdan foydalansam maylimi?»",
+"o": [
+"May I use your phone?",
+"Might I using your phone?",
+"Do I may use your phone?"
+],
+"ok": "Qoyil! May I…?",
+"no": "Muloyim ruxsat — May I use your phone?"
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: balki — **might, may, could + toza fe'l**: It might rain. Balki yo'q — **might not**. Deyarli aniq — **must be**, mumkin emas — **can't be**. Ruxsat — **May I…?** Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+981301,
+"It might rain tomorrow.",
+"Ertaga yomg'ir yog'ishi mumkin.",
+"🌧️",
+"might + rain",
+[
+"It might to rain tomorrow.",
+"It mights rain tomorrow."
+]
+],
+[
+981302,
+"She may be at home.",
+"U uyda bo'lishi mumkin.",
+"🏠",
+"may + be",
+[
+"She may is at home.",
+"She may to be at home."
+]
+],
+[
+981303,
+"I might not come.",
+"Balki kelmasman.",
+"🙅",
+"might not",
+[
+"I might don't come.",
+"I don't might come."
+]
+],
+[
+981304,
+"He must be tired.",
+"U charchagan bo'lsa kerak.",
+"😴",
+"must be → ishonch",
+[
+"He must to be tired.",
+"He musts be tired."
+]
+],
+[
+981305,
+"It can't be true!",
+"Bu rost bo'lishi mumkin emas!",
+"😲",
+"can't be",
+[
+"It can't is true!",
+"It doesn't can be true!"
+]
+],
+[
+981306,
+"May I come in?",
+"Kirsam maylimi?",
+"🚪",
+"ruxsat → May I",
+[
+"Might I to come in?",
+"Do I may come in?"
+]
+],
+[
+981307,
+"We could go to the cinema.",
+"Kinoga borsak ham bo'ladi.",
+"🎬",
+"could + go",
+[
+"We could to go to the cinema.",
+"We could went to the cinema."
+]
+],
+[
+981308,
+"Ali might be late.",
+"Ali kechikishi mumkin.",
+"⏰",
+"might + be",
+[
+"Ali mights be late.",
+"Ali might is late."
+]
+],
+[
+981309,
+"That can't be Lola, she's in London.",
+"Bu Lola bo'lishi mumkin emas, u Londonda.",
+"🇬🇧",
+"can't be",
+[
+"That mustn't be Lola, she's in London.",
+"That can't is Lola, she's in London."
+]
+],
+[
+981310,
+"You must be hungry.",
+"Och qolgan bo'lsang kerak.",
+"🍽️",
+"must be",
+[
+"You must to be hungry.",
+"You might to be hungry."
+]
+],
+[
+981311,
+"May I ask a question?",
+"Savol bersam maylimi?",
+"🙋",
+"ruxsat",
+[
+"May I to ask a question?",
+"Do I may ask a question?"
+]
+],
+[
+981312,
+"I may go to Samarkand next week.",
+"Keyingi hafta Samarqandga borishim mumkin.",
+"🕌",
+"may + go",
+[
+"I may to go to Samarkand next week.",
+"I may going to Samarkand next week."
+]
+]
+],
+"q": [
+[
+"It ___ rain tomorrow. (balki)",
+"might",
+"will surely",
+"must to",
+"balki → might",
+"It might rain tomorrow.",
+"Yog'ishi mumkin."
+],
+[
+"She may ___ at home.",
+"be",
+"is",
+"to be",
+"may + toza",
+"She may be at home.",
+"Uyda bo'lishi mumkin."
+],
+[
+"I might ___ come.",
+"not",
+"don't",
+"no",
+"inkor → not",
+"I might not come.",
+"Balki kelmasman."
+],
+[
+"He worked all night. He ___ be tired.",
+"must",
+"can't",
+"might not",
+"ishonch → must",
+"He must be tired.",
+"Charchagan bo'lsa kerak."
+],
+[
+"It ___ be true! (mumkin emas)",
+"can't",
+"must",
+"might",
+"mumkin emas → can't",
+"It can't be true!",
+"Rost bo'lishi mumkin emas."
+],
+[
+"___ I come in?",
+"May",
+"Might to",
+"Do",
+"ruxsat → May",
+"May I come in?",
+"Kirsam maylimi?"
+],
+[
+"We could ___ to the cinema.",
+"go",
+"to go",
+"went",
+"could + toza",
+"We could go to the cinema.",
+"Kinoga borsak bo'ladi."
+],
+[
+"Ali might ___ late.",
+"be",
+"is",
+"being",
+"might + be",
+"Ali might be late.",
+"Kechikishi mumkin."
+],
+[
+"You ___ be hungry. (ishonaman)",
+"must",
+"can't",
+"may not",
+"ishonch → must",
+"You must be hungry.",
+"Och bo'lsang kerak."
+],
+[
+"I may ___ to Samarkand.",
+"go",
+"to go",
+"going",
+"may + toza",
+"I may go to Samarkand.",
+"Borishim mumkin."
+]
+],
+"bins": [
+[
+"y",
+"🤷",
+"might / may (balki)"
+],
+[
+"b",
+"💯",
+"must (ishonaman)"
+],
+[
+"r",
+"🚫",
+"can't (mumkin emas)"
+]
+],
+"box": [
+[
+"Balki yomg'ir yog'ar",
+0,
+"ehtimol",
+"might rain"
+],
+[
+"12 soat ishladi — charchagan bo'lsa kerak",
+1,
+"ishonch",
+"must be tired"
+],
+[
+"U Londonda. Bu u bo'lishi mumkin emas",
+2,
+"imkonsiz",
+"can't be"
+],
+[
+"Balki kelarman",
+0,
+"ehtimol",
+"might come"
+],
+[
+"Kun bo'yi yemadi — och bo'lsa kerak",
+1,
+"ishonch",
+"must be hungry"
+],
+[
+"Bu narx 1$ bo'lishi mumkin emas!",
+2,
+"imkonsiz",
+"can't be"
+],
+[
+"U uyda bo'lishi mumkin",
+0,
+"ehtimol",
+"may be"
+],
+[
+"Chiroq yoniq — ular uyda bo'lsa kerak",
+1,
+"ishonch",
+"must be"
+],
+[
+"U 5 yoshda, haydovchi bo'lishi mumkin emas",
+2,
+"imkonsiz",
+"can't be"
+],
+[
+"Balki kechikarman",
+0,
+"ehtimol",
+"might be late"
+],
+[
+"U yutdi — xursand bo'lsa kerak",
+1,
+"ishonch",
+"must be happy"
+],
+[
+"Bu rost bo'lishi mumkin emas!",
+2,
+"imkonsiz",
+"can't be true"
+],
+[
+"Ertaga qor yog'ishi mumkin",
+0,
+"ehtimol",
+"may snow"
+],
+[
+"Bu Alining mashinasi bo'lsa kerak",
+1,
+"ishonch",
+"must be"
+],
+[
+"U 20 yoshda, bobosi bo'lishi mumkin emas",
+2,
+"imkonsiz",
+"can't be"
+],
+[
+"Balki film qiziq bo'lar",
+0,
+"ehtimol",
+"might be"
+],
+[
+"Sen charchagan bo'lsang kerak",
+1,
+"ishonch",
+"must be"
+],
+[
+"U hozirgina ovqatlandi, och bo'lishi mumkin emas",
+2,
+"imkonsiz",
+"can't be"
+],
+[
+"Balki Samarqandga borarmiz",
+0,
+"ehtimol",
+"may go"
+],
+[
+"Telefon jiringlayapti — onam bo'lsa kerak",
+1,
+"ishonch",
+"must be"
+]
+]
 }
 ]
 }
