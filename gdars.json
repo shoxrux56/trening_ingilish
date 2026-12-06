@@ -24774,6 +24774,620 @@
 "having built"
 ]
 ]
+},
+{
+"id": "en-b2-7",
+"lv": "B2",
+"o": 7,
+"t": "Grammatika: He told me to wait — buyruq va iltimosni yetkazish",
+"s": "«U menga kutishimni aytdi», «Kechikmasligimni so'radi», «Shifokor dam olishni maslahat berdi»",
+"rule": [
+[
+"b",
+"buyruq: told + kimga + to",
+"told me to wait",
+"She told me to sit down."
+],
+[
+"r",
+"iltimos: asked + kimga + to",
+"asked me to help",
+"He asked me to help him."
+],
+[
+"y",
+"inkor: not to",
+"told me not to …",
+"She asked me not to be late."
+],
+[
+"g",
+"boshqa fe'llar",
+"advised · warned · reminded · begged + kimga + to",
+"The doctor advised me to rest."
+]
+],
+"rnote": "«Wait!» → He told me to wait. «Don't be late!» → She told me not to be late. that kerak emas!",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "📣",
+"t": "He told me to…"
+},
+"say": "Salom! Ustoz Aliga: «Kut!» Keyin Ali do'stiga aytib beryapti: «Ustoz menga kutishimni aytdi». Buyruq va iltimosni yetkazish uchun inglizchada eng oddiy va chiroyli tuzilma bor: **told me to**. B1 da xabar va savolni o'rgangan edik, endi buyruq!"
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"«[Wait]!»",
+"buyruq",
+"b"
+],
+"b": [
+"He [told me to wait].",
+"told + kimga + to + fe'l",
+"r"
+]
+},
+"say": "Buyruq — **told + kimga + to + fe'l**: **«Sit down!» → She told me to sit down** — u menga o'tirishimni aytdi. **«Open the window!» → He told us to open the window**. Zamonni o'zgartirish shart emas — **to + fe'l** hammasini hal qiladi!",
+"ask": {
+"q": "«Close the door!» → Onam menga eshikni yopishimni aytdi",
+"o": [
+"My mother told me to close the door.",
+"My mother told me close the door.",
+"My mother said me to close the door."
+],
+"ok": "Barakalla! told me to close.",
+"no": "told + kimga + to: told me to close."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"«Please help me!»",
+"iltimos",
+"b"
+],
+"b": [
+"He [asked me to] help him.",
+"asked + kimga + to",
+"y"
+]
+},
+"say": "Iltimos — **asked + kimga + to**: **«Can you help me, please?» → He asked me to help him** — u menga yordam berishimni so'radi. **She asked us to be quiet** — u jim bo'lishimizni so'radi.",
+"ask": {
+"q": "«Please call me» → U unga qo'ng'iroq qilishimni so'radi",
+"o": [
+"She asked me to call her.",
+"She asked me call her.",
+"She asked to me call her."
+],
+"ok": "Zo'r! asked me to call.",
+"no": "asked + me + to call."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"«[Don't] be late!»",
+"inkor buyruq",
+"r"
+],
+"b": [
+"She told me [not to] be late.",
+"not to + fe'l",
+"r"
+]
+},
+"say": "Inkor — **not to**: **«Don't be late!» → She told me not to be late** — u menga kechikmasligimni aytdi. **«Don't touch it!» → He told the kids not to touch it**. «told me don't» — xato! Doim **not to**.",
+"ask": {
+"q": "«Don't smoke here!» → U bizga bu yerda chekmasligimizni aytdi",
+"o": [
+"He told us not to smoke here.",
+"He told us don't smoke here.",
+"He told us to not smoking here."
+],
+"ok": "Ajoyib! not to smoke.",
+"no": "Inkor — not to: told us not to smoke."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"advised me to rest",
+"dam olishni maslahat berdi",
+"g"
+],
+[
+"warned us not to go",
+"bormaslikni ogohlantirdi",
+"g"
+],
+[
+"reminded me to call",
+"qo'ng'iroq qilishni eslatdi",
+"g"
+],
+[
+"begged him to stay",
+"qolishini yolvordi",
+"g"
+]
+]
+},
+"say": "Boshqa fe'llar ham shu naqsh bilan: **advise** — maslahat bermoq: **The doctor advised me to rest**. **warn** — ogohlantirmoq: **They warned us not to swim there**. **remind** — eslatmoq: **Remind me to call mum**. **beg** — yolvormoq. Gap ancha boy eshitiladi!",
+"ask": {
+"q": "«Shifokor menga ko'proq suv ichishni maslahat berdi»?",
+"o": [
+"The doctor advised me to drink more water.",
+"The doctor advised me drinking more water.",
+"The doctor advised to me drink more water."
+],
+"ok": "Qoyil! advised me to drink.",
+"no": "advised + kimga + to: advised me to drink."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: buyruq — **told + kimga + to**: told me to wait. Iltimos — **asked + kimga + to**. Inkor — **not to**. Boshqalari: **advised, warned, reminded, begged + kimga + to**. Endi mashq va tanlov o'yini!"
+}
+],
+"i": [
+[
+990701,
+"He told me to wait.",
+"U menga kutishimni aytdi.",
+"⏳",
+"told + me + to",
+[
+"He told me wait.",
+"He said me to wait."
+]
+],
+[
+990702,
+"She asked me to help her.",
+"U yordam berishimni so'radi.",
+"🙏",
+"asked + me + to",
+[
+"She asked me help her.",
+"She asked to me help her."
+]
+],
+[
+990703,
+"She told me not to be late.",
+"U kechikmasligimni aytdi.",
+"⏰",
+"not to",
+[
+"She told me don't be late.",
+"She told me to not being late."
+]
+],
+[
+990704,
+"The doctor advised me to rest.",
+"Shifokor dam olishni maslahat berdi.",
+"🩺",
+"advised + me + to",
+[
+"The doctor advised me resting.",
+"The doctor advised to me rest."
+]
+],
+[
+990705,
+"They warned us not to swim there.",
+"Ular u yerda suzmaslikni ogohlantirishdi.",
+"⚠️",
+"warned + not to",
+[
+"They warned us don't swim there.",
+"They warned us to not swimming there."
+]
+],
+[
+990706,
+"Remind me to call mum.",
+"Onamga qo'ng'iroq qilishni eslat.",
+"📞",
+"remind + me + to",
+[
+"Remind me calling mum.",
+"Remind to me call mum."
+]
+],
+[
+990707,
+"My mother told me to close the door.",
+"Onam eshikni yopishimni aytdi.",
+"🚪",
+"told + me + to",
+[
+"My mother told me close the door.",
+"My mother said me to close the door."
+]
+],
+[
+990708,
+"He asked us to be quiet.",
+"U jim bo'lishimizni so'radi.",
+"🤫",
+"asked + us + to",
+[
+"He asked us be quiet.",
+"He asked to us be quiet."
+]
+],
+[
+990709,
+"The teacher told the kids not to touch it.",
+"O'qituvchi bolalarga unga tegmaslikni aytdi.",
+"🚫",
+"not to touch",
+[
+"The teacher told the kids don't touch it.",
+"The teacher told the kids to not touching it."
+]
+],
+[
+990710,
+"She begged him to stay.",
+"U qolishini yolvordi.",
+"🥺",
+"begged + him + to",
+[
+"She begged him staying.",
+"She begged to him stay."
+]
+],
+[
+990711,
+"I asked her not to tell anyone.",
+"Undan hech kimga aytmasligini so'radim.",
+"🤐",
+"asked + not to",
+[
+"I asked her don't tell anyone.",
+"I asked her to not telling anyone."
+]
+],
+[
+990712,
+"He told us to open the window.",
+"U bizga derazani ochishimizni aytdi.",
+"🪟",
+"told + us + to",
+[
+"He told us open the window.",
+"He said us to open the window."
+]
+]
+],
+"q": [
+[
+"He told me ___ wait.",
+"to",
+"—",
+"that",
+"told + me + to",
+"He told me to wait.",
+"Kutishimni aytdi."
+],
+[
+"She asked me ___ help her.",
+"to",
+"—",
+"for",
+"asked + me + to",
+"She asked me to help her.",
+"Yordam so'radi."
+],
+[
+"She told me ___ to be late.",
+"not",
+"don't",
+"no",
+"inkor → not to",
+"She told me not to be late.",
+"Kechikmaslikni."
+],
+[
+"The doctor advised me to ___.",
+"rest",
+"resting",
+"rested",
+"to + toza",
+"The doctor advised me to rest.",
+"Dam olishni."
+],
+[
+"They ___ us not to swim there.",
+"warned",
+"said",
+"talked",
+"ogohlantirmoq → warned",
+"They warned us not to swim there.",
+"Ogohlantirishdi."
+],
+[
+"___ me to call mum.",
+"Remind",
+"Say",
+"Talk",
+"eslatmoq → remind",
+"Remind me to call mum.",
+"Eslat."
+],
+[
+"My mother ___ me to close the door.",
+"told",
+"said",
+"spoke",
+"buyruq → told",
+"My mother told me to close the door.",
+"Onam aytdi."
+],
+[
+"He asked ___ to be quiet.",
+"us",
+"to us",
+"for us",
+"asked + kimga",
+"He asked us to be quiet.",
+"Jim bo'lishimizni."
+],
+[
+"She begged him ___ stay.",
+"to",
+"—",
+"for",
+"begged + to",
+"She begged him to stay.",
+"Qolishini yolvordi."
+],
+[
+"I asked her not ___ tell anyone.",
+"to",
+"—",
+"that",
+"not to",
+"I asked her not to tell anyone.",
+"Aytmasligini."
+]
+],
+"box": [
+[
+"«Wait!» → He told me …",
+0,
+"buyruq",
+"to wait",
+[
+"to wait",
+"wait",
+"waiting"
+]
+],
+[
+"«Help me, please» → She asked me …",
+0,
+"iltimos",
+"to help",
+[
+"to help",
+"help",
+"helping"
+]
+],
+[
+"«Don't be late!» → She told me …",
+0,
+"inkor",
+"not to be late",
+[
+"not to be late",
+"don't be late",
+"to not being late"
+]
+],
+[
+"Doctor: «Rest!» → He … me to rest",
+0,
+"maslahat",
+"advised",
+[
+"advised",
+"said",
+"talked"
+]
+],
+[
+"«Don't swim!» → They … us not to swim",
+0,
+"ogohlantirish",
+"warned",
+[
+"warned",
+"said",
+"spoke"
+]
+],
+[
+"«Call mum!» (eslatma) → … me to call",
+0,
+"eslatma",
+"Remind",
+[
+"Remind",
+"Say",
+"Tell to"
+]
+],
+[
+"«Sit down!» → She … me to sit down",
+0,
+"buyruq",
+"told",
+[
+"told",
+"said",
+"spoke"
+]
+],
+[
+"«Be quiet, please» → He asked …",
+0,
+"iltimos",
+"us to be quiet",
+[
+"us to be quiet",
+"to us be quiet",
+"us be quiet"
+]
+],
+[
+"«Please stay!» (yolvorib) → She … him to stay",
+0,
+"yolvorish",
+"begged",
+[
+"begged",
+"said",
+"talked"
+]
+],
+[
+"«Don't tell anyone» → I asked her …",
+0,
+"inkor",
+"not to tell",
+[
+"not to tell",
+"don't tell",
+"to not telling"
+]
+],
+[
+"«Open the window!» → He told us …",
+0,
+"buyruq",
+"to open",
+[
+"to open",
+"open",
+"opening"
+]
+],
+[
+"«Don't touch!» → told the kids …",
+0,
+"inkor",
+"not to touch",
+[
+"not to touch",
+"don't touch",
+"no touch"
+]
+],
+[
+"«Drink water!» → advised me …",
+0,
+"maslahat",
+"to drink",
+[
+"to drink",
+"drinking",
+"drink"
+]
+],
+[
+"«Come early!» → She told us …",
+0,
+"buyruq",
+"to come",
+[
+"to come",
+"come",
+"coming"
+]
+],
+[
+"«Can you lend me money?» → He asked me …",
+0,
+"iltimos",
+"to lend",
+[
+"to lend",
+"lend",
+"lending"
+]
+],
+[
+"«Don't forget!» → reminded me …",
+0,
+"inkor",
+"not to forget",
+[
+"not to forget",
+"don't forget",
+"to not forgetting"
+]
+],
+[
+"«Turn off your phone!» → told everyone …",
+0,
+"buyruq",
+"to turn off",
+[
+"to turn off",
+"turn off",
+"turning off"
+]
+],
+[
+"«Be careful!» → warned me …",
+0,
+"ogohlantirish",
+"to be careful",
+[
+"to be careful",
+"be careful",
+"being careful"
+]
+],
+[
+"«Please wait here» → She asked … to wait",
+0,
+"kimga",
+"me",
+[
+"me",
+"to me",
+"for me"
+]
+],
+[
+"«Don't shout!» → Mum told us …",
+0,
+"inkor",
+"not to shout",
+[
+"not to shout",
+"don't shout",
+"no shouting to"
+]
+]
+]
 }
 ]
 }
