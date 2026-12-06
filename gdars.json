@@ -14538,6 +14538,522 @@
 "yet"
 ]
 ]
+},
+{
+"id": "en-b1-5",
+"lv": "B1",
+"o": 5,
+"t": "Grammatika: I was working when…",
+"s": "Past Continuous: o'tmishdagi jarayon. «U qo'ng'iroq qilganda men ishlayotgan edim»",
+"rule": [
+[
+"b",
+"I · he · she · it + was + -ing",
+"was working",
+"I was sleeping."
+],
+[
+"y",
+"you · we · they + were + -ing",
+"were playing",
+"They were talking."
+],
+[
+"r",
+"fon + to'satdan voqea",
+"was …ing when + Past Simple",
+"I was cooking when he called."
+],
+[
+"g",
+"ikki jarayon bir vaqtda",
+"while … was …ing",
+"While I was reading, she was sleeping."
+]
+],
+"rnote": "-yotgan edim = was/were + -ing. Uzoq fon — Continuous, qisqa zarb — Past Simple",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "🎞️",
+"t": "What were you doing?"
+},
+"say": "Salom! Politsiyachi so'rayapti: «Kecha soat sakkizda nima qilayotgan edingiz?» Ali: «Televizor ko'rayotgan edim». O'tmishdagi aniq bir lahzada davom etayotgan ish — **Past Continuous**. O'zbekchadagi **-yotgan edim** ning aynan o'zi!"
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"ko'ra[yotgan edim]",
+"o'zbekcha: -yotgan edi",
+"b"
+],
+"b": [
+"I [was watch]ing",
+"was/were + -ing",
+"r"
+]
+},
+"say": "Tuzilishi: **was/were + -ing**: **At 8 o'clock I was watching TV** — soat sakkizda televizor ko'rayotgan edim. **I, he, she, it** — **was**. **you, we, they** — **were**: **They were talking** — ular gaplashayotgan edi.",
+"ask": {
+"q": "«Ular futbol o'ynayotgan edi»?",
+"o": [
+"They were playing football.",
+"They was playing football.",
+"They were play football."
+],
+"ok": "Barakalla! were + playing.",
+"no": "they → were + -ing."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"I [was cooking]…",
+"uzoq fon (Continuous)",
+"b"
+],
+"b": [
+"…when he [called].",
+"qisqa zarb (Past Simple)",
+"r"
+]
+},
+"say": "Eng ko'p ishlatiladigan holat: fon + to'satdan voqea. **I was cooking when he called** — u qo'ng'iroq qilganda men ovqat pishirayotgan edim. Pishirish — uzoq fon, qo'ng'iroq — qisqa zarb. Ruschadagi **спал, когда позвонил** bilan bir xil mantiq!",
+"ask": {
+"q": "«Yomg'ir boshlanganda biz sayr qilayotgan edik»?",
+"o": [
+"We were walking when it started to rain.",
+"We walked when it was starting to rain.",
+"We were walk when it started to rain."
+],
+"ok": "Zo'r! Fon — were walking, zarb — started.",
+"no": "Fon — were walking, voqea — started."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"[While] I was reading…",
+"men o'qiyotganimda…",
+"g"
+],
+"b": [
+"…she was sleeping.",
+"…u uxlayotgan edi",
+"g"
+]
+},
+"say": "Ikki jarayon bir vaqtda — **while**: **While I was reading, my sister was sleeping** — men o'qiyotganimda opam uxlayotgan edi. **while** — …yotganda, …ayotgan paytda. Ikkalasi ham Continuous.",
+"ask": {
+"q": "«Men ovqat pishirayotganimda, u televizor ko'rayotgan edi»?",
+"o": [
+"While I was cooking, he was watching TV.",
+"While I cooked, he watched TV was.",
+"While I was cook, he was watch TV."
+],
+"ok": "Ajoyib! while + was …ing.",
+"no": "Ikkalasi jarayon: While I was cooking, he was watching TV."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"What [were] you doing?",
+"nima qilayotgan eding?",
+"y"
+],
+[
+"I [wasn't] sleeping.",
+"uxlayotganim yo'q edi",
+"r"
+]
+]
+},
+"say": "Savol — **was/were** oldinga: **What were you doing at 10?** — soat 10 da nima qilayotgan eding? Inkor — **wasn't, weren't**: **I wasn't sleeping, I was reading** — uxlamayotgan edim, o'qiyotgan edim.",
+"ask": {
+"q": "«Kecha soat 9 da nima qilayotgan eding?»",
+"o": [
+"What were you doing at 9 yesterday?",
+"What did you doing at 9 yesterday?",
+"What you were doing at 9 yesterday?"
+],
+"ok": "Qoyil! What were you doing?",
+"no": "What were you doing…?"
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: o'tmishdagi jarayon — **was/were + -ing**: I was working. Fon + zarb — **was …ing when + Past Simple**. Ikki jarayon — **while**. Savol — **What were you doing?** Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+980501,
+"At 8 o'clock I was watching TV.",
+"Soat sakkizda televizor ko'rayotgan edim.",
+"📺",
+"I → was + -ing",
+[
+"At 8 o'clock I were watching TV.",
+"At 8 o'clock I was watch TV."
+]
+],
+[
+980502,
+"They were talking.",
+"Ular gaplashayotgan edi.",
+"🗣️",
+"they → were",
+[
+"They was talking.",
+"They were talk."
+]
+],
+[
+980503,
+"I was cooking when he called.",
+"U qo'ng'iroq qilganda ovqat pishirayotgan edim.",
+"🍳",
+"fon + zarb",
+[
+"I cooked when he was calling.",
+"I was cook when he called."
+]
+],
+[
+980504,
+"While I was reading, she was sleeping.",
+"Men o'qiyotganimda u uxlayotgan edi.",
+"📖",
+"while + Continuous",
+[
+"While I read, she was sleep.",
+"While I was reading, she sleeping."
+]
+],
+[
+980505,
+"What were you doing?",
+"Nima qilayotgan eding?",
+"❓",
+"savol → were",
+[
+"What was you doing?",
+"What did you doing?"
+]
+],
+[
+980506,
+"We were walking when it started to rain.",
+"Yomg'ir boshlanganda sayr qilayotgan edik.",
+"🌧️",
+"fon + zarb",
+[
+"We walked when it was starting to rain.",
+"We were walk when it started to rain."
+]
+],
+[
+980507,
+"I wasn't sleeping.",
+"Uxlayotganim yo'q edi.",
+"👀",
+"inkor → wasn't",
+[
+"I didn't sleeping.",
+"I weren't sleeping."
+]
+],
+[
+980508,
+"She was driving when she saw the accident.",
+"Avariyani ko'rganida u mashina haydayotgan edi.",
+"🚗",
+"fon + zarb",
+[
+"She drove when she was seeing the accident.",
+"She was drive when she saw the accident."
+]
+],
+[
+980509,
+"The sun was shining.",
+"Quyosh charaqlab turardi.",
+"☀️",
+"manzara → Continuous",
+[
+"The sun were shining.",
+"The sun was shine."
+]
+],
+[
+980510,
+"He fell while he was running.",
+"U yugurayotganda yiqildi.",
+"🏃",
+"while + fon",
+[
+"He was falling while he ran.",
+"He fell while he run."
+]
+],
+[
+980511,
+"Were you working yesterday at 5?",
+"Kecha soat 5 da ishlayotgan edingmi?",
+"💼",
+"savol → Were you",
+[
+"Was you working yesterday at 5?",
+"Did you working yesterday at 5?"
+]
+],
+[
+980512,
+"The phone rang while I was having a shower.",
+"Dush qabul qilayotganimda telefon jiringladi.",
+"🚿",
+"zarb + while fon",
+[
+"The phone was ringing while I had a shower.",
+"The phone rang while I have a shower."
+]
+]
+],
+"q": [
+[
+"At 8 I ___ watching TV.",
+"was",
+"were",
+"am",
+"I → was",
+"At 8 I was watching TV.",
+"Ko'rayotgan edim."
+],
+[
+"They ___ talking.",
+"were",
+"was",
+"are",
+"they → were",
+"They were talking.",
+"Gaplashayotgan edi."
+],
+[
+"I was cooking when he ___.",
+"called",
+"was calling",
+"calls",
+"zarb → Past Simple",
+"I was cooking when he called.",
+"U qo'ng'iroq qildi."
+],
+[
+"While I was reading, she ___ sleeping.",
+"was",
+"were",
+"is",
+"she → was",
+"While I was reading, she was sleeping.",
+"U uxlayotgan edi."
+],
+[
+"What ___ you doing?",
+"were",
+"was",
+"did",
+"you → were",
+"What were you doing?",
+"Nima qilayotgan eding?"
+],
+[
+"We were ___ when it started to rain.",
+"walking",
+"walk",
+"walked",
+"were + -ing",
+"We were walking when it started to rain.",
+"Sayr qilayotgan edik."
+],
+[
+"I ___ sleeping.",
+"wasn't",
+"didn't",
+"weren't",
+"I → wasn't",
+"I wasn't sleeping.",
+"Uxlamayotgan edim."
+],
+[
+"The sun was ___.",
+"shining",
+"shine",
+"shined",
+"was + -ing",
+"The sun was shining.",
+"Quyosh charaqlardi."
+],
+[
+"He fell ___ he was running.",
+"while",
+"during",
+"when was",
+"while + jarayon",
+"He fell while he was running.",
+"Yugurayotganda yiqildi."
+],
+[
+"The phone rang while I ___ a shower.",
+"was having",
+"had",
+"have",
+"fon → was having",
+"The phone rang while I was having a shower.",
+"Dush qabul qilayotganimda."
+]
+],
+"bins": [
+[
+"b",
+"🎞️",
+"was/were …ing (fon)"
+],
+[
+"r",
+"⚡",
+"Past Simple (zarb)"
+]
+],
+"box": [
+[
+"I … TV (ko'rayotgan edim)",
+0,
+"fon",
+"was watching"
+],
+[
+"…when the phone … (jiringladi)",
+1,
+"zarb",
+"rang"
+],
+[
+"It … (yomg'ir yog'ayotgan edi)",
+0,
+"fon",
+"was raining"
+],
+[
+"…when I … home (keldim)",
+1,
+"zarb",
+"got"
+],
+[
+"They … (gaplashayotgan edi)",
+0,
+"fon",
+"were talking"
+],
+[
+"Suddenly the lights … (o'chdi)",
+1,
+"zarb",
+"went out"
+],
+[
+"The sun … (charaqlardi)",
+0,
+"manzara",
+"was shining"
+],
+[
+"…when he … (yiqildi)",
+1,
+"zarb",
+"fell"
+],
+[
+"While I … (o'qiyotganimda)",
+0,
+"fon",
+"was reading"
+],
+[
+"…someone … the door (taqillatdi)",
+1,
+"zarb",
+"knocked"
+],
+[
+"We … (sayr qilayotgan edik)",
+0,
+"fon",
+"were walking"
+],
+[
+"…when we … Ali (uchratdik)",
+1,
+"zarb",
+"met"
+],
+[
+"She … (mashina haydayotgan edi)",
+0,
+"fon",
+"was driving"
+],
+[
+"…a cat … across the road (yugurib o'tdi)",
+1,
+"zarb",
+"ran"
+],
+[
+"The baby … (uxlayotgan edi)",
+0,
+"fon",
+"was sleeping"
+],
+[
+"…when the dog … (hurdi)",
+1,
+"zarb",
+"barked"
+],
+[
+"I … dinner (pishirayotgan edim)",
+0,
+"fon",
+"was cooking"
+],
+[
+"…when I … my finger (kesib oldim)",
+1,
+"zarb",
+"cut"
+],
+[
+"Birds … (sayrayotgan edi)",
+0,
+"manzara",
+"were singing"
+],
+[
+"…and then I … up (uyg'ondim)",
+1,
+"zarb",
+"woke"
+]
+]
 }
 ]
 }
