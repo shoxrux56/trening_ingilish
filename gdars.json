@@ -17683,6 +17683,541 @@
 "which"
 ]
 ]
+},
+{
+"id": "en-b1-11",
+"lv": "B1",
+"o": 11,
+"t": "Grammatika: good at swimming, afraid of flying",
+"s": "-ing chuqurroq: predlogdan keyin, gap boshida va yangi fe'llar (avoid, manage, afford…)",
+"rule": [
+[
+"b",
+"predlogdan keyin doim -ing",
+"in · at · of · about · before · after + -ing",
+"I'm good at cooking."
+],
+[
+"g",
+"gap egasi sifatida",
+"-ing …",
+"Smoking is bad."
+],
+[
+"r",
+"+ -ing fe'llar",
+"avoid · mind · suggest · keep · finish",
+"Avoid eating late."
+],
+[
+"y",
+"+ to fe'llar",
+"manage · afford · refuse · promise · hope",
+"I can't afford to buy it."
+]
+],
+"rnote": "Predlog + fe'l = har doim -ing: interested in learning (in learn ✗, in to learn ✗)",
+"ex": [
+{
+"v": {
+"k": "hero",
+"e": "🧠",
+"t": "Good at…"
+},
+"say": "Salom! A2 da **like swimming** va **want to swim** ni o'rgandik. Endi bir qadam oldinga: «Men ovqat pishirishda ustaman», «Uchishdan qo'rqaman», «Ovqatdan keyin», «Chekish zararli». Bularning hammasida bitta sir bor — **-ing**!"
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"pishir[ish]da ustaman",
+"o'zbekcha: -ish + -da",
+"b"
+],
+"b": [
+"good [at] cook[ing]",
+"predlog + -ing",
+"r"
+]
+},
+"say": "Oltin qoida: predlogdan keyin fe'l doim **-ing**: **I'm good at cooking** — ovqat pishirishda ustaman. **She's afraid of flying** — u uchishdan qo'rqadi. **I'm interested in learning English** — ingliz tilini o'rganishga qiziqaman. Hech qachon «in learn» yoki «in to learn» emas!",
+"ask": {
+"q": "«Men chizishda yaxshi emasman»?",
+"o": [
+"I'm not good at drawing.",
+"I'm not good at draw.",
+"I'm not good to draw."
+],
+"ok": "Barakalla! at + drawing.",
+"no": "Predlog + -ing: good at drawing."
+}
+},
+{
+"v": {
+"k": "cards",
+"c": [
+[
+"[before] going",
+"borishdan oldin",
+"b"
+],
+[
+"[after] eating",
+"ovqatdan keyin",
+"b"
+],
+[
+"[without] saying",
+"hech narsa demasdan",
+"b"
+],
+[
+"[instead of] working",
+"ishlash o'rniga",
+"b"
+]
+]
+},
+"say": "Vaqt va usul predloglari: **before going to bed** — uxlashdan oldin, **after eating** — ovqatdan keyin, **without saying goodbye** — xayrlashmasdan, **instead of working** — ishlash o'rniga. Hammasi **-ing**!",
+"ask": {
+"q": "«U xayrlashmasdan ketdi»?",
+"o": [
+"He left without saying goodbye.",
+"He left without say goodbye.",
+"He left without to say goodbye."
+],
+"ok": "Zo'r! without + saying.",
+"no": "without + -ing: without saying."
+}
+},
+{
+"v": {
+"k": "pair",
+"a": [
+"[Smoking] is bad.",
+"chekish zararli",
+"g"
+],
+"b": [
+"[Learning] languages is fun.",
+"til o'rganish qiziq",
+"g"
+]
+},
+"say": "Fe'l gap egasi bo'lsa ham — **-ing**: **Smoking is bad for you** — chekish zararli. **Learning languages is fun** — til o'rganish qiziqarli. **Swimming is good exercise**. O'zbekchadagi **-ish** ning xuddi o'zi!",
+"ask": {
+"q": "«Kitob o'qish foydali»?",
+"o": [
+"Reading books is useful.",
+"Read books is useful.",
+"To reading books is useful."
+],
+"ok": "Ajoyib! Reading — ega.",
+"no": "Ega sifatida — -ing: Reading books is useful."
+}
+},
+{
+"v": {
+"k": "boxes",
+"b": [
+[
+"r",
+"🔁",
+"+ -ing",
+"avoid, mind, suggest, keep, finish"
+],
+[
+"y",
+"🎯",
+"+ to",
+"manage, afford, refuse, promise, hope"
+]
+],
+"fly": [
+"afford",
+"y",
+"to"
+]
+},
+"say": "Yangi fe'llar: **-ing** bilan — **avoid** (qochmoq), **mind** (qarshi bo'lmoq), **suggest** (taklif qilmoq), **keep** (davom etmoq): **Do you mind opening the window?** **to** bilan — **manage** (uddalamoq), **afford** (qurbi yetmoq), **refuse** (rad etmoq): **I can't afford to buy it** — sotib olishga qurbim yetmaydi.",
+"ask": {
+"q": "«Biz o'z vaqtida yetib kelishni uddaladik»?",
+"o": [
+"We managed to arrive on time.",
+"We managed arriving on time.",
+"We managed arrive on time."
+],
+"ok": "Qoyil! manage + to.",
+"no": "manage + to: managed to arrive."
+}
+},
+{
+"v": {
+"k": "rule"
+},
+"say": "Esda saqlang: predlogdan keyin — doim **-ing**: good at cooking, before going. Gap egasi — **-ing**: Smoking is bad. **avoid, mind, suggest, keep + -ing**. **manage, afford, refuse, promise + to**. Endi mashq va quti o'yini!"
+}
+],
+"i": [
+[
+981101,
+"I'm good at cooking.",
+"Ovqat pishirishda ustaman.",
+"👨‍🍳",
+"at + -ing",
+[
+"I'm good at cook.",
+"I'm good to cook."
+]
+],
+[
+981102,
+"She's afraid of flying.",
+"U uchishdan qo'rqadi.",
+"✈️",
+"of + -ing",
+[
+"She's afraid of fly.",
+"She's afraid to flying."
+]
+],
+[
+981103,
+"I'm interested in learning English.",
+"Ingliz tilini o'rganishga qiziqaman.",
+"📘",
+"in + -ing",
+[
+"I'm interested in learn English.",
+"I'm interested in to learn English."
+]
+],
+[
+981104,
+"Smoking is bad for you.",
+"Chekish zararli.",
+"🚭",
+"ega → -ing",
+[
+"Smoke is bad for you to.",
+"To smoking is bad for you."
+]
+],
+[
+981105,
+"He left without saying goodbye.",
+"U xayrlashmasdan ketdi.",
+"🚪",
+"without + -ing",
+[
+"He left without say goodbye.",
+"He left without to say goodbye."
+]
+],
+[
+981106,
+"Wash your hands before eating.",
+"Ovqatdan oldin qo'lingni yuv.",
+"🧼",
+"before + -ing",
+[
+"Wash your hands before eat.",
+"Wash your hands before to eat."
+]
+],
+[
+981107,
+"I can't afford to buy it.",
+"Sotib olishga qurbim yetmaydi.",
+"💸",
+"afford + to",
+[
+"I can't afford buying it to.",
+"I can't afford buy it."
+]
+],
+[
+981108,
+"Do you mind opening the window?",
+"Derazani ochib yuborolmaysizmi?",
+"🪟",
+"mind + -ing",
+[
+"Do you mind to open the window?",
+"Do you mind open the window?"
+]
+],
+[
+981109,
+"We managed to arrive on time.",
+"O'z vaqtida yetib kelishni uddaladik.",
+"⏰",
+"manage + to",
+[
+"We managed arriving on time.",
+"We managed arrive on time."
+]
+],
+[
+981110,
+"Try to avoid eating late.",
+"Kech ovqatlanishdan qochishga harakat qil.",
+"🌙",
+"avoid + -ing",
+[
+"Try to avoid to eat late.",
+"Try to avoid eat late."
+]
+],
+[
+981111,
+"He refused to help us.",
+"U bizga yordam berishni rad etdi.",
+"🙅",
+"refuse + to",
+[
+"He refused helping us.",
+"He refused help us."
+]
+],
+[
+981112,
+"Learning languages is fun.",
+"Til o'rganish qiziqarli.",
+"🌐",
+"ega → -ing",
+[
+"Learn languages is fun.",
+"To learning languages is fun."
+]
+]
+],
+"q": [
+[
+"I'm good at ___.",
+"cooking",
+"cook",
+"to cook",
+"at + -ing",
+"I'm good at cooking.",
+"Pishirishda ustaman."
+],
+[
+"She's afraid of ___.",
+"flying",
+"fly",
+"to fly",
+"of + -ing",
+"She's afraid of flying.",
+"Uchishdan qo'rqadi."
+],
+[
+"I'm interested in ___ English.",
+"learning",
+"learn",
+"to learn",
+"in + -ing",
+"I'm interested in learning English.",
+"O'rganishga qiziqaman."
+],
+[
+"___ is bad for you.",
+"Smoking",
+"Smoke to",
+"To smoking",
+"ega → -ing",
+"Smoking is bad for you.",
+"Chekish zararli."
+],
+[
+"He left without ___ goodbye.",
+"saying",
+"say",
+"to say",
+"without + -ing",
+"He left without saying goodbye.",
+"Xayrlashmasdan."
+],
+[
+"Wash your hands before ___.",
+"eating",
+"eat",
+"to eat",
+"before + -ing",
+"Wash your hands before eating.",
+"Ovqatdan oldin."
+],
+[
+"I can't afford ___ buy it.",
+"to",
+"—",
+"-ing",
+"afford + to",
+"I can't afford to buy it.",
+"Qurbim yetmaydi."
+],
+[
+"Do you mind ___ the window?",
+"opening",
+"to open",
+"open",
+"mind + -ing",
+"Do you mind opening the window?",
+"Ochib yuborasizmi?"
+],
+[
+"We managed ___ arrive on time.",
+"to",
+"—",
+"-ing",
+"manage + to",
+"We managed to arrive on time.",
+"Uddaladik."
+],
+[
+"Try to avoid ___ late.",
+"eating",
+"to eat",
+"eat",
+"avoid + -ing",
+"Try to avoid eating late.",
+"Kech yeyishdan qoch."
+]
+],
+"bins": [
+[
+"r",
+"🔁",
+"+ -ing"
+],
+[
+"y",
+"🎯",
+"+ to"
+]
+],
+"box": [
+[
+"good at …",
+0,
+"…da usta",
+"-ing"
+],
+[
+"afford …",
+1,
+"qurbi yetmoq",
+"to"
+],
+[
+"avoid …",
+0,
+"qochmoq",
+"-ing"
+],
+[
+"manage …",
+1,
+"uddalamoq",
+"to"
+],
+[
+"before …",
+0,
+"…dan oldin",
+"-ing"
+],
+[
+"refuse …",
+1,
+"rad etmoq",
+"to"
+],
+[
+"mind …",
+0,
+"qarshi bo'lmoq",
+"-ing"
+],
+[
+"promise …",
+1,
+"va'da bermoq",
+"to"
+],
+[
+"interested in …",
+0,
+"qiziqmoq",
+"-ing"
+],
+[
+"hope …",
+1,
+"umid qilmoq",
+"to"
+],
+[
+"suggest …",
+0,
+"taklif qilmoq",
+"-ing"
+],
+[
+"decide …",
+1,
+"qaror qilmoq",
+"to"
+],
+[
+"afraid of …",
+0,
+"qo'rqmoq",
+"-ing"
+],
+[
+"agree …",
+1,
+"rozi bo'lmoq",
+"to"
+],
+[
+"keep …",
+0,
+"davom etmoq",
+"-ing"
+],
+[
+"plan …",
+1,
+"rejalashtirmoq",
+"to"
+],
+[
+"without …",
+0,
+"…masdan",
+"-ing"
+],
+[
+"offer …",
+1,
+"taklif qilmoq (o'zi)",
+"to"
+],
+[
+"after …",
+0,
+"…dan keyin",
+"-ing"
+],
+[
+"learn …",
+1,
+"o'rganmoq",
+"to"
+]
+]
 }
 ]
 }
