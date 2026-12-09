@@ -245,9 +245,17 @@ function gFin(){if(GR.test)return gFinTest();var xp=15;if(!G.gr[GR.i]){G.gr[GR.i
   $("#app").innerHTML=confetti()+'<div class="end"><div class="e">📘</div><h1>Grammatika tayyor!</h1><div class="stat"><div style="color:#ce82ff">⭐ +'+xp+' XP</div><div style="color:var(--g)">🎯 '+Math.max(0,100-GR.err*12)+'%</div></div><div class="note">Mavzu: '+esc(GR.t.t)+'. Keyingi grammatika yaqin darslardan keyin.</div><div class="bd"><button class="btn" onclick="home()">Davom etish</button></div></div>'}
 
 /* ============ mashq turlari (har xil shablonlar) ============ */
-function spk(){try{var q=L&&L.q[L.i];if(q&&q.item)getPk(Math.floor((q.item[0]-13)/100)).catch(function(){})}catch(e){}return '<button class="spk" onclick="sayCur()" aria-label="Eshitish">🔊</button>'}
+function spk(){try{var q=L&&L.q[L.i];pkPre(q);if(L){pkPre(L.q[L.i+1]);pkPre(L.q[L.i+2])}}catch(e){}return '<button class="spk" onclick="sayCur()" aria-label="Eshitish">🔊</button>'}
 var AU=null,PK={};
-function getPk(b){if(!PK[b])PK[b]=fetch("p"+b+".bin").then(function(r){if(!r.ok)return fetch("ovoz/p"+b+".bin").then(function(r2){if(!r2.ok)throw 0;return r2.arrayBuffer()});return r.arrayBuffer()}).then(function(buf){var dv=new DataView(buf),c=dv.getUint32(0,true),m={},base=4+c*12;for(var i=0;i<c;i++){var o=4+i*12;m[dv.getUint32(o,true)]=[base+dv.getUint32(o+4,true),dv.getUint32(o+8,true)]}return{buf:buf,m:m,u:{}}}).catch(function(e){delete PK[b];throw e});return PK[b]}
+function getPk(b){if(!PK[b])PK[b]=pkHead(b).catch(function(){return pkFull(b)}).catch(function(e){delete PK[b];throw e});return PK[b]}
+/* Ovoz paketi p<N>.bin ~2 MB (100 gap). Butunini kutmaslik uchun avval faqat sarlavha (1204 bayt), keyin kerakli gap Range bilan olinadi. Server Range'ni bilmasa, butun fayl olinadi (eski usul). */
+function pkParse(buf,full,b){var dv=new DataView(buf),c=dv.getUint32(0,true),m={},base=4+c*12;if(buf.byteLength<base)throw 0;for(var k=0;k<c;k++){var o=4+k*12;m[dv.getUint32(o,true)]=[base+dv.getUint32(o+4,true),dv.getUint32(o+8,true)]}return{b:b,buf:full?buf:null,m:m,u:{}}}
+function pkHead(b){return fetch("p"+b+".bin",{headers:{Range:"bytes=0-1203"}}).then(function(r){if(r.status===206)return r.arrayBuffer().then(function(h){return pkParse(h,false,b)});if(!r.ok)throw 0;return r.arrayBuffer().then(function(h){return pkParse(h,true,b)})})}
+function pkFull(b){return fetch("p"+b+".bin").then(function(r){if(!r.ok)return fetch("ovoz/p"+b+".bin").then(function(r2){if(!r2.ok)throw 0;return r2.arrayBuffer()});return r.arrayBuffer()}).then(function(buf){return pkParse(buf,true,b)})}
+function pkAud(p,n){var e=p.m[n];if(!e)return Promise.reject(0);if(p.u[n])return p.u[n];var mk=function(ab){return URL.createObjectURL(new Blob([ab],{type:"audio/mpeg"}))};
+  if(p.buf)return p.u[n]=Promise.resolve(mk(p.buf.slice(e[0],e[0]+e[1])));
+  return p.u[n]=fetch("p"+p.b+".bin",{headers:{Range:"bytes="+e[0]+"-"+(e[0]+e[1]-1)}}).then(function(r){if(r.status===206)return r.arrayBuffer().then(mk);if(!r.ok)throw 0;return r.arrayBuffer().then(function(buf){p.buf=buf;return mk(buf.slice(e[0],e[0]+e[1]))})}).catch(function(x){delete p.u[n];throw x})}
+function pkPre(it){try{if(it&&it.item){var n=it.item[0];getPk(Math.floor((n-13)/100)).then(function(p){return pkAud(p,n)}).catch(function(){})}}catch(e){}}
 var AUX=null;
 function auxA(){if(!AUX){AUX=new Audio();AUX.preload="auto"}return AUX}
 function sndMsg(t){try{var d=document.getElementById("sndm");if(!d){d=document.createElement("div");d.id="sndm";d.style.cssText="position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:#333;color:#fff;padding:10px 16px;border-radius:12px;font-size:14px;z-index:99;max-width:86%;text-align:center";document.body.appendChild(d)}d.textContent=t;d.style.display="block";clearTimeout(d._t);d._t=setTimeout(function(){d.style.display="none"},3500)}catch(e){}}
@@ -257,7 +265,7 @@ try{if(AU)AU.pause()}catch(e){}
 var n=it.item[0],blk=Math.floor((n-13)/100),urls=["audio/"+blk+"/"+n+".mp3","audio/"+n+".mp3"],k=0,done=false;
 var fb=function(){if(done)return;if(k<urls.length)return go();done=true;if(!VOICE)sndMsg("🔊 Ovoz yuklanmadi. Internetni tekshirib, yana bosing");sayT(it.item[1])};
 var go=function(){var a=A;a.src=urls[k++];AU=a;a.onerror=function(){if(AU===a)fb()};try{var p=a.play();if(p&&p.catch)p.catch(function(){if(AU===a)fb()})}catch(e){fb()}};
-getPk(blk).then(function(p){var e=p.m[n];if(!e)throw 0;if(!p.u[n])p.u[n]=URL.createObjectURL(new Blob([p.buf.slice(e[0],e[0]+e[1])],{type:"audio/mpeg"}));var a=A;a.src=p.u[n];AU=a;a.onerror=function(){if(AU===a)fb()};var pr=a.play();if(pr&&pr.catch)pr.catch(function(){if(AU===a)fb()})}).catch(function(){fb()})}
+getPk(blk).then(function(p){return pkAud(p,n)}).then(function(url){var a=A;a.src=url;AU=a;a.onerror=function(){if(AU===a)fb()};var pr=a.play();if(pr&&pr.catch)pr.catch(function(){if(AU===a)fb()})}).catch(function(){fb()})}
 function distract(item,field,n){var Ln=item[field].length;
   var c=POOL.filter(function(x){return x[0]!==item[0]&&x[field]!==item[field]&&Math.abs(x[field].length-Ln)<=Math.max(8,Ln*.5)});
   if(c.length<n)c=POOL.filter(function(x){return x[0]!==item[0]});return sh(c).slice(0,n).map(function(x){return x[field]})}
