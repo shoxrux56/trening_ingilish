@@ -126,10 +126,12 @@ var _mk=mk;mk=function(u){var U=UN[u];if(window.GDLON||!U||u>=UN.length||U.m==="
   if(U.m==="rain")return [{t:"rain",kind:kindOf(DAY)[0],ks:U.k.slice()}];
   var ks=U.k.slice(),q=[],g=sh(ks),arr=[];
   if(U.m!=="mash")ks.forEach(function(k){q.push({t:"teach",k:k,item:its[k]})});
-  /* 5 ta topshiriq, har biri boshqa gapda: 2 × gap tuzish, 1 × eshitib tuzish, 2 × rasm */
+  /* 3 ta topshiriq, har biri boshqa gapda */
   var used=[],take=function(f){var k=g.filter(function(x){return used.indexOf(x)<0&&(!f||f(x))})[0];if(k==null)k=g.filter(function(x){return !f||f(x)})[used.length%Math.max(1,g.length)];if(k==null)k=g[used.length%g.length];used.push(k);return k};
   var long=function(k){return words(its[k][1]).length>=3};
-  [["build",long],["build",long],["dict",long],["pic",null],["pic",null]].forEach(function(t){var k=take(t[1]);if(k!=null)arr.push(mkEx(t[0],its[k],k))});
+  /* har darsda 3 ta mashq, turlari ketma-ket kunlarda BIR XIL BO'LMAYDI: 8 turdan har kuni 3 tadan aylanib boradi, dars ichida har tur bir marta */
+  var PT=["build","uzru","listen","fill","mc","pic","dict","speak"],o0=((DAY||1)*3+u*2)%8,P3=[0,1,2].map(function(i){return PT[(o0+i)%8]});
+  P3.map(function(t){return [t,(t==="build"||t==="dict"||t==="fill")?long:null]}).forEach(function(t){var k=take(t[1]);if(k!=null)arr.push(mkEx(t[0],its[k],k))});
   arr=fixAdj(arr);
   return q.concat(arr)};   /* juftlik olib tashlandi: tanib olishni yomg'ir o'yini qiladi */
 var _start=start;start=function(u){var U=UN[u];if(!window.GDLON&&U&&U.m==="rain"){var o=OLD;OLD=[];try{return _start.apply(this,arguments)}finally{OLD=o}}
