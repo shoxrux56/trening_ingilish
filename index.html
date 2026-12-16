@@ -176,7 +176,7 @@ function weakAll(){return allRecs().filter(function(w){return isWeak(w.r)}).sort
 function tyStat(ty,ok){var a=G.ty[ty]||(G.ty[ty]=[0,0]);a[ok?0:1]++;var k=String(today()),w=G.wk[k]||(G.wk[k]=[0,0]);w[ok?0:1]++;
   var ks=Object.keys(G.wk);if(ks.length>21)ks.sort(function(x,y){return x-y}).slice(0,ks.length-21).forEach(function(x){delete G.wk[x]})}
 function lagStat(g){G.lg[g<=1?0:g<=3?1:g<=7?2:g<=30?3:4]++}
-function pickType(o){var a=(o.lap>=2||o.st<=2)?["mc","listen","uzru","tf"]:o.st<=4?["fill","uzru","listen","dict"]:["dict","build","speak","fill","listen"];return a[Math.floor(Math.random()*a.length)]}
+function pickType(o){var a=(o.lap>=2||o.st<=2)?["mc","listen","uzru","tf"]:o.st<=4?["fill","uzru","listen","dict"]:["dict","build","fill","listen"];return a[Math.floor(Math.random()*a.length)]}
 
 /* ============ bosh sahifa (yo'l xaritasi) ============ */
 function home(){try{rStop()}catch(e){}if(!DAYS[DAY-1])return memo();if(L&&L.dirty)saveG();L=null;
@@ -571,4 +571,4 @@ function init(){
 })();
 init();
 </script>
-<div style="position:fixed;right:8px;bottom:4px;font-size:11px;opacity:.45;pointer-events:none">v24</div><script src="extra.js?v=36"></script><script src="yomgir.js?v=15"></script><script src="gdars.js?v=13"></script></body></html>
+<div style="position:fixed;right:8px;bottom:4px;font-size:11px;opacity:.45;pointer-events:none">v24</div><script src="extra.js?v=36"></script><script src="yomgir.js?v=16"></script><script src="gdars.js?v=13"></script></body></html>
