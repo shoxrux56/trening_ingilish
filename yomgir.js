@@ -37,6 +37,7 @@ document.head.appendChild(css);
 /* 🏆 rekord = 10 ta to'g'ri javobni bajarish VAQTI (soniya, kam = yaxshi). Seriya rekordi emas: o'yin 10 da tugagani uchun u 10 dan oshmasdi */
 function recGet(){try{return (window.XRECT&&XRECT())||0}catch(e){return 0}}
 function recSet(v){try{window.XRECTSET&&XRECTSET(v)}catch(e){}}
+var SLOW=7;/* hamma tushish o'yinlariga qo'shimcha 7 soniya (sekinroq, asabni buzmasin) */
 function sec(ms){return (ms/1000).toFixed(1).replace('.',',')+' s'}
 function sayIt(it){var sv=L;try{L={q:[{item:it}],i:0};sayCur()}catch(e){try{sayT(it[1])}catch(x){}}L=sv}
 
@@ -67,7 +68,7 @@ window.rainGo=function(){var it=L.q[L.i];if(!it||it.t!=="rain")return;cancelAnim
   var deck=(it.ks&&it.ks.length?it.ks:its.map(function(_,k){return k}));
   if(!it.old)it.old=(!window.GDLON&&it.kind!=="box"&&window.OLD&&OLD.length)?OLD.splice(0,5):[];   /* 🔁 Anki: vaqti kelgan eski gaplar yomg'irga aralashadi */
   R={it:it,K:K,deck:deck,pool:[],sc:0,lives:LIVES,combo:0,best:0,lock:1,nr:0,rb:recGet(),n:0,oldq:it.old.filter(function(w){return !w.graded}),
-     dur:it.kind==="box"?4.6:it.kind==="tf"?5.2:it.kind==="ear"?7:6.2,min:it.kind==="box"?1.6:it.kind==="tf"?2.4:3};
+     dur:SLOW+(it.kind==="box"?4.6:it.kind==="tf"?5.2:it.kind==="ear"?7:6.2),min:SLOW+(it.kind==="box"?1.6:it.kind==="tf"?2.4:3)};
   $("#app").innerHTML='<div class="top"><button class="x" onclick="rainQuit()" aria-label="Yopish">✕</button><div class="pg"><i id="rnp" style="width:0%"></i></div><span style="font-size:18px">'+K[1]+'</span></div><div class="bd">'+
    '<div class="rn-hud"><span id="rnl"></span><span id="rnc" style="color:#ff9600"></span><span id="rns" style="color:#ce82ff"></span><span id="rnt0" style="color:var(--b)">⏱ 0,0 s</span></div>'+
    '<div class="rn-area" id="rna"><div class="rn-cd" id="rncd">3</div><div class="rn-tip" id="rnt"></div></div><div class="rn-btns" id="rnb"></div></div>';
