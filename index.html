@@ -374,8 +374,7 @@ function draw(){var it=L.q[L.i];if(!it)return L.test?finTest():L.rev?finRev():fi
   if(it.t==="teach"){var nT=L.q.filter(function(x){return x.t==="teach"&&!x.re}).length,nth=L.q.slice(0,L.i+1).filter(function(x){return x.t==="teach"&&!x.re}).length;
     b='<div class="owl"><div class="o">🦊</div><div class="bub">'+(it.re?'Yana bir bor ko‘ring va eslab qoling 👀':'Yangi gap '+nth+'/'+nT)+'</div></div>'+
       '<div class="scene" data-n="'+s[0]+'"><span class="em">'+esc(s[3])+'</span></div>'+
-      '<div class="ru">'+esc(s[1])+spk()+'</div><div class="wl" data-n="'+s[0]+'"></div><div class="uz">'+esc(s[2])+'</div>'+
-      '<div class="when">📍 <b>Qayerda va qachon aytiladi:</b><br>'+esc(s[4]||DAYS[DAY-1].s)+'</div>';
+      '<div class="ru">'+esc(s[1])+spk()+'</div><div class="wl" data-n="'+s[0]+'"></div><div class="uz">'+esc(s[2])+'</div>';
     ft='<div class="ft"><button class="btn" onclick="nxt('+(it.re?0:1)+')">'+(it.re?'Esladim, davom etish':'Tushunarli')+'</button></div>'}
   else if(it.t==="race"){if(!it.done&&!it.run){b='<div class="q">⚡ Tezkor musobaqa</div><div class="owl"><div class="o">🦊</div><div class="bub">Har javobga vaqt kam va u tobora qisqaradi! 3 jon bor. Tez bosing, seriya qiling! 🔥</div></div>';ft='<div class="ft"><button class="btn" onclick="rStart()">Boshlash ⚡</button></div>'}else return it.done?0:rDraw()}
   else if(it.t==="mem"){
