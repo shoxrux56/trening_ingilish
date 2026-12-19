@@ -153,9 +153,8 @@ try{if(document.querySelector("#app .path"))home()}catch(e){}
   var _rs=reshape;
   reshape=function(){if(window.GDLON||UN.mq)return;UN.mq=1;if(!UN.length)return;
     var n0=UN.length,old=UN.slice(),keep=[],all=[],hadRs=UN.rs;
-    old.forEach(function(u){if(u.m==="rain")return;all=all.concat(u.k);
-      if(u.m==="see"){keep.push(u);return}
-      keep.push({k:u.k,e:"🎯",n:"Mashq",m:"mq",teach:(u.m!=="mash"&&u.m!=="play")})});
+    old.forEach(function(u){if(u.m==="rain")return;all=all.concat(u.k.filter(function(k){return all.indexOf(k)<0}))});
+    for(var i=0;i<all.length;i+=5)keep.push({k:all.slice(i,i+5),e:"🎯",n:"Mashq",m:"mq",teach:false});   /* «Yangi gap» sahifalari yo'q: kuniga 5 gap, hammasi Mashq ichida */
     UN.length=0;keep.forEach(function(u){UN.push(u)});UN.rs=1;
     if(dayRec&&dayRec.p>UN.length+1)dayRec.p=UN.length+1}
   var _mk2=mk;mk=function(u){var U=UN[u];if(window.GDLON||!U||u>=UN.length||U.m!=="mq")return _mk2.apply(this,arguments);
