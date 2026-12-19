@@ -145,4 +145,33 @@ var _home=home;home=function(){try{reshape()}catch(e){}return _home.apply(this,a
 var _dead=dead;dead=function(){var U=L&&UN[L.u];if(!U||U.m!=="mash")return _dead.apply(this,arguments);try{saveG()}catch(e){}
   $("#app").innerHTML='<div class="end"><div class="e">💔</div><h1 style="color:var(--r)">Xato! Boshidan</h1><p>Mashqda bitta xato — boshidan boshlanadi. Gaplarni yana bir ko\'rib oling, bu safar albatta chiqadi! 💪</p><div class="bd"><button class="btn" onclick="start('+L.u+')">🔁 Boshidan boshlash</button><br><br><button class="op" style="text-align:center" onclick="home()">Bosh sahifa</button></div></div>'};
 try{if(document.querySelector("#app .path"))home()}catch(e){}
+/* ===== 🎯 MASHQ (Rumiyo sayti ichida): eski mashq (jon/vaqt/«boshidan») va yomg'ir o'rniga saytdagi yangi «Bugungi mashq» ochiladi ===== */
+(function(){
+  var EMBX=/[?&]emb=1/.test(location.search)&&window.parent!==window;
+  if(!EMBX)return;
+  try{var st=document.createElement('style');st.textContent='.hd .h{display:none}';document.head.appendChild(st)}catch(e){}
+  var _rs=reshape;
+  reshape=function(){if(window.GDLON||UN.mq)return;UN.mq=1;if(!UN.length)return;
+    var n0=UN.length,old=UN.slice(),keep=[],all=[],hadRs=UN.rs;
+    old.forEach(function(u){if(u.m==="rain")return;all=all.concat(u.k);
+      if(u.m==="see"){keep.push(u);return}
+      keep.push({k:u.k,e:"🎯",n:"Mashq",m:"mq",teach:(u.m!=="mash"&&u.m!=="play")})});
+    UN.length=0;keep.forEach(function(u){UN.push(u)});UN.rs=1;
+    if(dayRec&&dayRec.p>UN.length+1)dayRec.p=UN.length+1}
+  var _mk2=mk;mk=function(u){var U=UN[u];if(window.GDLON||!U||u>=UN.length||U.m!=="mq")return _mk2.apply(this,arguments);
+    var q=[];if(U.teach)U.k.forEach(function(k){q.push({t:"teach",k:k,item:its[k]})});
+    q.push({t:"mq",ks:U.k.slice()});return q};
+  var _draw2=draw;draw=function(){var it=L&&L.q&&L.q[L.i];if(it&&it.t==="mq"&&!it.done)return launch(it);return _draw2.apply(this,arguments)};
+  var _st2=start;start=function(u){var U=UN[u];if(U&&U.m==="mq"){OLD=[]}return _st2.apply(this,arguments)};
+  var tAck=0;
+  function launch(it){
+    var items=it.ks.map(function(k){return its[k]}).filter(Boolean).map(function(x){return [x[1],x[2],x[3]||""]});
+    $("#app").innerHTML='<div class="end"><div class="e">🎯</div><h1>Mashq</h1><p>Hozir ochiladi…</p></div>';
+    var cur=it;L.mqit=cur;
+    try{parent.postMessage({rumiyoMq:{items:items,u:L.u}},"*")}catch(e){}
+    clearTimeout(tAck);tAck=setTimeout(function(){if(L&&L.mqit===cur&&!cur.done&&!cur.ack){cur.done=1;cur.ack=1;L.d++;L.i++;L.st="ask";draw()}},3000)}
+  window.addEventListener("message",function(e){var d=e.data;if(!d||typeof d!=="object")return;
+    if(d.rumiyoMqAck){if(L&&L.mqit)L.mqit.ack=1;clearTimeout(tAck);return}
+    if(d.rumiyoMqDone){var it=L&&L.mqit;if(!it||it.done)return;it.done=1;clearTimeout(tAck);L.xp+=Math.max(0,+d.ok||0)*10;L.d++;L.i++;L.st="ask";L.sel=null;L.pick=[];draw()}});
+})();
 })();
