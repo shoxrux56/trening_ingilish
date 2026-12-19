@@ -154,7 +154,7 @@ try{if(document.querySelector("#app .path"))home()}catch(e){}
   reshape=function(){if(window.GDLON||UN.mq)return;UN.mq=1;if(!UN.length)return;
     var n0=UN.length,old=UN.slice(),keep=[],all=[],hadRs=UN.rs;
     old.forEach(function(u){if(u.m==="rain")return;all=all.concat(u.k.filter(function(k){return all.indexOf(k)<0}))});   /* «Yangi gap» rasmli ekranlari yo'q: gaplar Mashq ichida kartochkada */
-    for(var i=0;i<all.length;i+=5)keep.push({k:all.slice(i,i+5),e:"🎯",n:"Mashq",m:"mq",teach:false});   /* eski trening o'rniga: yangi o'yinlar */
+    for(var i=0;i<all.length;i+=8)keep.push({k:all.slice(i,i+8),e:"⭐",n:"Dars",m:"mq",teach:false});   /* eski trening o'rniga: yangi o'yinlar */
     UN.length=0;keep.forEach(function(u){UN.push(u)});UN.rs=1;
     if(dayRec&&dayRec.p>UN.length+1)dayRec.p=UN.length+1}
   var _mk2=mk;mk=function(u){var U=UN[u];if(window.GDLON||!U||u>=UN.length||U.m!=="mq")return _mk2.apply(this,arguments);
