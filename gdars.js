@@ -77,8 +77,8 @@ var _home=home;home=function(){
 function setup(){window.GDLON=1;var items=GDL.i.map(function(x){var a=x.slice(0,5);a.wrong=x[5]||[];return a});
   var day={lv:GDL.lv,t:GDL.t,e:"📘",s:GDL.s||"",k:1,p:1,i:items,gl:1};DAYS.push(day);DAY=DAYS.length;its=items;POOL=items.slice();OLD=[];
   var all=items.map(function(_,k){return k});
-  UN=[{k:[],e:"🎬",n:"Tushuntirish",m:"gex"},{k:all,e:"🧩",n:"Mashq",m:"mash"}].concat(GDL.box?[{k:[],e:GDL.bins?"⚡":"🎯",n:GDL.bins?"Quti o'yini":"Tanlov o'yini",m:"gbox"}]:[]);   /* oddiy dars kabi: tushuntirish → mashq → yomg'ir */
-  var r=S["gl_"+GLID];dayRec={v:[],p:(r&&r.p)||0};
+  UN=[{k:[],e:"🎬",n:"Tushuntirish",m:"gex"}].concat(GDL.box?[{k:[],e:GDL.bins?"⚡":"🎯",n:GDL.bins?"Quti o'yini":"Tanlov o'yini",m:"gbox"}]:[]);   /* oddiy dars kabi: tushuntirish → mashq → yomg'ir */
+  var r=S["gl_"+GLID];var p0=(r&&r.p)||0;if(p0>=2)p0--;dayRec={v:[],p:p0};   /* Mashq tuguni olib tashlandi: eski taraqqiyot bir pog'onaga suriladi */
   window.saveDay=function(){Store.put("gl_"+GLID,{p:dayRec.p});S["gl_"+GLID]={p:dayRec.p}}}
 
 /* --- savol turlari: gq (bo'sh joyga to'g'ri shakl), gu (o'zbekchadan to'g'ri ruscha shakl) --- */
