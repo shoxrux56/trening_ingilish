@@ -153,7 +153,7 @@ try{if(document.querySelector("#app .path"))home()}catch(e){}
   var _rs=reshape;
   reshape=function(){if(window.GDLON||UN.mq)return;UN.mq=1;if(!UN.length)return;
     var n0=UN.length,old=UN.slice(),keep=[],all=[],hadRs=UN.rs;
-    old.forEach(function(u){if(u.m==="rain")return;if(u.m==="see")keep.push(u);all=all.concat(u.k.filter(function(k){return all.indexOf(k)<0}))});   /* «Yangi gap» kartalari QOLADI */
+    old.forEach(function(u){if(u.m==="rain")return;all=all.concat(u.k.filter(function(k){return all.indexOf(k)<0}))});   /* «Yangi gap» rasmli ekranlari yo'q: gaplar Mashq ichida kartochkada */
     for(var i=0;i<all.length;i+=5)keep.push({k:all.slice(i,i+5),e:"🎯",n:"Mashq",m:"mq",teach:false});   /* eski trening o'rniga: yangi o'yinlar */
     UN.length=0;keep.forEach(function(u){UN.push(u)});UN.rs=1;
     if(dayRec&&dayRec.p>UN.length+1)dayRec.p=UN.length+1}
@@ -167,7 +167,7 @@ try{if(document.querySelector("#app .path"))home()}catch(e){}
     var items=it.ks.map(function(k){return its[k]}).filter(Boolean).map(function(x){return [x[1],x[2],x[3]||""]});
     $("#app").innerHTML='<div class="end"><div class="e">🎯</div><h1>Mashq</h1><p>Hozir ochiladi…</p></div>';
     var cur=it;L.mqit=cur;
-    try{parent.postMessage({rumiyoMq:{items:items,u:L.u,seen:1}},"*")}catch(e){}
+    try{parent.postMessage({rumiyoMq:{items:items,u:L.u,seen:0}},"*")}catch(e){}
     clearTimeout(tAck);tAck=setTimeout(function(){if(L&&L.mqit===cur&&!cur.done&&!cur.ack){cur.done=1;cur.ack=1;L.d++;L.i++;L.st="ask";draw()}},3000)}
   window.addEventListener("message",function(e){var d=e.data;if(!d||typeof d!=="object")return;
     if(d.rumiyoMqAck){if(L&&L.mqit)L.mqit.ack=1;clearTimeout(tAck);return}
