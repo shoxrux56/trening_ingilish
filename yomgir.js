@@ -37,6 +37,7 @@ document.head.appendChild(css);
 /* 🏆 rekord = 10 ta to'g'ri javobni bajarish VAQTI (soniya, kam = yaxshi). Seriya rekordi emas: o'yin 10 da tugagani uchun u 10 dan oshmasdi */
 function recGet(){try{return (window.XRECT&&XRECT())||0}catch(e){return 0}}
 function recSet(v){try{window.XRECTSET&&XRECTSET(v)}catch(e){}}
+var SLOW=7;/* hamma tushish o'yinlariga qo'shimcha 7 soniya (sekinroq, asabni buzmasin) */
 function sec(ms){return (ms/1000).toFixed(1).replace('.',',')+' s'}
 function sayIt(it){var sv=L;try{L={q:[{item:it}],i:0};sayCur()}catch(e){try{sayT(it[1])}catch(x){}}L=sv}
 
@@ -67,7 +68,7 @@ window.rainGo=function(){var it=L.q[L.i];if(!it||it.t!=="rain")return;cancelAnim
   var deck=(it.ks&&it.ks.length?it.ks:its.map(function(_,k){return k}));
   if(!it.old)it.old=(!window.GDLON&&it.kind!=="box"&&window.OLD&&OLD.length)?OLD.splice(0,5):[];   /* 🔁 Anki: vaqti kelgan eski gaplar yomg'irga aralashadi */
   R={it:it,K:K,deck:deck,pool:[],sc:0,lives:LIVES,combo:0,best:0,lock:1,nr:0,rb:recGet(),n:0,oldq:it.old.filter(function(w){return !w.graded}),
-     dur:it.kind==="box"?4.6:it.kind==="tf"?5.2:it.kind==="ear"?7:6.2,min:it.kind==="box"?1.6:it.kind==="tf"?2.4:3};
+     dur:SLOW+(it.kind==="box"?4.6:it.kind==="tf"?5.2:it.kind==="ear"?7:6.2),min:SLOW+(it.kind==="box"?1.6:it.kind==="tf"?2.4:3)};
   $("#app").innerHTML='<div class="top"><button class="x" onclick="rainQuit()" aria-label="Yopish">✕</button><div class="pg"><i id="rnp" style="width:0%"></i></div><span style="font-size:18px">'+K[1]+'</span></div><div class="bd">'+
    '<div class="rn-hud"><span id="rnl"></span><span id="rnc" style="color:#ff9600"></span><span id="rns" style="color:#ce82ff"></span><span id="rnt0" style="color:var(--b)">⏱ 0,0 s</span></div>'+
    '<div class="rn-area" id="rna"><div class="rn-cd" id="rncd">3</div><div class="rn-tip" id="rnt"></div></div><div class="rn-btns" id="rnb"></div></div>';
@@ -125,10 +126,12 @@ var _mk=mk;mk=function(u){var U=UN[u];if(window.GDLON||!U||u>=UN.length||U.m==="
   if(U.m==="rain")return [{t:"rain",kind:kindOf(DAY)[0],ks:U.k.slice()}];
   var ks=U.k.slice(),q=[],g=sh(ks),arr=[];
   if(U.m!=="mash")ks.forEach(function(k){q.push({t:"teach",k:k,item:its[k]})});
-  /* 5 ta topshiriq, har biri boshqa gapda: 2 × gap tuzish, 1 × eshitib tuzish, 2 × rasm */
+  /* 3 ta topshiriq, har biri boshqa gapda */
   var used=[],take=function(f){var k=g.filter(function(x){return used.indexOf(x)<0&&(!f||f(x))})[0];if(k==null)k=g.filter(function(x){return !f||f(x)})[used.length%Math.max(1,g.length)];if(k==null)k=g[used.length%g.length];used.push(k);return k};
   var long=function(k){return words(its[k][1]).length>=3};
-  [["build",long],["build",long],["dict",long],["pic",null],["pic",null]].forEach(function(t){var k=take(t[1]);if(k!=null)arr.push(mkEx(t[0],its[k],k))});
+  /* har darsda 3 ta mashq, turlari ketma-ket kunlarda BIR XIL BO'LMAYDI: 7 turdan har kuni 3 tadan aylanib boradi, dars ichida har tur bir marta */
+  var PT=["build","uzru","listen","fill","mc","pic","dict"],o0=((DAY||1)*3+u*2)%7,P3=[0,1,2].map(function(i){return PT[(o0+i)%7]});
+  P3.map(function(t){return [t,(t==="build"||t==="dict"||t==="fill")?long:null]}).forEach(function(t){var k=take(t[1]);if(k!=null)arr.push(mkEx(t[0],its[k],k))});
   arr=fixAdj(arr);
   return q.concat(arr)};   /* juftlik olib tashlandi: tanib olishni yomg'ir o'yini qiladi */
 var _start=start;start=function(u){var U=UN[u];if(!window.GDLON&&U&&U.m==="rain"){var o=OLD;OLD=[];try{return _start.apply(this,arguments)}finally{OLD=o}}
@@ -142,4 +145,32 @@ var _home=home;home=function(){try{reshape()}catch(e){}return _home.apply(this,a
 var _dead=dead;dead=function(){var U=L&&UN[L.u];if(!U||U.m!=="mash")return _dead.apply(this,arguments);try{saveG()}catch(e){}
   $("#app").innerHTML='<div class="end"><div class="e">💔</div><h1 style="color:var(--r)">Xato! Boshidan</h1><p>Mashqda bitta xato — boshidan boshlanadi. Gaplarni yana bir ko\'rib oling, bu safar albatta chiqadi! 💪</p><div class="bd"><button class="btn" onclick="start('+L.u+')">🔁 Boshidan boshlash</button><br><br><button class="op" style="text-align:center" onclick="home()">Bosh sahifa</button></div></div>'};
 try{if(document.querySelector("#app .path"))home()}catch(e){}
+/* ===== 🎯 MASHQ (Rumiyo sayti ichida): eski mashq (jon/vaqt/«boshidan») va yomg'ir o'rniga saytdagi yangi «Bugungi mashq» ochiladi ===== */
+(function(){
+  var EMBX=/[?&]emb=1/.test(location.search)&&window.parent!==window;
+  if(!EMBX)return;
+  try{var st=document.createElement('style');st.textContent='.hd .h{display:none}';document.head.appendChild(st)}catch(e){}
+  var _rs=reshape;
+  reshape=function(){if(window.GDLON||UN.mq)return;UN.mq=1;if(!UN.length)return;
+    var n0=UN.length,old=UN.slice(),keep=[],all=[],hadRs=UN.rs;
+    old.forEach(function(u){if(u.m==="rain")return;if(u.m==="see")keep.push(u);all=all.concat(u.k.filter(function(k){return all.indexOf(k)<0}))});   /* «Yangi gap» kartalari QOLADI */
+    for(var i=0;i<all.length;i+=5)keep.push({k:all.slice(i,i+5),e:"🎯",n:"Mashq",m:"mq",teach:false});   /* eski trening o'rniga: yangi o'yinlar */
+    UN.length=0;keep.forEach(function(u){UN.push(u)});UN.rs=1;
+    if(dayRec&&dayRec.p>UN.length+1)dayRec.p=UN.length+1}
+  var _mk2=mk;mk=function(u){var U=UN[u];if(window.GDLON||!U||u>=UN.length||U.m!=="mq")return _mk2.apply(this,arguments);
+    var q=[];if(U.teach)U.k.forEach(function(k){q.push({t:"teach",k:k,item:its[k]})});
+    q.push({t:"mq",ks:U.k.slice()});return q};
+  var _draw2=draw;draw=function(){var it=L&&L.q&&L.q[L.i];if(it&&it.t==="mq"&&!it.done)return launch(it);return _draw2.apply(this,arguments)};
+  var _st2=start;start=function(u){var U=UN[u];if(U&&U.m==="mq"){OLD=[]}return _st2.apply(this,arguments)};
+  var tAck=0;
+  function launch(it){
+    var items=it.ks.map(function(k){return its[k]}).filter(Boolean).map(function(x){return [x[1],x[2],x[3]||""]});
+    $("#app").innerHTML='<div class="end"><div class="e">🎯</div><h1>Mashq</h1><p>Hozir ochiladi…</p></div>';
+    var cur=it;L.mqit=cur;
+    try{parent.postMessage({rumiyoMq:{items:items,u:L.u,seen:1}},"*")}catch(e){}
+    clearTimeout(tAck);tAck=setTimeout(function(){if(L&&L.mqit===cur&&!cur.done&&!cur.ack){cur.done=1;cur.ack=1;L.d++;L.i++;L.st="ask";draw()}},3000)}
+  window.addEventListener("message",function(e){var d=e.data;if(!d||typeof d!=="object")return;
+    if(d.rumiyoMqAck){if(L&&L.mqit)L.mqit.ack=1;clearTimeout(tAck);return}
+    if(d.rumiyoMqDone){var it=L&&L.mqit;if(!it||it.done)return;it.done=1;clearTimeout(tAck);L.xp+=Math.max(0,+d.ok||0)*10;L.d++;L.i++;L.st="ask";L.sel=null;L.pick=[];draw()}});
+})();
 })();
