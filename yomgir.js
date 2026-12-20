@@ -163,12 +163,14 @@ try{if(document.querySelector("#app .path"))home()}catch(e){}
   var _draw2=draw;draw=function(){var it=L&&L.q&&L.q[L.i];if(it&&it.t==="mq"&&!it.done)return launch(it);return _draw2.apply(this,arguments)};
   var _st2=start;start=function(u){var U=UN[u];if(U&&U.m==="mq"){OLD=[]}return _st2.apply(this,arguments)};
   var tAck=0;
+  var SZ=null;function szGet(){if(!SZ)SZ=fetch("suz.json").then(function(r){return r.ok?r.json():{}}).catch(function(){return {}});return SZ}
   function launch(it){
-    var items=it.ks.map(function(k){return its[k]}).filter(Boolean).map(function(x){return [x[1],x[2],x[3]||""]});
     $("#app").innerHTML='<div class="end"><div class="e">🎯</div><h1>Mashq</h1><p>Hozir ochiladi…</p></div>';
-    var cur=it;L.mqit=cur;
-    try{parent.postMessage({rumiyoMq:{items:items,u:L.u,seen:0}},"*")}catch(e){}
-    clearTimeout(tAck);tAck=setTimeout(function(){if(L&&L.mqit===cur&&!cur.done&&!cur.ack){cur.done=1;cur.ack=1;L.d++;L.i++;L.st="ask";draw()}},3000)}
+    var cur=it;L.mqit=cur;clearTimeout(tAck);
+    tAck=setTimeout(function(){if(L&&L.mqit===cur&&!cur.done&&!cur.ack){cur.done=1;cur.ack=1;L.d++;L.i++;L.st="ask";draw()}},4000);
+    szGet().then(function(j){
+      var items=it.ks.map(function(k){return its[k]}).filter(Boolean).map(function(x){return [x[1],x[2],x[3]||"",0,(j&&j[x[0]])||null]});   /* 5-element: so'zma-so'z tarjima */
+      try{parent.postMessage({rumiyoMq:{items:items,u:L.u,seen:0}},"*")}catch(e){}})}
   window.addEventListener("message",function(e){var d=e.data;if(!d||typeof d!=="object")return;
     if(d.rumiyoMqAck){if(L&&L.mqit)L.mqit.ack=1;clearTimeout(tAck);return}
     if(d.rumiyoMqDone){var it=L&&L.mqit;if(!it||it.done)return;it.done=1;clearTimeout(tAck);L.xp+=Math.max(0,+d.ok||0)*10;L.d++;L.i++;L.st="ask";L.sel=null;L.pick=[];draw()}});
