@@ -173,6 +173,6 @@ try{if(document.querySelector("#app .path"))home()}catch(e){}
       try{parent.postMessage({rumiyoMq:{items:items,u:L.u,seen:0}},"*")}catch(e){}})}
   window.addEventListener("message",function(e){var d=e.data;if(!d||typeof d!=="object")return;
     if(d.rumiyoMqAck){if(L&&L.mqit)L.mqit.ack=1;clearTimeout(tAck);return}
-    if(d.rumiyoMqDone){var it=L&&L.mqit;if(!it||it.done)return;it.done=1;clearTimeout(tAck);L.xp+=Math.max(0,+d.ok||0)*10;L.d++;L.i++;L.st="ask";L.sel=null;L.pick=[];draw()}});
+    if(d.rumiyoMqDone){var it=L&&L.mqit;if(!it||it.done)return;if(d.abort){L.mqit=null;clearTimeout(tAck);try{home()}catch(x){}return}   /* oxirigacha yetmay yopildi: dars tugamagan, xaritaga qaytamiz */it.done=1;clearTimeout(tAck);L.xp+=Math.max(0,+d.ok||0)*10;L.d++;L.i++;L.st="ask";L.sel=null;L.pick=[];draw()}});
 })();
 })();
